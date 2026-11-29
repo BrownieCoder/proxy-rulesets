@@ -286,5 +286,9 @@
   "Qunar": {
     "path": "ruleset/Qunar.yaml",
     "behavior": "classical"
+  },
+  "Qimao": {
+    "path": "ruleset/Qimao.yaml",
+    "behavior": "classical"
   }
 }

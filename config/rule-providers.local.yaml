@@ -384,3 +384,7 @@ rule-providers:
     type: file
     behavior: classical
     path: ./ruleset/Qunar.yaml
+  Qimao:
+    type: file
+    behavior: classical
+    path: ./ruleset/Qimao.yaml
