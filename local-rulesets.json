@@ -290,5 +290,9 @@
   "Qimao": {
     "path": "ruleset/Qimao.yaml",
     "behavior": "classical"
+  },
+  "Hupu": {
+    "path": "ruleset/Hupu.yaml",
+    "behavior": "classical"
   }
 }

@@ -388,3 +388,7 @@ rule-providers:
     type: file
     behavior: classical
     path: ./ruleset/Qimao.yaml
+  Hupu:
+    type: file
+    behavior: classical
+    path: ./ruleset/Hupu.yaml

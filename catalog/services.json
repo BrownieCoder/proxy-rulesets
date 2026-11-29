@@ -837,6 +837,15 @@
     "warning": "同主机全部路径（含 App 介绍和 App Store 所列隐私政策链接）均随组。七猫中文网、独立作者站、实际 Android 安装文件主机和其他素材主机不另纳入。未验证安装、登录、原生阅读或听书、广告奖励、会员或支付链路。 规则按主机匹配，不按 URL 路径或进程匹配；若跳转到不同主机，按新主机独立匹配，可能使用不同出口。[官方依据与范围](../research/Qimao-routing.md)。"
   },
   {
+    "id": "hupu",
+    "provider": "Hupu",
+    "name": "虎扑 / Hupu",
+    "category": "社交",
+    "description": "仅 www.hupu.com：虎扑公开门户和同主机协议，不代表完整 App 流量。",
+    "policyLabel": "公开入口：默认直连，可选代理",
+    "warning": "同主机全部路径（含隐私政策）均随组。移动站、App 下载介绍、论坛、赛事子站和图片的其他主机不另纳入。未验证原生 App、登录、下载、论坛或播放链路。 规则按主机匹配，不按 URL 路径或进程匹配；若跳转到不同主机，按新主机独立匹配，可能使用不同出口。[官方依据与范围](../research/Hupu-routing.md)。"
+  },
+  {
     "id": "privacy",
     "provider": "Privacy",
     "name": "隐私拦截",
