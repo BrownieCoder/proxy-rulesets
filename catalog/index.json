@@ -1368,6 +1368,21 @@
       "ruleCount": 1
     },
     {
+      "id": "qunar",
+      "provider": "Qunar",
+      "name": "去哪儿旅行 / Qunar",
+      "category": "出行",
+      "description": "仅 www.qunar.com：去哪儿公开门户和同主机平台说明，不代表完整 App 流量。",
+      "policyLabel": "公开入口：默认直连，可选代理",
+      "warning": "同主机全部路径（含隐私政策和帮助说明）均随组。移动站、机票、酒店、火车、度假、订单和素材的其他主机不另纳入。未验证安装、登录、价格查询、预订、订单或支付链路。 规则按主机匹配，不按 URL 路径或进程匹配；若跳转到不同主机，按新主机独立匹配，可能使用不同出口。[官方依据与范围](../research/Qunar-routing.md)。",
+      "path": "ruleset/Qunar.yaml",
+      "policy": "✈️ 去哪儿旅行",
+      "rawUrl": "https://raw.githubusercontent.com/BrownieCoder/proxy-rulesets/main/ruleset/Qunar.yaml",
+      "sourceUrl": "https://github.com/BrownieCoder/proxy-rulesets/blob/main/ruleset/Qunar.yaml",
+      "page": "services/qunar.md",
+      "ruleCount": 1
+    },
+    {
       "id": "qimao",
       "provider": "Qimao",
       "name": "七猫免费小说 / Qimao",
