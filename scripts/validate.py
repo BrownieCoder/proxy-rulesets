@@ -5127,6 +5127,22 @@ def validate_yangshipin(root: Path = ROOT) -> None:
     )
 
 
+def validate_qimao(root: Path = ROOT) -> None:
+    from public_app import validate_public_app
+
+    parse_policy_groups(root)
+    validate_public_app(
+        root, provider="Qimao", target="🐱 七猫免费小说",
+        host="xiaoshuo.wtzw.com",
+        controls=(
+            "wtzw.com", "www.wtzw.com", "download.wtzw.com",
+            "cdn.wtzw.com", "cdn-front-global.wtzw.com", "www.qimao.com",
+            "zuozhe.qimao.com", "cdn-front.qimao.com", "weread.qq.com",
+            "fanqienovel.com",
+        ),
+    )
+
+
 def validate_tree(root: Path = ROOT) -> int:
     sources = json.loads((root / "sources.json").read_text(encoding="utf-8"))
     local_sources = json.loads((root / "local-rulesets.json").read_text(encoding="utf-8"))
@@ -5221,6 +5237,7 @@ def validate_tree(root: Path = ROOT) -> int:
     validate_china_university_mooc(root)
     validate_dongchedi(root)
     validate_yangshipin(root)
+    validate_qimao(root)
     from generate_catalog import generate
     generate(root)
     validate_siri_ai(root)
