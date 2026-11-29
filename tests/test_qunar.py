@@ -14,6 +14,7 @@ class QunarContract(contract.PublicAppContract):
         "flight.qunar.com", "hotel.qunar.com", "train.qunar.com",
         "dujia.qunar.com", "piao.qunar.com", "tuan.qunar.com",
         "help.qunar.com", "qimgs.qunarzz.com", "source.qunarzz.com",
+        "bus.qunar.com", "travelnews.qunar.com", "travel.qunar.com",
         "www.ctrip.com", "www.12306.cn",
     )
     gate = staticmethod(validate_qunar)
