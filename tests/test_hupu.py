@@ -13,5 +13,6 @@ class HupuContract(contract.PublicAppContract):
         "hupu.com", "m.hupu.com", "mobile.hupu.com",
         "bbs.hupu.com", "nba.hupu.com", "soccer.hupu.com",
         "i11.hoopchina.com.cn", "activity-static.hoopchina.com.cn", "activity-static.hupu.com",
+        "cba.hupu.com",
     )
     gate = staticmethod(validate_hupu)

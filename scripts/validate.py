@@ -5138,6 +5138,7 @@ def validate_hupu(root: Path = ROOT) -> None:
             "hupu.com", "m.hupu.com", "mobile.hupu.com",
             "bbs.hupu.com", "nba.hupu.com", "soccer.hupu.com",
             "i11.hoopchina.com.cn", "activity-static.hoopchina.com.cn", "activity-static.hupu.com",
+            "cba.hupu.com",
         ),
     )
 
