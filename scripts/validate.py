@@ -5127,6 +5127,24 @@ def validate_yangshipin(root: Path = ROOT) -> None:
     )
 
 
+def validate_qunar(root: Path = ROOT) -> None:
+    from public_app import validate_public_app
+
+    parse_policy_groups(root)
+    validate_public_app(
+        root, provider="Qunar", target="✈️ 去哪儿旅行",
+        host="www.qunar.com",
+        controls=(
+            "qunar.com", "touch.qunar.com", "user.qunar.com",
+            "flight.qunar.com", "hotel.qunar.com", "train.qunar.com",
+            "dujia.qunar.com", "piao.qunar.com", "tuan.qunar.com",
+            "help.qunar.com", "qimgs.qunarzz.com", "source.qunarzz.com",
+            "bus.qunar.com", "travelnews.qunar.com", "travel.qunar.com",
+            "www.ctrip.com", "www.12306.cn",
+        ),
+    )
+
+
 def validate_tree(root: Path = ROOT) -> int:
     sources = json.loads((root / "sources.json").read_text(encoding="utf-8"))
     local_sources = json.loads((root / "local-rulesets.json").read_text(encoding="utf-8"))
@@ -5221,6 +5239,7 @@ def validate_tree(root: Path = ROOT) -> int:
     validate_china_university_mooc(root)
     validate_dongchedi(root)
     validate_yangshipin(root)
+    validate_qunar(root)
     from generate_catalog import generate
     generate(root)
     validate_siri_ai(root)
