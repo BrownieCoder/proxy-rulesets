@@ -21,6 +21,7 @@
 | [ChatGPT / OpenAI](services/openai.md) | ChatGPT、OpenAI 与相关连接服务。 | [获取地址](services/openai.md#规则地址) · [查看规则](ruleset/OpenAI_No_Resolve.yaml) |
 | [Claude](services/claude.md) | Claude 的上游基础规则。 | [获取地址](services/claude.md#规则地址) · [查看规则](ruleset/Claude_No_Resolve.yaml) |
 | [Gemini](services/gemini.md) | Gemini 与相关 Google AI 服务。 | [获取地址](services/gemini.md#规则地址) · [查看规则](ruleset/Gemini_No_Resolve.yaml) |
+| [腾讯元宝 / Tencent Yuanbao](services/tencent-yuanbao.md) | 仅 yuanbao.tencent.com：元宝网页版和下载中心导航，不代表完整 App 流量。 | [获取地址](services/tencent-yuanbao.md#规则地址) · [查看规则](ruleset/TencentYuanbao.yaml) |
 
 ### 游戏
 

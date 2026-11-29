@@ -819,6 +819,15 @@
     "warning": "同主机所有路径均随组；独立登录、会员协议、央视其他服务与播放 CDN 不另纳入。未验证原生 App、安装、登录、会员或播放链路。 规则按主机匹配，不按 URL 路径或发起进程匹配；不同主机可能走不同出口。[官方依据与范围](../research/Yangshipin-routing.md)。"
   },
   {
+    "id": "tencent-yuanbao",
+    "provider": "TencentYuanbao",
+    "name": "腾讯元宝 / Tencent Yuanbao",
+    "category": "AI",
+    "description": "仅 yuanbao.tencent.com：元宝网页版和下载中心导航，不代表完整 App 流量。",
+    "policyLabel": "公开入口：默认直连，可选代理",
+    "warning": "同主机全部路径均随组，包括网页版页面内向此主机发出的请求。独立开放平台、腾讯应用宝、隐私政策、素材、认证和后端的其他主机不另纳入。未登录、发消息、上传文件或触发下载；不保证原生 App 或跨服务功能完整。 规则按主机匹配，不按 URL 路径或进程匹配；若跳转到不同主机，按新主机独立匹配，可能使用不同出口。[官方依据与范围](../research/TencentYuanbao-routing.md)。"
+  },
+  {
     "id": "privacy",
     "provider": "Privacy",
     "name": "隐私拦截",
