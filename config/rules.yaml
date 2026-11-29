@@ -139,6 +139,12 @@ rules:
   - RULE-SET,Dongchedi,🚘 懂车帝
   # 央视频仅已核实的精确公开入口；安全与游戏仍优先。
   - RULE-SET,Yangshipin,🎞️ 央视频
+  # 去哪儿旅行：只纳入已核实的精确公开主机；安全与游戏优先。
+  - RULE-SET,Qunar,✈️ 去哪儿旅行
+  # 七猫免费小说：只纳入已核实的精确公开主机；安全与游戏优先。
+  - RULE-SET,Qimao,🐱 七猫免费小说
+  # 虎扑：只纳入已核实的精确公开主机；安全与游戏优先。
+  - RULE-SET,Hupu,🏀 虎扑
   # 腾讯元宝：只纳入已核实的精确公开主机；安全与游戏优先。
   - RULE-SET,TencentYuanbao,🤖 腾讯元宝
   # 精确 Siri/PCC/AI 扩展主机必须先于通用 Apple；复用已有 AI 策略。

@@ -5127,6 +5127,56 @@ def validate_yangshipin(root: Path = ROOT) -> None:
     )
 
 
+def validate_qunar(root: Path = ROOT) -> None:
+    from public_app import validate_public_app
+
+    parse_policy_groups(root)
+    validate_public_app(
+        root, provider="Qunar", target="✈️ 去哪儿旅行",
+        host="www.qunar.com",
+        controls=(
+            "qunar.com", "touch.qunar.com", "user.qunar.com",
+            "flight.qunar.com", "hotel.qunar.com", "train.qunar.com",
+            "dujia.qunar.com", "piao.qunar.com", "tuan.qunar.com",
+            "help.qunar.com", "qimgs.qunarzz.com", "source.qunarzz.com",
+            "bus.qunar.com", "travelnews.qunar.com", "travel.qunar.com",
+            "www.ctrip.com", "www.12306.cn",
+        ),
+    )
+
+
+def validate_qimao(root: Path = ROOT) -> None:
+    from public_app import validate_public_app
+
+    parse_policy_groups(root)
+    validate_public_app(
+        root, provider="Qimao", target="🐱 七猫免费小说",
+        host="xiaoshuo.wtzw.com",
+        controls=(
+            "wtzw.com", "www.wtzw.com", "download.wtzw.com",
+            "cdn.wtzw.com", "cdn-front-global.wtzw.com", "www.qimao.com",
+            "zuozhe.qimao.com", "cdn-front.qimao.com", "weread.qq.com",
+            "fanqienovel.com",
+        ),
+    )
+
+
+def validate_hupu(root: Path = ROOT) -> None:
+    from public_app import validate_public_app
+
+    parse_policy_groups(root)
+    validate_public_app(
+        root, provider="Hupu", target="🏀 虎扑",
+        host="www.hupu.com",
+        controls=(
+            "hupu.com", "m.hupu.com", "mobile.hupu.com",
+            "bbs.hupu.com", "nba.hupu.com", "soccer.hupu.com",
+            "i11.hoopchina.com.cn", "activity-static.hoopchina.com.cn", "activity-static.hupu.com",
+            "cba.hupu.com",
+        ),
+    )
+
+
 def validate_tencent_yuanbao(root: Path = ROOT) -> None:
     from public_app import validate_public_app
 
@@ -5237,6 +5287,9 @@ def validate_tree(root: Path = ROOT) -> int:
     validate_china_university_mooc(root)
     validate_dongchedi(root)
     validate_yangshipin(root)
+    validate_qunar(root)
+    validate_qimao(root)
+    validate_hupu(root)
     validate_tencent_yuanbao(root)
     from generate_catalog import generate
     generate(root)
