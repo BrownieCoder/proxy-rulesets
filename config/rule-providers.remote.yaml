@@ -570,6 +570,18 @@ rule-providers:
     url: https://raw.githubusercontent.com/BrownieCoder/proxy-rulesets/main/ruleset/Yangshipin.yaml
     interval: 86400
     path: ./ruleset-cache/Yangshipin.yaml
+  Qunar:
+    type: http
+    behavior: classical
+    url: https://raw.githubusercontent.com/BrownieCoder/proxy-rulesets/main/ruleset/Qunar.yaml
+    interval: 86400
+    path: ./ruleset-cache/Qunar.yaml
+  Qimao:
+    type: http
+    behavior: classical
+    url: https://raw.githubusercontent.com/BrownieCoder/proxy-rulesets/main/ruleset/Qimao.yaml
+    interval: 86400
+    path: ./ruleset-cache/Qimao.yaml
   Hupu:
     type: http
     behavior: classical

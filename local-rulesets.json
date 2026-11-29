@@ -283,6 +283,14 @@
     "path": "ruleset/Yangshipin.yaml",
     "behavior": "classical"
   },
+  "Qunar": {
+    "path": "ruleset/Qunar.yaml",
+    "behavior": "classical"
+  },
+  "Qimao": {
+    "path": "ruleset/Qimao.yaml",
+    "behavior": "classical"
+  },
   "Hupu": {
     "path": "ruleset/Hupu.yaml",
     "behavior": "classical"

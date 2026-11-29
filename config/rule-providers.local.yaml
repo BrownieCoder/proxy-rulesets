@@ -380,6 +380,14 @@ rule-providers:
     type: file
     behavior: classical
     path: ./ruleset/Yangshipin.yaml
+  Qunar:
+    type: file
+    behavior: classical
+    path: ./ruleset/Qunar.yaml
+  Qimao:
+    type: file
+    behavior: classical
+    path: ./ruleset/Qimao.yaml
   Hupu:
     type: file
     behavior: classical
