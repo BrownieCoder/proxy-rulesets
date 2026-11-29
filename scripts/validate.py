@@ -5177,6 +5177,22 @@ def validate_hupu(root: Path = ROOT) -> None:
     )
 
 
+def validate_tencent_yuanbao(root: Path = ROOT) -> None:
+    from public_app import validate_public_app
+
+    parse_policy_groups(root)
+    validate_public_app(
+        root, provider="TencentYuanbao", target="🤖 腾讯元宝",
+        host="yuanbao.tencent.com",
+        controls=(
+            "tencent.com", "www.tencent.com", "open.yuanbao.tencent.com",
+            "hunyuan.tencent.com", "privacy.qq.com", "sj.qq.com",
+            "pp.myapp.com", "docs.qq.com", "y.qq.com",
+            "static.yuanbao.tencent.com",
+        ),
+    )
+
+
 def validate_tree(root: Path = ROOT) -> int:
     sources = json.loads((root / "sources.json").read_text(encoding="utf-8"))
     local_sources = json.loads((root / "local-rulesets.json").read_text(encoding="utf-8"))
@@ -5274,6 +5290,7 @@ def validate_tree(root: Path = ROOT) -> int:
     validate_qunar(root)
     validate_qimao(root)
     validate_hupu(root)
+    validate_tencent_yuanbao(root)
     from generate_catalog import generate
     generate(root)
     validate_siri_ai(root)

@@ -294,5 +294,9 @@
   "Hupu": {
     "path": "ruleset/Hupu.yaml",
     "behavior": "classical"
+  },
+  "TencentYuanbao": {
+    "path": "ruleset/TencentYuanbao.yaml",
+    "behavior": "classical"
   }
 }
