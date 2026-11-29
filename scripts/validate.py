@@ -5138,6 +5138,7 @@ def validate_tencent_yuanbao(root: Path = ROOT) -> None:
             "tencent.com", "www.tencent.com", "open.yuanbao.tencent.com",
             "hunyuan.tencent.com", "privacy.qq.com", "sj.qq.com",
             "pp.myapp.com", "docs.qq.com", "y.qq.com",
+            "static.yuanbao.tencent.com",
         ),
     )
 
