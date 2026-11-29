@@ -1368,6 +1368,21 @@
       "ruleCount": 1
     },
     {
+      "id": "hupu",
+      "provider": "Hupu",
+      "name": "虎扑 / Hupu",
+      "category": "社交",
+      "description": "仅 www.hupu.com：虎扑公开门户和同主机协议，不代表完整 App 流量。",
+      "policyLabel": "公开入口：默认直连，可选代理",
+      "warning": "同主机全部路径（含隐私政策）均随组。移动站、App 下载介绍、论坛、赛事子站和图片的其他主机不另纳入。未验证原生 App、登录、下载、论坛或播放链路。 规则按主机匹配，不按 URL 路径或进程匹配；若跳转到不同主机，按新主机独立匹配，可能使用不同出口。[官方依据与范围](../research/Hupu-routing.md)。",
+      "path": "ruleset/Hupu.yaml",
+      "policy": "🏀 虎扑",
+      "rawUrl": "https://raw.githubusercontent.com/BrownieCoder/proxy-rulesets/main/ruleset/Hupu.yaml",
+      "sourceUrl": "https://github.com/BrownieCoder/proxy-rulesets/blob/main/ruleset/Hupu.yaml",
+      "page": "services/hupu.md",
+      "ruleCount": 1
+    },
+    {
       "id": "privacy",
       "provider": "Privacy",
       "name": "隐私拦截",
