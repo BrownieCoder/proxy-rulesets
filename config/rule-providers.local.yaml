@@ -396,3 +396,7 @@ rule-providers:
     type: file
     behavior: classical
     path: ./ruleset/TencentYuanbao.yaml
+  TencentNews:
+    type: file
+    behavior: classical
+    path: ./ruleset/TencentNews.yaml

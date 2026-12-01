@@ -129,6 +129,7 @@
 | [网上国网 / State Grid Online](services/state-grid-online.md) | 仅 www.95598.cn：网上国网关联的 95598 公开门户，不代表完整 App 流量。 | [获取地址](services/state-grid-online.md#规则地址) · [查看规则](ruleset/StateGridOnline.yaml) |
 | [懂车帝 / Dongchedi](services/dongchedi.md) | 仅 www.dongchedi.com：懂车帝官网、汽车资讯和 App 下载介绍，不代表完整 App 流量。 | [获取地址](services/dongchedi.md#规则地址) · [查看规则](ruleset/Dongchedi.yaml) |
 | [七猫免费小说 / Qimao](services/qimao.md) | 仅 xiaoshuo.wtzw.com：七猫免费小说的官方 App 介绍及同主机协议入口，不代表完整 App 流量。 | [获取地址](services/qimao.md#规则地址) · [查看规则](ruleset/Qimao.yaml) |
+| [腾讯新闻 / Tencent News](services/tencent-news.md) | 仅 news.qq.com：腾讯新闻公开门户和同主机客户端下载入口，不代表完整 App 流量。 | [获取地址](services/tencent-news.md#规则地址) · [查看规则](ruleset/TencentNews.yaml) |
 
 ### 支付与其他
 

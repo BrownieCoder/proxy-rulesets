@@ -298,5 +298,9 @@
   "TencentYuanbao": {
     "path": "ruleset/TencentYuanbao.yaml",
     "behavior": "classical"
+  },
+  "TencentNews": {
+    "path": "ruleset/TencentNews.yaml",
+    "behavior": "classical"
   }
 }
