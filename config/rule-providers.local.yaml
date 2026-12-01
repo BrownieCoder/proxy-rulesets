@@ -396,3 +396,7 @@ rule-providers:
     type: file
     behavior: classical
     path: ./ruleset/TencentYuanbao.yaml
+  Doubao:
+    type: file
+    behavior: classical
+    path: ./ruleset/Doubao.yaml
