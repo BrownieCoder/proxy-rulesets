@@ -1458,6 +1458,21 @@
       "ruleCount": 1
     },
     {
+      "id": "umetrip",
+      "provider": "Umetrip",
+      "name": "航旅纵横 / Umetrip",
+      "category": "出行",
+      "description": "仅 www.umetrip.com：航旅纵横 App Store 所列隐私声明及同主机导航入口，不代表完整 App 流量。",
+      "policyLabel": "公开入口：默认直连，可选代理",
+      "warning": "同主机全部路径（含 App Store 所列公开隐私声明和根页请求）均随组。企业与产品网站 `www.umetrip.com.cn`、静态资源和其他账号或业务主机不另纳入。未验证页面声明的导航实际发生、下载、登录、值机、订票或支付链路。 规则按主机匹配，不按 URL 路径或进程匹配；跨主机跳转独立匹配，可能使用不同出口。[官方依据与范围](../research/Umetrip-routing.md)。",
+      "path": "ruleset/Umetrip.yaml",
+      "policy": "🛫 航旅纵横",
+      "rawUrl": "https://raw.githubusercontent.com/BrownieCoder/proxy-rulesets/main/ruleset/Umetrip.yaml",
+      "sourceUrl": "https://github.com/BrownieCoder/proxy-rulesets/blob/main/ruleset/Umetrip.yaml",
+      "page": "services/umetrip.md",
+      "ruleCount": 1
+    },
+    {
       "id": "privacy",
       "provider": "Privacy",
       "name": "隐私拦截",

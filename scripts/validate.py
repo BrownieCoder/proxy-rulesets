@@ -5225,6 +5225,22 @@ def validate_tencent_news(root: Path = ROOT) -> None:
     )
 
 
+def validate_umetrip(root: Path = ROOT) -> None:
+    from public_app import validate_public_app
+
+    parse_policy_groups(root)
+    validate_public_app(
+        root, provider="Umetrip", target="🛫 航旅纵横",
+        host="www.umetrip.com",
+        controls=(
+            "umetrip.com", "www.umetrip.com.cn", "umetrip.com.cn",
+            "static.umetrip.com", "www.travelsky.com", "www.travelsky.com.cn",
+            "www.variflight.com", "www.ctrip.com", "www.qunar.com",
+            "www.12306.cn",
+        ),
+    )
+
+
 def validate_tree(root: Path = ROOT) -> int:
     sources = json.loads((root / "sources.json").read_text(encoding="utf-8"))
     local_sources = json.loads((root / "local-rulesets.json").read_text(encoding="utf-8"))
@@ -5325,6 +5341,7 @@ def validate_tree(root: Path = ROOT) -> int:
     validate_tencent_yuanbao(root)
     validate_doubao(root)
     validate_tencent_news(root)
+    validate_umetrip(root)
     from generate_catalog import generate
     generate(root)
     validate_siri_ai(root)

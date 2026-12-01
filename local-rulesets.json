@@ -306,5 +306,9 @@
   "TencentNews": {
     "path": "ruleset/TencentNews.yaml",
     "behavior": "classical"
+  },
+  "Umetrip": {
+    "path": "ruleset/Umetrip.yaml",
+    "behavior": "classical"
   }
 }

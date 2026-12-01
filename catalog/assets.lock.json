@@ -485,6 +485,11 @@
       "rulesSha256": "47ada828fd91577fa7400700769f1fc61958155abcf818b9b8ba922d5504fed7",
       "ruleCount": 1
     },
+    "ruleset/Umetrip.yaml": {
+      "sha256": "596a985cdc9b666d493e125de6a8e41bd0f39cde189cda61f67db5bc7895dd04",
+      "rulesSha256": "79a2e46147d289162e0c26748803f0542482e77a67e8499d9a2492e1e45f89a2",
+      "ruleCount": 1
+    },
     "ruleset/Privacy_No_Resolve.yaml": {
       "sha256": "a7f16ed12c37d472c0b35ae21948a970db5062ef211677178568259fbc947d49",
       "rulesSha256": "b7e04cea6efdfc33db3eb070599e7c4065f4c0c2662f7beccdf86eb7cebe0b3e",
@@ -506,10 +511,10 @@
       "ruleCount": 142
     }
   },
-  "readmeCatalogSha256": "c3963c62fad3b0987d352c5d4234356897beb96ff8450234a44eee5aad18e992",
+  "readmeCatalogSha256": "93e755ee9a0fda05217740a40482eb6a358c2838111c8cd7673976c5fcc437db",
   "artifacts": {
-    "config/rule-providers.local.yaml": "991c31788c931ade26ae65c173d8765084b989d883f67d682b22ff6de6a035bd",
-    "config/rule-providers.remote.yaml": "c59aaa8d69b86ec12f50f5786e0e0db1fb831ec14811e0c06030ea5589b2ca2d",
+    "config/rule-providers.local.yaml": "5fad9487714976c28be80efe833585207ab1fd1442dbc011e3ac3da94ab363a7",
+    "config/rule-providers.remote.yaml": "9bed5683fc505addcbae490a86daedaa25c1f4b2e7a524ac0af5a3e26dbdef1f",
     "services/siri-ai.md": "ce89c6c56fc80f0be2fbc42f4958f4350878118d2bd776178472411296e03f51",
     "services/openai.md": "8fdd689c9dd39faa2b2c666c2323c81ab711a8186b4441417d8a424f3e52f59f",
     "services/claude.md": "a09a8ef15d9028416b219c549bce86557eed0eaa2edf1d4e8679766306a46867",
@@ -607,10 +612,11 @@
     "services/tencent-yuanbao.md": "7058787f37e5bde175c21bd9b5fccaedb9617401e9c865234d1b41730d6226d8",
     "services/doubao.md": "581f050a7bdc3317b742010dc692fbab1ea95a8be96ee7cc118cdbac66540d94",
     "services/tencent-news.md": "25b8071145a56843d2c8077c8bb147191331abefd7b1d6291710366a5ad39e3f",
+    "services/umetrip.md": "6bb2564ef37b61785a7c188803bacf1544b425c99d9081b2824ecffd5fab46e8",
     "services/privacy.md": "677ec7910c10d5cb900992d78ba004f672d8f9479589da491ac8f8c7ad266d39",
     "services/hijacking.md": "294b35a9c87f5cc35f823b0e27f7a9d6b630ce89de2dd700c87f06fdc94a2c6b",
     "services/china-max.md": "6643add76f147982fc7eeb99de07c76ed94db354f765715c02ad8f8e099ecf9d",
     "services/lan.md": "d1f6618a4aff08dcbe661249968b8cc0468049a6dd378868570632dbcbb73653",
-    "catalog/index.json": "a5d34d8874d9e0582e0f0b27db2785f5faf2ec695a64774cb477e2a0dec1770a"
+    "catalog/index.json": "1e18449e3755072c9c51666090416226c1287f21b6a40a72f54ba215cd1479be"
   }
 }
