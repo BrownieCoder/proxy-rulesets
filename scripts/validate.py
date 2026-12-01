@@ -5209,6 +5209,22 @@ def validate_doubao(root: Path = ROOT) -> None:
     )
 
 
+def validate_tencent_news(root: Path = ROOT) -> None:
+    from public_app import validate_public_app
+
+    parse_policy_groups(root)
+    validate_public_app(
+        root, provider="TencentNews", target="📰 腾讯新闻",
+        host="news.qq.com",
+        controls=(
+            "qq.com", "i.news.qq.com", "mat1.gtimg.com", "inews.gtimg.com",
+            "r.inews.qq.com", "new.qq.com", "privacy.qq.com",
+            "film.qq.com", "video.qq.com", "v.qq.com",
+            "yuanbao.tencent.com",
+        ),
+    )
+
+
 def validate_tree(root: Path = ROOT) -> int:
     sources = json.loads((root / "sources.json").read_text(encoding="utf-8"))
     local_sources = json.loads((root / "local-rulesets.json").read_text(encoding="utf-8"))
@@ -5308,6 +5324,7 @@ def validate_tree(root: Path = ROOT) -> int:
     validate_hupu(root)
     validate_tencent_yuanbao(root)
     validate_doubao(root)
+    validate_tencent_news(root)
     from generate_catalog import generate
     generate(root)
     validate_siri_ai(root)
