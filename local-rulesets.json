@@ -310,5 +310,9 @@
   "Umetrip": {
     "path": "ruleset/Umetrip.yaml",
     "behavior": "classical"
+  },
+  "StarbucksChina": {
+    "path": "ruleset/StarbucksChina.yaml",
+    "behavior": "classical"
   }
 }
