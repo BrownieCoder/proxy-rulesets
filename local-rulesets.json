@@ -298,5 +298,9 @@
   "TencentYuanbao": {
     "path": "ruleset/TencentYuanbao.yaml",
     "behavior": "classical"
+  },
+  "StarbucksChina": {
+    "path": "ruleset/StarbucksChina.yaml",
+    "behavior": "classical"
   }
 }

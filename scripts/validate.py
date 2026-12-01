@@ -5193,6 +5193,23 @@ def validate_tencent_yuanbao(root: Path = ROOT) -> None:
     )
 
 
+def validate_starbucks_china(root: Path = ROOT) -> None:
+    from public_app import validate_public_app
+
+    parse_policy_groups(root)
+    validate_public_app(
+        root, provider="StarbucksChina", target="☕ 星巴克中国",
+        host="www.starbucks.com.cn",
+        controls=(
+            "starbucks.com.cn", "www.starbucks.com", "roastery.starbucks.com.cn",
+            "artwork.starbucks.com.cn", "www-static.chinacdn.starbucks.com.cn", "active.starbucks.com.cn",
+            "bff.starbucks.com.cn", "res.wx.qq.com", "starbucks.tmall.com",
+            "starbucks.m.tmall.com", "m.app.so.com", "itunes.apple.com",
+            "www.kfc.com.cn", "www.mcdonalds.com.cn",
+        ),
+    )
+
+
 def validate_tree(root: Path = ROOT) -> int:
     sources = json.loads((root / "sources.json").read_text(encoding="utf-8"))
     local_sources = json.loads((root / "local-rulesets.json").read_text(encoding="utf-8"))
@@ -5291,6 +5308,7 @@ def validate_tree(root: Path = ROOT) -> int:
     validate_qimao(root)
     validate_hupu(root)
     validate_tencent_yuanbao(root)
+    validate_starbucks_china(root)
     from generate_catalog import generate
     generate(root)
     validate_siri_ai(root)
