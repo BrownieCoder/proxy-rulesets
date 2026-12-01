@@ -5201,7 +5201,7 @@ def validate_tencent_news(root: Path = ROOT) -> None:
         root, provider="TencentNews", target="📰 腾讯新闻",
         host="news.qq.com",
         controls=(
-            "qq.com", "i.news.qq.com", "mat1.gtimg.com",
+            "qq.com", "i.news.qq.com", "mat1.gtimg.com", "inews.gtimg.com",
             "r.inews.qq.com", "new.qq.com", "privacy.qq.com",
             "film.qq.com", "video.qq.com", "v.qq.com",
             "yuanbao.tencent.com",

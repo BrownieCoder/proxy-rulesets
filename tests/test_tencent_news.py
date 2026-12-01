@@ -10,7 +10,7 @@ class TencentNewsContract(contract.PublicAppContract):
     provider = "TencentNews"
     target = "📰 腾讯新闻"
     controls = (
-        "qq.com", "i.news.qq.com", "mat1.gtimg.com",
+        "qq.com", "i.news.qq.com", "mat1.gtimg.com", "inews.gtimg.com",
         "r.inews.qq.com", "new.qq.com", "privacy.qq.com",
         "film.qq.com", "video.qq.com", "v.qq.com",
         "yuanbao.tencent.com",

@@ -19,7 +19,7 @@ https://raw.githubusercontent.com/BrownieCoder/proxy-rulesets/main/ruleset/Tence
 
 推荐：**公开入口：默认直连，可选代理**。现有规则目标：`📰 腾讯新闻`。共 **1 条**规则。
 
-同主机所有路径均随组，包括门户与下载介绍页的请求。新闻或视频 iframe、隐私政策、素材、账号和其他业务主机不另纳入。未验证 iframe 渲染、安装、登录、订阅或播放链路，不代表完整原生 App。 规则按主机匹配，不按 URL 路径或进程匹配；跨主机跳转独立匹配，可能使用不同出口。[官方依据与范围](../research/TencentNews-routing.md)。
+同主机所有路径均随组，包括门户与下载介绍页的请求。页面声明的另域 iframe 请求、隐私政策、素材、账号和其他业务主机不另纳入。未验证 iframe 渲染、安装、登录、订阅或播放链路，不代表完整原生 App。 规则按主机匹配，不按 URL 路径或进程匹配；跨主机跳转独立匹配，可能使用不同出口。[官方依据与范围](../research/TencentNews-routing.md)。
 
 单个文件不包含完整分流方案中的前置保护和补充规则；组合使用时参考[有序规则](../config/rules.yaml)与[高级说明](../docs/advanced.md)。
 
