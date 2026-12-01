@@ -298,5 +298,9 @@
   "TencentYuanbao": {
     "path": "ruleset/TencentYuanbao.yaml",
     "behavior": "classical"
+  },
+  "Umetrip": {
+    "path": "ruleset/Umetrip.yaml",
+    "behavior": "classical"
   }
 }

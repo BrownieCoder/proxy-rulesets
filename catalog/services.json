@@ -855,6 +855,15 @@
     "warning": "同主机全部路径均随组，包括网页版页面内向此主机发出的请求。独立开放平台、腾讯应用宝、隐私政策、素材、认证和后端的其他主机不另纳入。未登录、发消息、上传文件或触发下载；不保证原生 App 或跨服务功能完整。 规则按主机匹配，不按 URL 路径或进程匹配；若跳转到不同主机，按新主机独立匹配，可能使用不同出口。[官方依据与范围](../research/TencentYuanbao-routing.md)。"
   },
   {
+    "id": "umetrip",
+    "provider": "Umetrip",
+    "name": "航旅纵横 / Umetrip",
+    "category": "出行",
+    "description": "仅 www.umetrip.com：航旅纵横 App Store 所列隐私声明及同主机导航入口，不代表完整 App 流量。",
+    "policyLabel": "公开入口：默认直连，可选代理",
+    "warning": "同主机全部路径（含 App Store 所列公开隐私声明和根页请求）均随组。企业与产品网站 `www.umetrip.com.cn`、静态资源和其他账号或业务主机不另纳入。未验证页面声明的导航实际发生、下载、登录、值机、订票或支付链路。 规则按主机匹配，不按 URL 路径或进程匹配；跨主机跳转独立匹配，可能使用不同出口。[官方依据与范围](../research/Umetrip-routing.md)。"
+  },
+  {
     "id": "privacy",
     "provider": "Privacy",
     "name": "隐私拦截",

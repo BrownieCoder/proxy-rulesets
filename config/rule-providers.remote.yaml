@@ -594,3 +594,9 @@ rule-providers:
     url: https://raw.githubusercontent.com/BrownieCoder/proxy-rulesets/main/ruleset/TencentYuanbao.yaml
     interval: 86400
     path: ./ruleset-cache/TencentYuanbao.yaml
+  Umetrip:
+    type: http
+    behavior: classical
+    url: https://raw.githubusercontent.com/BrownieCoder/proxy-rulesets/main/ruleset/Umetrip.yaml
+    interval: 86400
+    path: ./ruleset-cache/Umetrip.yaml
