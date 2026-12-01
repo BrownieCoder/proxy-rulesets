@@ -22,6 +22,7 @@
 | [Claude](services/claude.md) | Claude 的上游基础规则。 | [获取地址](services/claude.md#规则地址) · [查看规则](ruleset/Claude_No_Resolve.yaml) |
 | [Gemini](services/gemini.md) | Gemini 与相关 Google AI 服务。 | [获取地址](services/gemini.md#规则地址) · [查看规则](ruleset/Gemini_No_Resolve.yaml) |
 | [腾讯元宝 / Tencent Yuanbao](services/tencent-yuanbao.md) | 仅 yuanbao.tencent.com：元宝网页版和下载中心导航，不代表完整 App 流量。 | [获取地址](services/tencent-yuanbao.md#规则地址) · [查看规则](ruleset/TencentYuanbao.yaml) |
+| [豆包 / Doubao](services/doubao.md) | 仅 www.doubao.com：豆包网页版、桌面版下载介绍和同主机协议，不代表完整 App 流量。 | [获取地址](services/doubao.md#规则地址) · [查看规则](ruleset/Doubao.yaml) |
 
 ### 游戏
 

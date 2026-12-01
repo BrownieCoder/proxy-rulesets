@@ -594,6 +594,12 @@ rule-providers:
     url: https://raw.githubusercontent.com/BrownieCoder/proxy-rulesets/main/ruleset/TencentYuanbao.yaml
     interval: 86400
     path: ./ruleset-cache/TencentYuanbao.yaml
+  Doubao:
+    type: http
+    behavior: classical
+    url: https://raw.githubusercontent.com/BrownieCoder/proxy-rulesets/main/ruleset/Doubao.yaml
+    interval: 86400
+    path: ./ruleset-cache/Doubao.yaml
   TencentNews:
     type: http
     behavior: classical

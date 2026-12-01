@@ -299,6 +299,10 @@
     "path": "ruleset/TencentYuanbao.yaml",
     "behavior": "classical"
   },
+  "Doubao": {
+    "path": "ruleset/Doubao.yaml",
+    "behavior": "classical"
+  },
   "TencentNews": {
     "path": "ruleset/TencentNews.yaml",
     "behavior": "classical"
