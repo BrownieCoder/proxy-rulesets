@@ -396,6 +396,18 @@ rule-providers:
     type: file
     behavior: classical
     path: ./ruleset/TencentYuanbao.yaml
+  Doubao:
+    type: file
+    behavior: classical
+    path: ./ruleset/Doubao.yaml
+  TencentNews:
+    type: file
+    behavior: classical
+    path: ./ruleset/TencentNews.yaml
+  Umetrip:
+    type: file
+    behavior: classical
+    path: ./ruleset/Umetrip.yaml
   StarbucksChina:
     type: file
     behavior: classical

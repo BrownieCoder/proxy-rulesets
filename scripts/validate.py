@@ -5193,6 +5193,54 @@ def validate_tencent_yuanbao(root: Path = ROOT) -> None:
     )
 
 
+def validate_doubao(root: Path = ROOT) -> None:
+    from public_app import validate_public_app
+
+    parse_policy_groups(root)
+    validate_public_app(
+        root, provider="Doubao", target="🤖 豆包",
+        host="www.doubao.com",
+        controls=(
+            "doubao.com", "mail.doubao.com", "lf-flow-web-cdn.doubao.com",
+            "www.bytedance.com",
+            "seed.bytedance.com", "www.volcengine.com", "www.douyin.com",
+            "yuanbao.tencent.com", "chat.deepseek.com",
+        ),
+    )
+
+
+def validate_tencent_news(root: Path = ROOT) -> None:
+    from public_app import validate_public_app
+
+    parse_policy_groups(root)
+    validate_public_app(
+        root, provider="TencentNews", target="📰 腾讯新闻",
+        host="news.qq.com",
+        controls=(
+            "qq.com", "i.news.qq.com", "mat1.gtimg.com", "inews.gtimg.com",
+            "r.inews.qq.com", "new.qq.com", "privacy.qq.com",
+            "film.qq.com", "video.qq.com", "v.qq.com",
+            "yuanbao.tencent.com",
+        ),
+    )
+
+
+def validate_umetrip(root: Path = ROOT) -> None:
+    from public_app import validate_public_app
+
+    parse_policy_groups(root)
+    validate_public_app(
+        root, provider="Umetrip", target="🛫 航旅纵横",
+        host="www.umetrip.com",
+        controls=(
+            "umetrip.com", "www.umetrip.com.cn", "umetrip.com.cn",
+            "static.umetrip.com", "www.travelsky.com", "www.travelsky.com.cn",
+            "www.variflight.com", "www.ctrip.com", "www.qunar.com",
+            "www.12306.cn",
+        ),
+    )
+
+
 def validate_starbucks_china(root: Path = ROOT) -> None:
     from public_app import validate_public_app
 
@@ -5309,6 +5357,9 @@ def validate_tree(root: Path = ROOT) -> int:
     validate_qimao(root)
     validate_hupu(root)
     validate_tencent_yuanbao(root)
+    validate_doubao(root)
+    validate_tencent_news(root)
+    validate_umetrip(root)
     validate_starbucks_china(root)
     from generate_catalog import generate
     generate(root)
