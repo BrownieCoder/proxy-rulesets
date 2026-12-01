@@ -14,6 +14,7 @@ class StarbucksChinaContract(contract.PublicAppContract):
         "artwork.starbucks.com.cn", "www-static.chinacdn.starbucks.com.cn", "active.starbucks.com.cn",
         "bff.starbucks.com.cn", "res.wx.qq.com", "starbucks.tmall.com",
         "starbucks.m.tmall.com", "m.app.so.com", "itunes.apple.com",
+        "tb.cn", "www.nestle.com.cn",
         "www.kfc.com.cn", "www.mcdonalds.com.cn",
     )
     gate = staticmethod(validate_starbucks_china)
