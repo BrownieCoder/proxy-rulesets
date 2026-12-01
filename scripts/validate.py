@@ -5193,6 +5193,21 @@ def validate_tencent_yuanbao(root: Path = ROOT) -> None:
     )
 
 
+def validate_doubao(root: Path = ROOT) -> None:
+    from public_app import validate_public_app
+
+    parse_policy_groups(root)
+    validate_public_app(
+        root, provider="Doubao", target="🤖 豆包",
+        host="www.doubao.com",
+        controls=(
+            "doubao.com", "mail.doubao.com", "www.bytedance.com",
+            "seed.bytedance.com", "www.volcengine.com", "www.douyin.com",
+            "yuanbao.tencent.com", "chat.deepseek.com",
+        ),
+    )
+
+
 def validate_tree(root: Path = ROOT) -> int:
     sources = json.loads((root / "sources.json").read_text(encoding="utf-8"))
     local_sources = json.loads((root / "local-rulesets.json").read_text(encoding="utf-8"))
@@ -5291,6 +5306,7 @@ def validate_tree(root: Path = ROOT) -> int:
     validate_qimao(root)
     validate_hupu(root)
     validate_tencent_yuanbao(root)
+    validate_doubao(root)
     from generate_catalog import generate
     generate(root)
     validate_siri_ai(root)
