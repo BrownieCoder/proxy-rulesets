@@ -11,6 +11,7 @@ class DedaoContract(contract.PublicAppContract):
     target = "📚 得到"
     controls = (
         "dedao.cn", "m.igetget.com", "imgcdn-1.umiwi.com",
+        "piccdn2.umiwi.com",
         "zt.igetget.com", "imgcdn.umiwi.com", "staticcdn.igetget.com",
         "piccdn.igetget.com", "cdn2.luojilab.com", "www.icourse163.org",
         "weread.qq.com",
