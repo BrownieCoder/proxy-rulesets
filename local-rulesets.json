@@ -318,5 +318,9 @@
   "BaiduTieba": {
     "path": "ruleset/BaiduTieba.yaml",
     "behavior": "classical"
+  },
+  "Dedao": {
+    "path": "ruleset/Dedao.yaml",
+    "behavior": "classical"
   }
 }

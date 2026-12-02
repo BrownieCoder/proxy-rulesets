@@ -5274,6 +5274,23 @@ def validate_baidu_tieba(root: Path = ROOT) -> None:
     )
 
 
+def validate_dedao(root: Path = ROOT) -> None:
+    from public_app import validate_public_app
+
+    parse_policy_groups(root)
+    validate_public_app(
+        root, provider="Dedao", target="📚 得到",
+        host="www.dedao.cn",
+        controls=(
+            "dedao.cn", "m.igetget.com", "imgcdn-1.umiwi.com",
+            "piccdn2.umiwi.com",
+            "zt.igetget.com", "imgcdn.umiwi.com", "staticcdn.igetget.com",
+            "piccdn.igetget.com", "cdn2.luojilab.com", "www.icourse163.org",
+            "weread.qq.com",
+        ),
+    )
+
+
 def validate_tree(root: Path = ROOT) -> int:
     sources = json.loads((root / "sources.json").read_text(encoding="utf-8"))
     local_sources = json.loads((root / "local-rulesets.json").read_text(encoding="utf-8"))
@@ -5377,6 +5394,7 @@ def validate_tree(root: Path = ROOT) -> int:
     validate_umetrip(root)
     validate_starbucks_china(root)
     validate_baidu_tieba(root)
+    validate_dedao(root)
     from generate_catalog import generate
     generate(root)
     validate_siri_ai(root)

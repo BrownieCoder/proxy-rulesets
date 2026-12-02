@@ -1503,6 +1503,21 @@
       "ruleCount": 1
     },
     {
+      "id": "dedao",
+      "provider": "Dedao",
+      "name": "得到 / Dedao",
+      "category": "教育",
+      "description": "仅 www.dedao.cn：得到官网和同主机学习圈协议入口，不代表完整 App 流量。",
+      "policyLabel": "公开入口：默认直连，可选代理",
+      "warning": "App Store 所列开发者网站和同主机的全部路径随组。另域协议、静态资源、账户及其他业务主机不另纳入。开发者站本次只验证 HTTP 响应及 HTML 引用，未验证课程渲染或播放、登录、订阅、支付或原生 App 流量。 规则按主机匹配，不按 URL 路径或进程匹配；跨主机页面或资源独立匹配，可能使用不同出口。[官方依据与范围](../research/Dedao-routing.md)。",
+      "path": "ruleset/Dedao.yaml",
+      "policy": "📚 得到",
+      "rawUrl": "https://raw.githubusercontent.com/BrownieCoder/proxy-rulesets/main/ruleset/Dedao.yaml",
+      "sourceUrl": "https://github.com/BrownieCoder/proxy-rulesets/blob/main/ruleset/Dedao.yaml",
+      "page": "services/dedao.md",
+      "ruleCount": 1
+    },
+    {
       "id": "privacy",
       "provider": "Privacy",
       "name": "隐私拦截",
