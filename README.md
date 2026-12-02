@@ -171,6 +171,7 @@
 | 服务 | 作用 | 获取 |
 | --- | --- | --- |
 | [中国大学 MOOC / China University MOOC](services/china-university-mooc.md) | 仅 www.icourse163.org：中国大学 MOOC 官网，不代表完整 App 流量。 | [获取地址](services/china-university-mooc.md#规则地址) · [查看规则](ruleset/ChinaUniversityMOOC.yaml) |
+| [得到 / Dedao](services/dedao.md) | 仅 www.dedao.cn：得到官网和同主机学习圈协议入口，不代表完整 App 流量。 | [获取地址](services/dedao.md#规则地址) · [查看规则](ruleset/Dedao.yaml) |
 
 ### 安全与基础
 
