@@ -891,6 +891,15 @@
     "warning": "同主机所有路径（含门店、菜单、账户、移动应用和隐私页面）均随组。独立烘焙工坊、隐私 iframe、素材、第三方商店及其他服务主机不另纳入。未验证下载、登录、会员码、下单、支付或配送链路。 规则按主机匹配，不按 URL 路径或进程匹配；跨主机跳转独立匹配，可能使用不同出口。[官方依据与范围](../research/StarbucksChina-routing.md)。"
   },
   {
+    "id": "damai",
+    "provider": "Damai",
+    "name": "大麦 / Damai",
+    "category": "生活服务",
+    "description": "仅 www.damai.cn：大麦官网和同主机公开页面，不代表完整 App 流量。",
+    "policyLabel": "公开入口：默认直连，可选代理",
+    "warning": "仅官网主机上的全部路径随组。另域搜索、登录、订单、移动端、隐私入口及其落地主机、共享 CDN 不另纳入。未验证登录、抢票、出票、支付或原生 App 流量。 规则按主机匹配，不按 URL 路径或进程匹配；跨主机页面或资源独立匹配，可能使用不同出口。[官方依据与范围](../research/Damai-routing.md)。"
+  },
+  {
     "id": "privacy",
     "provider": "Privacy",
     "name": "隐私拦截",

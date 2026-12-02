@@ -412,3 +412,7 @@ rule-providers:
     type: file
     behavior: classical
     path: ./ruleset/StarbucksChina.yaml
+  Damai:
+    type: file
+    behavior: classical
+    path: ./ruleset/Damai.yaml

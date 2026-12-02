@@ -314,5 +314,9 @@
   "StarbucksChina": {
     "path": "ruleset/StarbucksChina.yaml",
     "behavior": "classical"
+  },
+  "Damai": {
+    "path": "ruleset/Damai.yaml",
+    "behavior": "classical"
   }
 }
