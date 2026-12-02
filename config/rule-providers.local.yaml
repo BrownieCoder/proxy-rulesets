@@ -412,6 +412,18 @@ rule-providers:
     type: file
     behavior: classical
     path: ./ruleset/StarbucksChina.yaml
+  BaiduTieba:
+    type: file
+    behavior: classical
+    path: ./ruleset/BaiduTieba.yaml
+  Dedao:
+    type: file
+    behavior: classical
+    path: ./ruleset/Dedao.yaml
+  Damai:
+    type: file
+    behavior: classical
+    path: ./ruleset/Damai.yaml
   Aiqicha:
     type: file
     behavior: classical

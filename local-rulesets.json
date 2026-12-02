@@ -315,6 +315,18 @@
     "path": "ruleset/StarbucksChina.yaml",
     "behavior": "classical"
   },
+  "BaiduTieba": {
+    "path": "ruleset/BaiduTieba.yaml",
+    "behavior": "classical"
+  },
+  "Dedao": {
+    "path": "ruleset/Dedao.yaml",
+    "behavior": "classical"
+  },
+  "Damai": {
+    "path": "ruleset/Damai.yaml",
+    "behavior": "classical"
+  },
   "Aiqicha": {
     "path": "ruleset/Aiqicha.yaml",
     "behavior": "classical"
