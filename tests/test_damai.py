@@ -12,6 +12,7 @@ class DamaiContract(contract.PublicAppContract):
     controls = (
         "damai.cn", "m.damai.cn", "help.damai.cn",
         "passport.damai.cn", "orders.damai.cn", "search.damai.cn",
+        "detail.damai.cn", "item.damai.cn",
         "t.damai.cn", "g.alicdn.com", "gw.alicdn.com",
         "img.alicdn.com", "terms.alicdn.com",
     )
