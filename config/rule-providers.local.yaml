@@ -412,3 +412,7 @@ rule-providers:
     type: file
     behavior: classical
     path: ./ruleset/StarbucksChina.yaml
+  Aiqicha:
+    type: file
+    behavior: classical
+    path: ./ruleset/Aiqicha.yaml

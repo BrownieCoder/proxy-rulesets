@@ -5259,6 +5259,22 @@ def validate_starbucks_china(root: Path = ROOT) -> None:
     )
 
 
+def validate_aiqicha(root: Path = ROOT) -> None:
+    from public_app import validate_public_app
+
+    parse_policy_groups(root)
+    validate_public_app(
+        root, provider="Aiqicha", target="🏢 爱企查",
+        host="aiqicha.baidu.com",
+        controls=(
+            "www.baidu.com", "passport.baidu.com", "wappass.baidu.com",
+            "api.baidu.com", "xinpub.cdn.bcebos.com", "dlswbr.baidu.com",
+            "sofire.bdstatic.com", "hm.baidu.com", "map.baidu.com",
+            "pan.baidu.com", "tieba.baidu.com",
+        ),
+    )
+
+
 def validate_tree(root: Path = ROOT) -> int:
     sources = json.loads((root / "sources.json").read_text(encoding="utf-8"))
     local_sources = json.loads((root / "local-rulesets.json").read_text(encoding="utf-8"))
@@ -5361,6 +5377,7 @@ def validate_tree(root: Path = ROOT) -> int:
     validate_tencent_news(root)
     validate_umetrip(root)
     validate_starbucks_china(root)
+    validate_aiqicha(root)
     from generate_catalog import generate
     generate(root)
     validate_siri_ai(root)

@@ -314,5 +314,9 @@
   "StarbucksChina": {
     "path": "ruleset/StarbucksChina.yaml",
     "behavior": "classical"
+  },
+  "Aiqicha": {
+    "path": "ruleset/Aiqicha.yaml",
+    "behavior": "classical"
   }
 }
