@@ -5259,6 +5259,21 @@ def validate_starbucks_china(root: Path = ROOT) -> None:
     )
 
 
+def validate_baidu_tieba(root: Path = ROOT) -> None:
+    from public_app import validate_public_app
+
+    parse_policy_groups(root)
+    validate_public_app(
+        root, provider="BaiduTieba", target="💬 百度贴吧",
+        host="tieba.baidu.com",
+        controls=(
+            "baidu.com", "www.baidu.com", "tb1.bdstatic.com",
+            "passport.baidu.com", "wappass.baidu.com", "tiebapic.baidu.com",
+            "map.baidu.com", "pan.baidu.com", "aiqicha.baidu.com",
+        ),
+    )
+
+
 def validate_dedao(root: Path = ROOT) -> None:
     from public_app import validate_public_app
 
@@ -5378,6 +5393,7 @@ def validate_tree(root: Path = ROOT) -> int:
     validate_tencent_news(root)
     validate_umetrip(root)
     validate_starbucks_china(root)
+    validate_baidu_tieba(root)
     validate_dedao(root)
     from generate_catalog import generate
     generate(root)

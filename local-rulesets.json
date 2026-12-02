@@ -315,6 +315,10 @@
     "path": "ruleset/StarbucksChina.yaml",
     "behavior": "classical"
   },
+  "BaiduTieba": {
+    "path": "ruleset/BaiduTieba.yaml",
+    "behavior": "classical"
+  },
   "Dedao": {
     "path": "ruleset/Dedao.yaml",
     "behavior": "classical"
