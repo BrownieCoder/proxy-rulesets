@@ -326,5 +326,9 @@
   "Damai": {
     "path": "ruleset/Damai.yaml",
     "behavior": "classical"
+  },
+  "Aiqicha": {
+    "path": "ruleset/Aiqicha.yaml",
+    "behavior": "classical"
   }
 }

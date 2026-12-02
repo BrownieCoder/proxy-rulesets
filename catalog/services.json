@@ -918,6 +918,15 @@
     "warning": "仅官网主机上的全部路径随组。另域搜索、登录、订单、移动端、隐私入口及其落地主机、共享 CDN 不另纳入。未验证登录、抢票、出票、支付或原生 App 流量。 规则按主机匹配，不按 URL 路径或进程匹配；跨主机页面或资源独立匹配，可能使用不同出口。[官方依据与范围](../research/Damai-routing.md)。"
   },
   {
+    "id": "aiqicha",
+    "provider": "Aiqicha",
+    "name": "爱企查 / Aiqicha",
+    "category": "工具",
+    "description": "仅 aiqicha.baidu.com：爱企查官网、同主机交易和公开政策入口，不代表完整 App 流量。",
+    "policyLabel": "公开入口：默认直连，可选代理",
+    "warning": "同主机所有路径（含官网、交易协议和同主机隐私入口请求）随组；无法按 URL 路径区分同主机 API。另域百度通用隐私、登录、静态资源及其他业务主机不另纳入。未验证脚本渲染、企业查询、登录、会员、付款或原生 App 流量。 规则按主机匹配，不按 URL 路径或进程匹配；跨主机页面或资源独立匹配，可能使用不同出口。[官方依据与范围](../research/Aiqicha-routing.md)。"
+  },
+  {
     "id": "privacy",
     "provider": "Privacy",
     "name": "隐私拦截",

@@ -5308,6 +5308,22 @@ def validate_damai(root: Path = ROOT) -> None:
     )
 
 
+def validate_aiqicha(root: Path = ROOT) -> None:
+    from public_app import validate_public_app
+
+    parse_policy_groups(root)
+    validate_public_app(
+        root, provider="Aiqicha", target="🏢 爱企查",
+        host="aiqicha.baidu.com",
+        controls=(
+            "www.baidu.com", "passport.baidu.com", "wappass.baidu.com",
+            "api.baidu.com", "xinpub.cdn.bcebos.com", "dlswbr.baidu.com",
+            "sofire.bdstatic.com", "hm.baidu.com", "map.baidu.com",
+            "pan.baidu.com", "tieba.baidu.com",
+        ),
+    )
+
+
 def validate_tree(root: Path = ROOT) -> int:
     sources = json.loads((root / "sources.json").read_text(encoding="utf-8"))
     local_sources = json.loads((root / "local-rulesets.json").read_text(encoding="utf-8"))
@@ -5413,6 +5429,7 @@ def validate_tree(root: Path = ROOT) -> int:
     validate_baidu_tieba(root)
     validate_dedao(root)
     validate_damai(root)
+    validate_aiqicha(root)
     from generate_catalog import generate
     generate(root)
     validate_siri_ai(root)

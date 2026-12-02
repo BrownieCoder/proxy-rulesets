@@ -424,3 +424,7 @@ rule-providers:
     type: file
     behavior: classical
     path: ./ruleset/Damai.yaml
+  Aiqicha:
+    type: file
+    behavior: classical
+    path: ./ruleset/Aiqicha.yaml
