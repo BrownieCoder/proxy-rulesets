@@ -630,3 +630,9 @@ rule-providers:
     url: https://raw.githubusercontent.com/BrownieCoder/proxy-rulesets/main/ruleset/Dedao.yaml
     interval: 86400
     path: ./ruleset-cache/Dedao.yaml
+  Damai:
+    type: http
+    behavior: classical
+    url: https://raw.githubusercontent.com/BrownieCoder/proxy-rulesets/main/ruleset/Damai.yaml
+    interval: 86400
+    path: ./ruleset-cache/Damai.yaml

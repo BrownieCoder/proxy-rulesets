@@ -420,3 +420,7 @@ rule-providers:
     type: file
     behavior: classical
     path: ./ruleset/Dedao.yaml
+  Damai:
+    type: file
+    behavior: classical
+    path: ./ruleset/Damai.yaml

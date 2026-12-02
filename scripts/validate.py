@@ -5291,6 +5291,23 @@ def validate_dedao(root: Path = ROOT) -> None:
     )
 
 
+def validate_damai(root: Path = ROOT) -> None:
+    from public_app import validate_public_app
+
+    parse_policy_groups(root)
+    validate_public_app(
+        root, provider="Damai", target="🎫 大麦",
+        host="www.damai.cn",
+        controls=(
+            "damai.cn", "m.damai.cn", "help.damai.cn",
+            "passport.damai.cn", "orders.damai.cn", "search.damai.cn",
+            "detail.damai.cn", "item.damai.cn",
+            "t.damai.cn", "g.alicdn.com", "gw.alicdn.com",
+            "img.alicdn.com", "terms.alicdn.com",
+        ),
+    )
+
+
 def validate_tree(root: Path = ROOT) -> int:
     sources = json.loads((root / "sources.json").read_text(encoding="utf-8"))
     local_sources = json.loads((root / "local-rulesets.json").read_text(encoding="utf-8"))
@@ -5395,6 +5412,7 @@ def validate_tree(root: Path = ROOT) -> int:
     validate_starbucks_china(root)
     validate_baidu_tieba(root)
     validate_dedao(root)
+    validate_damai(root)
     from generate_catalog import generate
     generate(root)
     validate_siri_ai(root)
