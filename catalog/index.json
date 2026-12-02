@@ -1488,6 +1488,21 @@
       "ruleCount": 1
     },
     {
+      "id": "baidu-tieba",
+      "provider": "BaiduTieba",
+      "name": "百度贴吧 / Baidu Tieba",
+      "category": "社交",
+      "description": "仅 tieba.baidu.com：百度贴吧的开发者网站和同主机客户端协议入口，不代表完整 App 流量。",
+      "policyLabel": "公开入口：默认直连，可选代理",
+      "warning": "同主机全部路径（含开发者网站、客户端协议和 App Store 所列隐私页面请求）随组。另域静态素材、百度登录和其他百度产品不另纳入。匿名访问首页遇到安全验证，未尝试绕过；未验证论坛浏览、发帖、登录、下载或原生 App 流量。 规则按主机匹配，不按 URL 路径或进程匹配；跨主机页面或资源独立匹配，可能使用不同出口。[官方依据与范围](../research/BaiduTieba-routing.md)。",
+      "path": "ruleset/BaiduTieba.yaml",
+      "policy": "💬 百度贴吧",
+      "rawUrl": "https://raw.githubusercontent.com/BrownieCoder/proxy-rulesets/main/ruleset/BaiduTieba.yaml",
+      "sourceUrl": "https://github.com/BrownieCoder/proxy-rulesets/blob/main/ruleset/BaiduTieba.yaml",
+      "page": "services/baidu-tieba.md",
+      "ruleCount": 1
+    },
+    {
       "id": "privacy",
       "provider": "Privacy",
       "name": "隐私拦截",

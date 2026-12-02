@@ -111,6 +111,7 @@
 | [微博 / Weibo](services/weibo.md) | 仅 weibo.com 与 www.weibo.com 两个精确公开入口主机。 | [获取地址](services/weibo.md#规则地址) · [查看规则](ruleset/Weibo.yaml) |
 | [腾讯 QQ / Tencent QQ](services/tencent-qq.md) | 仅 im.qq.com 一个精确公开入口主机，不是完整 QQ 客户端分流。 | [获取地址](services/tencent-qq.md#规则地址) · [查看规则](ruleset/TencentQQ.yaml) |
 | [虎扑 / Hupu](services/hupu.md) | 仅 www.hupu.com：虎扑公开门户和同主机协议，不代表完整 App 流量。 | [获取地址](services/hupu.md#规则地址) · [查看规则](ruleset/Hupu.yaml) |
+| [百度贴吧 / Baidu Tieba](services/baidu-tieba.md) | 仅 tieba.baidu.com：百度贴吧的开发者网站和同主机客户端协议入口，不代表完整 App 流量。 | [获取地址](services/baidu-tieba.md#规则地址) · [查看规则](ruleset/BaiduTieba.yaml) |
 
 ### 生活服务
 

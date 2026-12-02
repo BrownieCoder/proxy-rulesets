@@ -412,3 +412,7 @@ rule-providers:
     type: file
     behavior: classical
     path: ./ruleset/StarbucksChina.yaml
+  BaiduTieba:
+    type: file
+    behavior: classical
+    path: ./ruleset/BaiduTieba.yaml
