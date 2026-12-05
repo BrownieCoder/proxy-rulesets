@@ -5356,6 +5356,23 @@ def validate_moji_weather(root: Path = ROOT) -> None:
     )
 
 
+def validate_dongqiudi(root: Path = ROOT) -> None:
+    from public_app import validate_public_app
+
+    parse_policy_groups(root)
+    validate_public_app(
+        root, provider="Dongqiudi", target="⚽ 懂球帝",
+        host="pc.dongqiudi.com",
+        controls=(
+            "www.dongqiudi.com", "dongqiudi.com", "m.dongqiudi.com",
+            "hao.dongqiudi.com", "sd.qunliao.info", "bdimg7.qunliao.info",
+            "img1.qunliao.info", "topic.dongdianqiu.com", "static1.dongdianqiu.com",
+            "n.dongdianqiu.com",
+            "www.hupu.com",
+        ),
+    )
+
+
 def validate_tree(root: Path = ROOT) -> int:
     sources = json.loads((root / "sources.json").read_text(encoding="utf-8"))
     local_sources = json.loads((root / "local-rulesets.json").read_text(encoding="utf-8"))
@@ -5464,6 +5481,7 @@ def validate_tree(root: Path = ROOT) -> int:
     validate_aiqicha(root)
     validate_xiachufang(root)
     validate_moji_weather(root)
+    validate_dongqiudi(root)
     from generate_catalog import generate
     generate(root)
     validate_siri_ai(root)

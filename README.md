@@ -136,6 +136,7 @@
 | [星巴克中国 / Starbucks China](services/starbucks-china.md) | 仅 www.starbucks.com.cn：星巴克中国官网、移动应用入口和同主机页面，不代表完整 App 流量。 | [获取地址](services/starbucks-china.md#规则地址) · [查看规则](ruleset/StarbucksChina.yaml) |
 | [大麦 / Damai](services/damai.md) | 仅 www.damai.cn：大麦官网和同主机公开页面，不代表完整 App 流量。 | [获取地址](services/damai.md#规则地址) · [查看规则](ruleset/Damai.yaml) |
 | [下厨房 / Xiachufang](services/xiachufang.md) | 仅 www.xiachufang.com：下厨房官网、菜谱网页和同主机隐私政策入口，不代表完整 App 流量。 | [获取地址](services/xiachufang.md#规则地址) · [查看规则](ruleset/Xiachufang.yaml) |
+| [懂球帝 / Dongqiudi](services/dongqiudi.md) | 仅 pc.dongqiudi.com：懂球帝 PC 体育内容网页和客户端介绍，不代表完整 App 流量。 | [获取地址](services/dongqiudi.md#规则地址) · [查看规则](ruleset/Dongqiudi.yaml) |
 
 ### 支付与其他
 

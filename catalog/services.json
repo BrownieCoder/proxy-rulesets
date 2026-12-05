@@ -945,6 +945,15 @@
     "warning": "官网主机全部路径随组，含国内版、国际版、会员及企业介绍页面。另域天气查询站、App Store 所列隐私链接、素材、下载和商业气象主机不另纳入。未实测天气数据、定位、预警、登录、支付、安装包或原生 App 流量。 规则按主机匹配，不按 URL 路径或进程匹配；跨主机页面或资源独立匹配，可能使用不同出口。[官方依据与范围](../research/MojiWeather-routing.md)。"
   },
   {
+    "id": "dongqiudi",
+    "provider": "Dongqiudi",
+    "name": "懂球帝 / Dongqiudi",
+    "category": "生活服务",
+    "description": "仅 pc.dongqiudi.com：懂球帝 PC 体育内容网页和客户端介绍，不代表完整 App 流量。",
+    "policyLabel": "公开入口：默认直连，可选代理",
+    "warning": "仅 PC 站主机的全部路径随组，包括该主机上的新闻、赛事和客户端介绍。移动站、另域图片、账号及 App Store 所列隐私页等主机不另纳入。未验证客户端下载安装、登录、直播播放、会员或原生 App 流量。 规则按主机匹配，不按 URL 路径或进程匹配；跨主机页面或资源独立匹配，可能使用不同出口。[官方依据与范围](../research/Dongqiudi-routing.md)。"
+  },
+  {
     "id": "privacy",
     "provider": "Privacy",
     "name": "隐私拦截",

@@ -436,3 +436,7 @@ rule-providers:
     type: file
     behavior: classical
     path: ./ruleset/MojiWeather.yaml
+  Dongqiudi:
+    type: file
+    behavior: classical
+    path: ./ruleset/Dongqiudi.yaml
