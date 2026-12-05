@@ -330,5 +330,9 @@
   "Aiqicha": {
     "path": "ruleset/Aiqicha.yaml",
     "behavior": "classical"
+  },
+  "Dongqiudi": {
+    "path": "ruleset/Dongqiudi.yaml",
+    "behavior": "classical"
   }
 }
