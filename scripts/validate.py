@@ -5324,6 +5324,22 @@ def validate_aiqicha(root: Path = ROOT) -> None:
     )
 
 
+def validate_xiachufang(root: Path = ROOT) -> None:
+    from public_app import validate_public_app
+
+    parse_policy_groups(root)
+    validate_public_app(
+        root, provider="Xiachufang", target="🍳 下厨房",
+        host="www.xiachufang.com",
+        controls=(
+            "xiachufang.com", "m.xiachufang.com", "blog.xiachufang.com",
+            "i2.chuimg.com", "s.chuimg.com", "sv2.chuimg.com",
+            "dup.baidustatic.com", "site.douban.com", "www.douban.com",
+            "xiachufang.jobs.feishu.cn",
+        ),
+    )
+
+
 def validate_moji_weather(root: Path = ROOT) -> None:
     from public_app import validate_public_app
 
@@ -5446,6 +5462,7 @@ def validate_tree(root: Path = ROOT) -> int:
     validate_dedao(root)
     validate_damai(root)
     validate_aiqicha(root)
+    validate_xiachufang(root)
     validate_moji_weather(root)
     from generate_catalog import generate
     generate(root)

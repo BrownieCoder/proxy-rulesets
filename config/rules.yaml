@@ -163,6 +163,8 @@ rules:
   - RULE-SET,Damai,🎫 大麦
   # 爱企查：只纳入已核实的精确公开主机；安全与游戏优先。
   - RULE-SET,Aiqicha,🏢 爱企查
+  # 下厨房：只纳入已核实的精确公开主机；安全与游戏优先。
+  - RULE-SET,Xiachufang,🍳 下厨房
   # 墨迹天气：只纳入已核实的精确公开主机；安全与游戏优先。
   - RULE-SET,MojiWeather,🌦 墨迹天气
   # 精确 Siri/PCC/AI 扩展主机必须先于通用 Apple；复用已有 AI 策略。
