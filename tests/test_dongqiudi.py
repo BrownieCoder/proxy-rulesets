@@ -13,6 +13,7 @@ class DongqiudiContract(contract.PublicAppContract):
         "www.dongqiudi.com", "dongqiudi.com", "m.dongqiudi.com",
         "hao.dongqiudi.com", "sd.qunliao.info", "bdimg7.qunliao.info",
         "img1.qunliao.info", "topic.dongdianqiu.com", "static1.dongdianqiu.com",
+        "n.dongdianqiu.com",
         "www.hupu.com",
     )
     gate = staticmethod(validate_dongqiudi)
