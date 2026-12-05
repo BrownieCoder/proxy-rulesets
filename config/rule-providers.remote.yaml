@@ -642,3 +642,9 @@ rule-providers:
     url: https://raw.githubusercontent.com/BrownieCoder/proxy-rulesets/main/ruleset/Aiqicha.yaml
     interval: 86400
     path: ./ruleset-cache/Aiqicha.yaml
+  MojiWeather:
+    type: http
+    behavior: classical
+    url: https://raw.githubusercontent.com/BrownieCoder/proxy-rulesets/main/ruleset/MojiWeather.yaml
+    interval: 86400
+    path: ./ruleset-cache/MojiWeather.yaml

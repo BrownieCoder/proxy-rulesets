@@ -927,6 +927,15 @@
     "warning": "同主机所有路径（含官网、交易协议和同主机隐私入口请求）随组；无法按 URL 路径区分同主机 API。另域百度通用隐私、登录、静态资源及其他业务主机不另纳入。未验证脚本渲染、企业查询、登录、会员、付款或原生 App 流量。 规则按主机匹配，不按 URL 路径或进程匹配；跨主机页面或资源独立匹配，可能使用不同出口。[官方依据与范围](../research/Aiqicha-routing.md)。"
   },
   {
+    "id": "moji-weather",
+    "provider": "MojiWeather",
+    "name": "墨迹天气 / Moji Weather",
+    "category": "工具",
+    "description": "仅 www.moji.com：墨迹官网和同主机 App 介绍页，不代表完整 App 流量。",
+    "policyLabel": "公开入口：默认直连，可选代理",
+    "warning": "官网主机全部路径随组，含国内版、国际版、会员及企业介绍页面。另域天气查询站、App Store 所列隐私链接、素材、下载和商业气象主机不另纳入。未实测天气数据、定位、预警、登录、支付、安装包或原生 App 流量。 规则按主机匹配，不按 URL 路径或进程匹配；跨主机页面或资源独立匹配，可能使用不同出口。[官方依据与范围](../research/MojiWeather-routing.md)。"
+  },
+  {
     "id": "privacy",
     "provider": "Privacy",
     "name": "隐私拦截",

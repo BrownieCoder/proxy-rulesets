@@ -330,5 +330,9 @@
   "Aiqicha": {
     "path": "ruleset/Aiqicha.yaml",
     "behavior": "classical"
+  },
+  "MojiWeather": {
+    "path": "ruleset/MojiWeather.yaml",
+    "behavior": "classical"
   }
 }
