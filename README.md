@@ -136,6 +136,8 @@
 | [腾讯新闻 / Tencent News](services/tencent-news.md) | 仅 news.qq.com：腾讯新闻公开门户和同主机客户端下载入口，不代表完整 App 流量。 | [获取地址](services/tencent-news.md#规则地址) · [查看规则](ruleset/TencentNews.yaml) |
 | [星巴克中国 / Starbucks China](services/starbucks-china.md) | 仅 www.starbucks.com.cn：星巴克中国官网、移动应用入口和同主机页面，不代表完整 App 流量。 | [获取地址](services/starbucks-china.md#规则地址) · [查看规则](ruleset/StarbucksChina.yaml) |
 | [大麦 / Damai](services/damai.md) | 仅 www.damai.cn：大麦官网和同主机公开页面，不代表完整 App 流量。 | [获取地址](services/damai.md#规则地址) · [查看规则](ruleset/Damai.yaml) |
+| [下厨房 / Xiachufang](services/xiachufang.md) | 仅 www.xiachufang.com：下厨房官网、菜谱网页和同主机隐私政策入口，不代表完整 App 流量。 | [获取地址](services/xiachufang.md#规则地址) · [查看规则](ruleset/Xiachufang.yaml) |
+| [懂球帝 / Dongqiudi](services/dongqiudi.md) | 仅 pc.dongqiudi.com：懂球帝 PC 体育内容网页和客户端介绍，不代表完整 App 流量。 | [获取地址](services/dongqiudi.md#规则地址) · [查看规则](ruleset/Dongqiudi.yaml) |
 
 ### 支付与其他
 
@@ -169,6 +171,7 @@
 | [搜狗输入法手机版 / Sogou Mobile IME](services/sogou-mobile-ime.md) | 仅 shouji.sogou.com 的手机产品官网、下载介绍与帮助入口，不代表完整 App 流量。 | [获取地址](services/sogou-mobile-ime.md#规则地址) · [查看规则](ruleset/SogouMobileIME.yaml) |
 | [网易有道词典 / Youdao Dictionary](services/youdao-dictionary.md) | 仅 dict.youdao.com 的网易有道同主机的公开词典、查词与网页翻译入口，不代表完整 App 流量。 | [获取地址](services/youdao-dictionary.md#规则地址) · [查看规则](ruleset/YoudaoDictionary.yaml) |
 | [爱企查 / Aiqicha](services/aiqicha.md) | 仅 aiqicha.baidu.com：爱企查官网、同主机交易和公开政策入口，不代表完整 App 流量。 | [获取地址](services/aiqicha.md#规则地址) · [查看规则](ruleset/Aiqicha.yaml) |
+| [墨迹天气 / Moji Weather](services/moji-weather.md) | 仅 www.moji.com：墨迹官网和同主机 App 介绍页，不代表完整 App 流量。 | [获取地址](services/moji-weather.md#规则地址) · [查看规则](ruleset/MojiWeather.yaml) |
 
 ### 教育
 

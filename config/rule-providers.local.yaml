@@ -428,6 +428,18 @@ rule-providers:
     type: file
     behavior: classical
     path: ./ruleset/Aiqicha.yaml
+  Xiachufang:
+    type: file
+    behavior: classical
+    path: ./ruleset/Xiachufang.yaml
+  MojiWeather:
+    type: file
+    behavior: classical
+    path: ./ruleset/MojiWeather.yaml
+  Dongqiudi:
+    type: file
+    behavior: classical
+    path: ./ruleset/Dongqiudi.yaml
   Kuaikan:
     type: file
     behavior: classical

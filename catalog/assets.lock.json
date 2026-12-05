@@ -515,6 +515,21 @@
       "rulesSha256": "77687a57f81b77acd94c76e6d1aca4c42a0e09123771f4e08c935fb75b743ae3",
       "ruleCount": 1
     },
+    "ruleset/Xiachufang.yaml": {
+      "sha256": "1ee6e0e9cf5471f2ffac14da4602faa72eff6d136866e448412cd9a52d340d5b",
+      "rulesSha256": "fa696dc95f35e6b610e2b4a55457e7eef91572883bc06f14c4f2dddef0d44612",
+      "ruleCount": 1
+    },
+    "ruleset/MojiWeather.yaml": {
+      "sha256": "b7e251c00f7beea50ef12ab02201004b12e28e8ad197d76daba2c05a2b2b698a",
+      "rulesSha256": "0035ff824ee58e0b78a24d9b2cea10a29dc1dd0cf5ce5e4bbe44ae787b01d222",
+      "ruleCount": 1
+    },
+    "ruleset/Dongqiudi.yaml": {
+      "sha256": "8c701a4384e7191a773c7a88329b789dd61e0c0836fa19ad178fa034b80ad8d1",
+      "rulesSha256": "fe0510e99154940aaa18a06e6fb46dbf741ceedee9412951335e60ab965c9016",
+      "ruleCount": 1
+    },
     "ruleset/Kuaikan.yaml": {
       "sha256": "912b48c2e2943d59e455c48e7ea5538158575eaa9e5f94cfcd910bcf99c19db3",
       "rulesSha256": "1921c792cc219ddced681e16fea676f816b66588a8567034cb29931ed190ec6a",
@@ -541,10 +556,10 @@
       "ruleCount": 142
     }
   },
-  "readmeCatalogSha256": "81fcf0a52c748985dcae91b51ecc91c201b34d7d40468d29a12979d4d2eb1458",
+  "readmeCatalogSha256": "73baa8a89b729084531bd59c6076fc7405546495ee89412214be1fb80773f3f5",
   "artifacts": {
-    "config/rule-providers.local.yaml": "3bc63d6316cada3cdfedd55bd1261e8c672be1d3c5619b427c63b5a1867554bb",
-    "config/rule-providers.remote.yaml": "b993fa8485241d0c13453deb9bb835d44c8d5dc0fd3e9086452365827b32d083",
+    "config/rule-providers.local.yaml": "2af4b43c7f89c165fab791c7e9e2a5990d273b715da7eb0f1df7908ce0bceb85",
+    "config/rule-providers.remote.yaml": "60dbc6d791f0fd4e6b534eab498533a10b931787e6b4c8dce1836804fab20865",
     "services/siri-ai.md": "ce89c6c56fc80f0be2fbc42f4958f4350878118d2bd776178472411296e03f51",
     "services/openai.md": "8fdd689c9dd39faa2b2c666c2323c81ab711a8186b4441417d8a424f3e52f59f",
     "services/claude.md": "a09a8ef15d9028416b219c549bce86557eed0eaa2edf1d4e8679766306a46867",
@@ -648,11 +663,14 @@
     "services/dedao.md": "8ddc1d301c68682b4d18e9ad1b6ac3cee3af5d72e9d34d8a78489673c6a927c4",
     "services/damai.md": "f509f100c56aa85b16c60e2918552731f5fc7864846c28dbfc3e13b6239f479b",
     "services/aiqicha.md": "432f0677a64b456f62b537403f19f672e4cee4c9c53395a26dc8fa90c6016ddb",
+    "services/xiachufang.md": "fd9e4b442b848bb3bae01423a8a7f1e867a90d1c8d456ec031c134e7db0adadf",
+    "services/moji-weather.md": "555ae97c4efbe7ab35925bb5d6d9860ad0f41ff8d9eb4052bcb8cc2a52957024",
+    "services/dongqiudi.md": "581fc7a43a1bca19956e60aba975842328ac3088f8f0b34c3e527cbd314a2ac1",
     "services/kuaikan.md": "451a9fb100d1402a6fc8cab26bc156c0b53e56bfcc0621d1001a271492634f96",
     "services/privacy.md": "677ec7910c10d5cb900992d78ba004f672d8f9479589da491ac8f8c7ad266d39",
     "services/hijacking.md": "294b35a9c87f5cc35f823b0e27f7a9d6b630ce89de2dd700c87f06fdc94a2c6b",
     "services/china-max.md": "6643add76f147982fc7eeb99de07c76ed94db354f765715c02ad8f8e099ecf9d",
     "services/lan.md": "d1f6618a4aff08dcbe661249968b8cc0468049a6dd378868570632dbcbb73653",
-    "catalog/index.json": "652e651227350657931585da9a41a775461ccb236202130df2b13c89fa4c932f"
+    "catalog/index.json": "a4602b06a876e69d54e44f4e8369ee7cdc25638c73a8969d926c09162923c494"
   }
 }
