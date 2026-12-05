@@ -330,5 +330,9 @@
   "Aiqicha": {
     "path": "ruleset/Aiqicha.yaml",
     "behavior": "classical"
+  },
+  "Kuaikan": {
+    "path": "ruleset/Kuaikan.yaml",
+    "behavior": "classical"
   }
 }
