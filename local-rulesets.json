@@ -330,5 +330,9 @@
   "Aiqicha": {
     "path": "ruleset/Aiqicha.yaml",
     "behavior": "classical"
+  },
+  "Xiachufang": {
+    "path": "ruleset/Xiachufang.yaml",
+    "behavior": "classical"
   }
 }

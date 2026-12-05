@@ -1548,6 +1548,21 @@
       "ruleCount": 1
     },
     {
+      "id": "xiachufang",
+      "provider": "Xiachufang",
+      "name": "下厨房 / Xiachufang",
+      "category": "生活服务",
+      "description": "仅 www.xiachufang.com：下厨房官网、菜谱网页和同主机隐私政策入口，不代表完整 App 流量。",
+      "policyLabel": "公开入口：默认直连，可选代理",
+      "warning": "仅官网主机的全部路径随组，包括菜谱网页和同主机隐私政策请求。移动站、另域图片和脚本、第三方登录或其他服务主机不另纳入。未实测登录、发布、订阅、付款或原生 App 流量。 规则按主机匹配，不按 URL 路径或进程匹配；跨主机页面或资源独立匹配，可能使用不同出口。[官方依据与范围](../research/Xiachufang-routing.md)。",
+      "path": "ruleset/Xiachufang.yaml",
+      "policy": "🍳 下厨房",
+      "rawUrl": "https://raw.githubusercontent.com/BrownieCoder/proxy-rulesets/main/ruleset/Xiachufang.yaml",
+      "sourceUrl": "https://github.com/BrownieCoder/proxy-rulesets/blob/main/ruleset/Xiachufang.yaml",
+      "page": "services/xiachufang.md",
+      "ruleCount": 1
+    },
+    {
       "id": "privacy",
       "provider": "Privacy",
       "name": "隐私拦截",
