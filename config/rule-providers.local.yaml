@@ -428,3 +428,7 @@ rule-providers:
     type: file
     behavior: classical
     path: ./ruleset/Aiqicha.yaml
+  Xiachufang:
+    type: file
+    behavior: classical
+    path: ./ruleset/Xiachufang.yaml

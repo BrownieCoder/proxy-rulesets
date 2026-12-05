@@ -927,6 +927,15 @@
     "warning": "同主机所有路径（含官网、交易协议和同主机隐私入口请求）随组；无法按 URL 路径区分同主机 API。另域百度通用隐私、登录、静态资源及其他业务主机不另纳入。未验证脚本渲染、企业查询、登录、会员、付款或原生 App 流量。 规则按主机匹配，不按 URL 路径或进程匹配；跨主机页面或资源独立匹配，可能使用不同出口。[官方依据与范围](../research/Aiqicha-routing.md)。"
   },
   {
+    "id": "xiachufang",
+    "provider": "Xiachufang",
+    "name": "下厨房 / Xiachufang",
+    "category": "生活服务",
+    "description": "仅 www.xiachufang.com：下厨房官网、菜谱网页和同主机隐私政策入口，不代表完整 App 流量。",
+    "policyLabel": "公开入口：默认直连，可选代理",
+    "warning": "官网主机全部路径随组，包括菜谱、隐私政策和登录发起入口（手机／邮箱 `/auth/login/`、QQ／微博 `/social/`）。后续若请求另域认证主机，按该主机独立匹配；移动站、另域资源和其他主机也维持原路由。仅核对公开页面和链接，未实测认证流程、发布、订阅、付款或原生 App 流量。 规则按主机匹配，不按 URL 路径或进程匹配；跨主机页面或资源独立匹配，可能使用不同出口。[官方依据与范围](../research/Xiachufang-routing.md)。"
+  },
+  {
     "id": "privacy",
     "provider": "Privacy",
     "name": "隐私拦截",
