@@ -5340,6 +5340,22 @@ def validate_xiachufang(root: Path = ROOT) -> None:
     )
 
 
+def validate_moji_weather(root: Path = ROOT) -> None:
+    from public_app import validate_public_app
+
+    parse_policy_groups(root)
+    validate_public_app(
+        root, provider="MojiWeather", target="🌦 墨迹天气",
+        host="www.moji.com",
+        controls=(
+            "moji.com", "html5.moji.com", "tianqi.moji.com",
+            "w3-cdn-files.moji.com", "oss4bpc.moji.com", "www.mojicb.com",
+            "h5tq.moji.com", "download.moji001.com", "designer.moji.com",
+            "miniweb.cntv.cn",
+        ),
+    )
+
+
 def validate_tree(root: Path = ROOT) -> int:
     sources = json.loads((root / "sources.json").read_text(encoding="utf-8"))
     local_sources = json.loads((root / "local-rulesets.json").read_text(encoding="utf-8"))
@@ -5447,6 +5463,7 @@ def validate_tree(root: Path = ROOT) -> int:
     validate_damai(root)
     validate_aiqicha(root)
     validate_xiachufang(root)
+    validate_moji_weather(root)
     from generate_catalog import generate
     generate(root)
     validate_siri_ai(root)

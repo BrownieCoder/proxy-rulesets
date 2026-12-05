@@ -334,5 +334,9 @@
   "Xiachufang": {
     "path": "ruleset/Xiachufang.yaml",
     "behavior": "classical"
+  },
+  "MojiWeather": {
+    "path": "ruleset/MojiWeather.yaml",
+    "behavior": "classical"
   }
 }
