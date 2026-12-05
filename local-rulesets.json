@@ -331,6 +331,14 @@
     "path": "ruleset/Aiqicha.yaml",
     "behavior": "classical"
   },
+  "Xiachufang": {
+    "path": "ruleset/Xiachufang.yaml",
+    "behavior": "classical"
+  },
+  "MojiWeather": {
+    "path": "ruleset/MojiWeather.yaml",
+    "behavior": "classical"
+  },
   "Dongqiudi": {
     "path": "ruleset/Dongqiudi.yaml",
     "behavior": "classical"
