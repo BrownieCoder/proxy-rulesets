@@ -5402,6 +5402,7 @@ def validate_baidu_wenku(root: Path = ROOT) -> None:
             "tanbi.baidu.com", "wk.baidu.com", "passport.baidu.com",
             "wappass.baidu.com", "www.baidu.com", "map.baidu.com",
             "pan.baidu.com",
+            "converter.baidu.com", "box.baidu.com",
         ),
     )
 
