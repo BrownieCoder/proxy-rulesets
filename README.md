@@ -140,6 +140,7 @@
 | [大麦 / Damai](services/damai.md) | 仅 www.damai.cn：大麦官网和同主机公开页面，不代表完整 App 流量。 | [获取地址](services/damai.md#规则地址) · [查看规则](ruleset/Damai.yaml) |
 | [下厨房 / Xiachufang](services/xiachufang.md) | 仅 www.xiachufang.com：下厨房官网、菜谱网页和同主机隐私政策入口，不代表完整 App 流量。 | [获取地址](services/xiachufang.md#规则地址) · [查看规则](ruleset/Xiachufang.yaml) |
 | [懂球帝 / Dongqiudi](services/dongqiudi.md) | 仅 pc.dongqiudi.com：懂球帝 PC 体育内容网页和客户端介绍，不代表完整 App 流量。 | [获取地址](services/dongqiudi.md#规则地址) · [查看规则](ruleset/Dongqiudi.yaml) |
+| [快递100 / Kuaidi100](services/kuaidi100.md) | 仅 www.kuaidi100.com：快递100消费者 App 对应的电脑官网，不代表完整 App 流量。 | [获取地址](services/kuaidi100.md#规则地址) · [查看规则](ruleset/Kuaidi100.yaml) |
 
 ### 支付与其他
 

@@ -5457,6 +5457,22 @@ def validate_qq_browser(root: Path = ROOT) -> None:
     )
 
 
+def validate_kuaidi100(root: Path = ROOT) -> None:
+    from public_app import validate_public_app
+
+    parse_policy_groups(root)
+    validate_public_app(
+        root, provider="Kuaidi100", target="📦 快递100",
+        host="www.kuaidi100.com",
+        controls=(
+            "kuaidi100.com", "m.kuaidi100.com", "api.kuaidi100.com",
+            "poll.kuaidi100.com", "b.kuaidi100.com", "www.sf-express.com",
+            "www.yto.net.cn", "www.zto.com", "www.sto.cn",
+            "www.jd.com",
+        ),
+    )
+
+
 def validate_tree(root: Path = ROOT) -> int:
     sources = json.loads((root / "sources.json").read_text(encoding="utf-8"))
     local_sources = json.loads((root / "local-rulesets.json").read_text(encoding="utf-8"))
@@ -5571,6 +5587,7 @@ def validate_tree(root: Path = ROOT) -> int:
     validate_lofter(root)
     validate_baidu_wenku(root)
     validate_qq_browser(root)
+    validate_kuaidi100(root)
     from generate_catalog import generate
     generate(root)
     validate_siri_ai(root)

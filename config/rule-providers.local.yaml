@@ -460,3 +460,7 @@ rule-providers:
     type: file
     behavior: classical
     path: ./ruleset/QQBrowser.yaml
+  Kuaidi100:
+    type: file
+    behavior: classical
+    path: ./ruleset/Kuaidi100.yaml
