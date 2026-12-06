@@ -366,5 +366,9 @@
   "Maimai": {
     "path": "ruleset/Maimai.yaml",
     "behavior": "classical"
+  },
+  "Soul": {
+    "path": "ruleset/Soul.yaml",
+    "behavior": "classical"
   }
 }
