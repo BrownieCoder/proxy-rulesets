@@ -1026,6 +1026,15 @@
     "warning": "官网主机的全部路径随组，同主机的查询、寄件、开放平台介绍和企业服务页面请求也会匹配。另域 API、商家服务和其他快递公司不随组。未查运单、下单、登录、调用 API、支付或实测原生 App 流量。 规则按主机匹配，不按 URL 路径或进程匹配；跨主机请求独立匹配，可能使用不同出口。[官方依据与范围](../research/Kuaidi100-routing.md)。"
   },
   {
+    "id": "zuoyebang",
+    "provider": "Zuoyebang",
+    "name": "作业帮 / Zuoyebang",
+    "category": "教育",
+    "description": "仅 www.zybang.com：作业帮官网的 App 介绍和同主机产品页面，不代表完整 App 流量。",
+    "policyLabel": "公开入口：默认直连，可选代理",
+    "warning": "官网主机的全部路径随组，包括同主机的作业帮 App 介绍、企业信息和其他产品页面。App Store 所列另域开发者网站、隐私政策、会员协议及另域产品和素材不随组。未下载安装、登录、拍照搜题、上课、订阅、支付或实测原生 App 流量。 规则按主机匹配，不按 URL 路径或进程匹配；跨主机请求独立匹配，可能使用不同出口。[官方依据与范围](../research/Zuoyebang-routing.md)。"
+  },
+  {
     "id": "privacy",
     "provider": "Privacy",
     "name": "隐私拦截",

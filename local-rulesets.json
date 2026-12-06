@@ -374,5 +374,9 @@
   "Kuaidi100": {
     "path": "ruleset/Kuaidi100.yaml",
     "behavior": "classical"
+  },
+  "Zuoyebang": {
+    "path": "ruleset/Zuoyebang.yaml",
+    "behavior": "classical"
   }
 }
