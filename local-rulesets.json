@@ -370,5 +370,9 @@
   "Soul": {
     "path": "ruleset/Soul.yaml",
     "behavior": "classical"
+  },
+  "Kuaidi100": {
+    "path": "ruleset/Kuaidi100.yaml",
+    "behavior": "classical"
   }
 }
