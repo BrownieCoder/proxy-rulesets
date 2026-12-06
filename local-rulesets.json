@@ -354,5 +354,9 @@
   "LOFTER": {
     "path": "ruleset/LOFTER.yaml",
     "behavior": "classical"
+  },
+  "BaiduWenku": {
+    "path": "ruleset/BaiduWenku.yaml",
+    "behavior": "classical"
   }
 }

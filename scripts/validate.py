@@ -5423,6 +5423,23 @@ def validate_lofter(root: Path = ROOT) -> None:
     )
 
 
+def validate_baidu_wenku(root: Path = ROOT) -> None:
+    from public_app import validate_public_app
+
+    parse_policy_groups(root)
+    validate_public_app(
+        root, provider="BaiduWenku", target="📚 百度文库",
+        host="wenku.baidu.com",
+        controls=(
+            "wkstatic.bdimg.com", "edu-wenku.bdimg.com", "hm.baidu.com",
+            "tanbi.baidu.com", "wk.baidu.com", "passport.baidu.com",
+            "wappass.baidu.com", "www.baidu.com", "map.baidu.com",
+            "pan.baidu.com",
+            "converter.baidu.com", "box.baidu.com",
+        ),
+    )
+
+
 def validate_tree(root: Path = ROOT) -> int:
     sources = json.loads((root / "sources.json").read_text(encoding="utf-8"))
     local_sources = json.loads((root / "local-rulesets.json").read_text(encoding="utf-8"))
@@ -5535,6 +5552,7 @@ def validate_tree(root: Path = ROOT) -> int:
     validate_kuaikan(root)
     validate_t3_go(root)
     validate_lofter(root)
+    validate_baidu_wenku(root)
     from generate_catalog import generate
     generate(root)
     validate_siri_ai(root)

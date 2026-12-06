@@ -452,3 +452,7 @@ rule-providers:
     type: file
     behavior: classical
     path: ./ruleset/LOFTER.yaml
+  BaiduWenku:
+    type: file
+    behavior: classical
+    path: ./ruleset/BaiduWenku.yaml
