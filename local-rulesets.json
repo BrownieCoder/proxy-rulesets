@@ -362,5 +362,9 @@
   "QQBrowser": {
     "path": "ruleset/QQBrowser.yaml",
     "behavior": "classical"
+  },
+  "Soul": {
+    "path": "ruleset/Soul.yaml",
+    "behavior": "classical"
   }
 }

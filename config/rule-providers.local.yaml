@@ -460,3 +460,7 @@ rule-providers:
     type: file
     behavior: classical
     path: ./ruleset/QQBrowser.yaml
+  Soul:
+    type: file
+    behavior: classical
+    path: ./ruleset/Soul.yaml

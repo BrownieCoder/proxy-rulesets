@@ -1668,6 +1668,21 @@
       "ruleCount": 1
     },
     {
+      "id": "soul",
+      "provider": "Soul",
+      "name": "Soul / Soul App",
+      "category": "社交",
+      "description": "仅 www.soulapp.cn：Soul 官网及其同主机公开介绍，不代表完整 App 流量。",
+      "policyLabel": "公开入口：默认直连，可选代理",
+      "warning": "官网主机的全部路径随组，包括同主机的公司、招聘及产品介绍。另域 PC 介绍、隐私政策、订阅协议、图片和脚本不随组；未核实客户端的聊天、登录或接口主机。未下载安装、登录、聊天、付款或实测原生 App 流量。 规则按主机匹配，不按 URL 路径或进程匹配；跨主机请求独立匹配，可能使用不同出口。[官方依据与范围](../research/Soul-routing.md)。",
+      "path": "ruleset/Soul.yaml",
+      "policy": "💬 Soul",
+      "rawUrl": "https://raw.githubusercontent.com/BrownieCoder/proxy-rulesets/main/ruleset/Soul.yaml",
+      "sourceUrl": "https://github.com/BrownieCoder/proxy-rulesets/blob/main/ruleset/Soul.yaml",
+      "page": "services/soul.md",
+      "ruleCount": 1
+    },
+    {
       "id": "privacy",
       "provider": "Privacy",
       "name": "隐私拦截",
