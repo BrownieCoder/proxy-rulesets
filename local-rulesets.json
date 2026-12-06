@@ -346,5 +346,9 @@
   "Kuaikan": {
     "path": "ruleset/Kuaikan.yaml",
     "behavior": "classical"
+  },
+  "LOFTER": {
+    "path": "ruleset/LOFTER.yaml",
+    "behavior": "classical"
   }
 }

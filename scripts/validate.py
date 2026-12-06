@@ -5390,6 +5390,22 @@ def validate_kuaikan(root: Path = ROOT) -> None:
     )
 
 
+def validate_lofter(root: Path = ROOT) -> None:
+    from public_app import validate_public_app
+
+    parse_policy_groups(root)
+    validate_public_app(
+        root, provider="LOFTER", target="🎨 网易 LOFTER",
+        host="www.lofter.com",
+        controls=(
+            "lofter.com", "lofter.lf127.net", "urswebzj.nosdn.127.net",
+            "easyreadfs.nosdn.127.net", "s6.music.126.net", "l.bst.126.net",
+            "gb.corp.163.com", "login.163.com", "mail.163.com",
+            "music.163.com",
+        ),
+    )
+
+
 def validate_tree(root: Path = ROOT) -> int:
     sources = json.loads((root / "sources.json").read_text(encoding="utf-8"))
     local_sources = json.loads((root / "local-rulesets.json").read_text(encoding="utf-8"))
@@ -5500,6 +5516,7 @@ def validate_tree(root: Path = ROOT) -> int:
     validate_moji_weather(root)
     validate_dongqiudi(root)
     validate_kuaikan(root)
+    validate_lofter(root)
     from generate_catalog import generate
     generate(root)
     validate_siri_ai(root)
