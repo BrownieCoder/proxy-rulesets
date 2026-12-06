@@ -14,5 +14,6 @@ class QQBrowserContract(contract.PublicAppContract):
         "m4.publicimg.browser.qq.com", "kandian-1258344701.file.myqcloud.com", "bak.res.qq.com",
         "rule.tencent.com", "privacy.tencent.com", "privacy.qq.com",
         "shurufa.sogou.com", "v.qq.com",
+        "mb.qq.com", "res.imtt.qq.com",
     )
     gate = staticmethod(validate_qq_browser)
