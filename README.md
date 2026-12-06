@@ -172,6 +172,7 @@
 | [网易有道词典 / Youdao Dictionary](services/youdao-dictionary.md) | 仅 dict.youdao.com 的网易有道同主机的公开词典、查词与网页翻译入口，不代表完整 App 流量。 | [获取地址](services/youdao-dictionary.md#规则地址) · [查看规则](ruleset/YoudaoDictionary.yaml) |
 | [爱企查 / Aiqicha](services/aiqicha.md) | 仅 aiqicha.baidu.com：爱企查官网、同主机交易和公开政策入口，不代表完整 App 流量。 | [获取地址](services/aiqicha.md#规则地址) · [查看规则](ruleset/Aiqicha.yaml) |
 | [墨迹天气 / Moji Weather](services/moji-weather.md) | 仅 www.moji.com：墨迹官网和同主机 App 介绍页，不代表完整 App 流量。 | [获取地址](services/moji-weather.md#规则地址) · [查看规则](ruleset/MojiWeather.yaml) |
+| [QQ 浏览器 / QQ Browser](services/qq-browser.md) | 仅 browser.qq.com：QQ 浏览器官网及手机版、桌面版公开介绍，不代表完整 App 流量。 | [获取地址](services/qq-browser.md#规则地址) · [查看规则](ruleset/QQBrowser.yaml) |
 
 ### 教育
 

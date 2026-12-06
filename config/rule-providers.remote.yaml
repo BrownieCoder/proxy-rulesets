@@ -666,3 +666,9 @@ rule-providers:
     url: https://raw.githubusercontent.com/BrownieCoder/proxy-rulesets/main/ruleset/Kuaikan.yaml
     interval: 86400
     path: ./ruleset-cache/Kuaikan.yaml
+  QQBrowser:
+    type: http
+    behavior: classical
+    url: https://raw.githubusercontent.com/BrownieCoder/proxy-rulesets/main/ruleset/QQBrowser.yaml
+    interval: 86400
+    path: ./ruleset-cache/QQBrowser.yaml

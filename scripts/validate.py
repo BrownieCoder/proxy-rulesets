@@ -5390,6 +5390,22 @@ def validate_kuaikan(root: Path = ROOT) -> None:
     )
 
 
+def validate_qq_browser(root: Path = ROOT) -> None:
+    from public_app import validate_public_app
+
+    parse_policy_groups(root)
+    validate_public_app(
+        root, provider="QQBrowser", target="🌐 QQ 浏览器",
+        host="browser.qq.com",
+        controls=(
+            "qq.com", "www.qq.com", "m.browser.qq.com",
+            "m4.publicimg.browser.qq.com", "kandian-1258344701.file.myqcloud.com", "bak.res.qq.com",
+            "rule.tencent.com", "privacy.tencent.com", "privacy.qq.com",
+            "shurufa.sogou.com", "v.qq.com",
+        ),
+    )
+
+
 def validate_tree(root: Path = ROOT) -> int:
     sources = json.loads((root / "sources.json").read_text(encoding="utf-8"))
     local_sources = json.loads((root / "local-rulesets.json").read_text(encoding="utf-8"))
@@ -5500,6 +5516,7 @@ def validate_tree(root: Path = ROOT) -> int:
     validate_moji_weather(root)
     validate_dongqiudi(root)
     validate_kuaikan(root)
+    validate_qq_browser(root)
     from generate_catalog import generate
     generate(root)
     validate_siri_ai(root)

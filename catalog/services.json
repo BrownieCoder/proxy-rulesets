@@ -963,6 +963,15 @@
     "warning": "仅官网主机的全部路径随组，包括榜单、分类、用户协议和同主机请求。另域图片、脚本样式、营销和其他服务主机不另纳入。未实测登录、付费阅读、会员、购买或原生 App 流量。 规则按主机匹配，不按 URL 路径或进程匹配；跨主机页面或资源独立匹配，可能使用不同出口。[官方依据与范围](../research/Kuaikan-routing.md)。"
   },
   {
+    "id": "qq-browser",
+    "provider": "QQBrowser",
+    "name": "QQ 浏览器 / QQ Browser",
+    "category": "工具",
+    "description": "仅 browser.qq.com：QQ 浏览器官网及手机版、桌面版公开介绍，不代表完整 App 流量。",
+    "policyLabel": "公开入口：默认直连，可选代理",
+    "warning": "仅官网主机的全部路径随组。另域隐私、素材、辅助服务及浏览器访问的第三方网站不随组；不按浏览器进程匹配。未下载安装、调用搜索、登录、上传文件或实测原生客户端流量。 规则按主机匹配，不按 URL 路径或进程匹配；跨主机请求独立匹配，可能使用不同出口。[官方依据与范围](../research/QQBrowser-routing.md)。"
+  },
+  {
     "id": "privacy",
     "provider": "Privacy",
     "name": "隐私拦截",

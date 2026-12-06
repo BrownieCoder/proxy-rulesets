@@ -346,5 +346,9 @@
   "Kuaikan": {
     "path": "ruleset/Kuaikan.yaml",
     "behavior": "classical"
+  },
+  "QQBrowser": {
+    "path": "ruleset/QQBrowser.yaml",
+    "behavior": "classical"
   }
 }
