@@ -684,3 +684,9 @@ rule-providers:
     url: https://raw.githubusercontent.com/BrownieCoder/proxy-rulesets/main/ruleset/BaiduWenku.yaml
     interval: 86400
     path: ./ruleset-cache/BaiduWenku.yaml
+  QQBrowser:
+    type: http
+    behavior: classical
+    url: https://raw.githubusercontent.com/BrownieCoder/proxy-rulesets/main/ruleset/QQBrowser.yaml
+    interval: 86400
+    path: ./ruleset-cache/QQBrowser.yaml

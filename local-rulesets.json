@@ -358,5 +358,9 @@
   "BaiduWenku": {
     "path": "ruleset/BaiduWenku.yaml",
     "behavior": "classical"
+  },
+  "QQBrowser": {
+    "path": "ruleset/QQBrowser.yaml",
+    "behavior": "classical"
   }
 }
