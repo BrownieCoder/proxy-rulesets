@@ -347,6 +347,10 @@
     "path": "ruleset/Kuaikan.yaml",
     "behavior": "classical"
   },
+  "T3Go": {
+    "path": "ruleset/T3Go.yaml",
+    "behavior": "classical"
+  },
   "LOFTER": {
     "path": "ruleset/LOFTER.yaml",
     "behavior": "classical"

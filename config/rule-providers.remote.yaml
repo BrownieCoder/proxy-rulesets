@@ -666,6 +666,12 @@ rule-providers:
     url: https://raw.githubusercontent.com/BrownieCoder/proxy-rulesets/main/ruleset/Kuaikan.yaml
     interval: 86400
     path: ./ruleset-cache/Kuaikan.yaml
+  T3Go:
+    type: http
+    behavior: classical
+    url: https://raw.githubusercontent.com/BrownieCoder/proxy-rulesets/main/ruleset/T3Go.yaml
+    interval: 86400
+    path: ./ruleset-cache/T3Go.yaml
   LOFTER:
     type: http
     behavior: classical
