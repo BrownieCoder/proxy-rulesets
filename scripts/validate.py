@@ -5457,6 +5457,22 @@ def validate_qq_browser(root: Path = ROOT) -> None:
     )
 
 
+def validate_maimai(root: Path = ROOT) -> None:
+    from public_app import validate_public_app
+
+    parse_policy_groups(root)
+    validate_public_app(
+        root, provider="Maimai", target="💼 脉脉",
+        host="maimai.cn",
+        controls=(
+            "www.maimai.cn", "m.maimai.cn", "h3.maimai.cn",
+            "i9.taou.com", "s.taou.com", "maimai.jobs.feishu.cn",
+            "www.zhipin.com", "www.zhaopin.com", "www.liepin.com",
+            "mp.weixin.qq.com",
+        ),
+    )
+
+
 def validate_tree(root: Path = ROOT) -> int:
     sources = json.loads((root / "sources.json").read_text(encoding="utf-8"))
     local_sources = json.loads((root / "local-rulesets.json").read_text(encoding="utf-8"))
@@ -5571,6 +5587,7 @@ def validate_tree(root: Path = ROOT) -> int:
     validate_lofter(root)
     validate_baidu_wenku(root)
     validate_qq_browser(root)
+    validate_maimai(root)
     from generate_catalog import generate
     generate(root)
     validate_siri_ai(root)
