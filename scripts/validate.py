@@ -5468,6 +5468,7 @@ def validate_maimai(root: Path = ROOT) -> None:
             "www.maimai.cn", "m.maimai.cn", "h3.maimai.cn",
             "i9.taou.com", "s.taou.com", "maimai.jobs.feishu.cn",
             "www.zhipin.com", "www.zhaopin.com", "www.liepin.com",
+            "mp.weixin.qq.com",
         ),
     )
 
