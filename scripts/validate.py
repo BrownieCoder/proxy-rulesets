@@ -5469,6 +5469,7 @@ def validate_soul(root: Path = ROOT) -> None:
             "china-img.soulapp.cn", "s1-cdn.soulapp.cn", "official-cdn.soulapp.cn",
             "themis.soulapp.cn", "www.lofter.com", "weibo.com",
             "weixin.qq.com",
+            "soulapp.jobs.feishu.cn",
         ),
     )
 
