@@ -14,5 +14,7 @@ class Kuaidi100Contract(contract.PublicAppContract):
         "poll.kuaidi100.com", "b.kuaidi100.com", "www.sf-express.com",
         "www.yto.net.cn", "www.zto.com", "www.sto.cn",
         "www.jd.com",
+        "sso.kuaidi100.com", "buyer.kuaidi100.com",
+        "cdn.kuaidi100.com", "wx.kuaidi100.com",
     )
     gate = staticmethod(validate_kuaidi100)
