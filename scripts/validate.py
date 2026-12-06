@@ -5399,6 +5399,7 @@ def validate_t3_go(root: Path = ROOT) -> None:
         host="www.t3go.cn",
         controls=(
             "t3go.cn", "static.t3go.cn", "tx-t3propublic.t3go.cn",
+            "shanghu.t3go.cn",
             "www.didiglobal.com", "map.baidu.com", "www.amap.com",
             "www.meituan.com", "www.ctrip.com", "m.ly.com",
         ),
