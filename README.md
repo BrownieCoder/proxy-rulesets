@@ -115,6 +115,8 @@
 | [虎扑 / Hupu](services/hupu.md) | 仅 www.hupu.com：虎扑公开门户和同主机协议，不代表完整 App 流量。 | [获取地址](services/hupu.md#规则地址) · [查看规则](ruleset/Hupu.yaml) |
 | [百度贴吧 / Baidu Tieba](services/baidu-tieba.md) | 仅 tieba.baidu.com：百度贴吧的开发者网站和同主机客户端协议入口，不代表完整 App 流量。 | [获取地址](services/baidu-tieba.md#规则地址) · [查看规则](ruleset/BaiduTieba.yaml) |
 | [网易 LOFTER / NetEase LOFTER](services/lofter.md) | 仅 www.lofter.com：网易 LOFTER 官网、同主机登录入口和公开政策，不代表完整 App 流量。 | [获取地址](services/lofter.md#规则地址) · [查看规则](ruleset/LOFTER.yaml) |
+| [脉脉 / Maimai](services/maimai.md) | 仅 maimai.cn：脉脉官网及其同主机公开入口，不代表完整 App 流量。 | [获取地址](services/maimai.md#规则地址) · [查看规则](ruleset/Maimai.yaml) |
+| [Soul / Soul App](services/soul.md) | 仅 www.soulapp.cn：Soul 官网及其同主机公开介绍，不代表完整 App 流量。 | [获取地址](services/soul.md#规则地址) · [查看规则](ruleset/Soul.yaml) |
 
 ### 生活服务
 
@@ -140,6 +142,7 @@
 | [大麦 / Damai](services/damai.md) | 仅 www.damai.cn：大麦官网和同主机公开页面，不代表完整 App 流量。 | [获取地址](services/damai.md#规则地址) · [查看规则](ruleset/Damai.yaml) |
 | [下厨房 / Xiachufang](services/xiachufang.md) | 仅 www.xiachufang.com：下厨房官网、菜谱网页和同主机隐私政策入口，不代表完整 App 流量。 | [获取地址](services/xiachufang.md#规则地址) · [查看规则](ruleset/Xiachufang.yaml) |
 | [懂球帝 / Dongqiudi](services/dongqiudi.md) | 仅 pc.dongqiudi.com：懂球帝 PC 体育内容网页和客户端介绍，不代表完整 App 流量。 | [获取地址](services/dongqiudi.md#规则地址) · [查看规则](ruleset/Dongqiudi.yaml) |
+| [快递100 / Kuaidi100](services/kuaidi100.md) | 仅 www.kuaidi100.com：快递100消费者 App 对应的电脑官网，不代表完整 App 流量。 | [获取地址](services/kuaidi100.md#规则地址) · [查看规则](ruleset/Kuaidi100.yaml) |
 
 ### 支付与其他
 

@@ -690,6 +690,24 @@ rule-providers:
     url: https://raw.githubusercontent.com/BrownieCoder/proxy-rulesets/main/ruleset/QQBrowser.yaml
     interval: 86400
     path: ./ruleset-cache/QQBrowser.yaml
+  Maimai:
+    type: http
+    behavior: classical
+    url: https://raw.githubusercontent.com/BrownieCoder/proxy-rulesets/main/ruleset/Maimai.yaml
+    interval: 86400
+    path: ./ruleset-cache/Maimai.yaml
+  Soul:
+    type: http
+    behavior: classical
+    url: https://raw.githubusercontent.com/BrownieCoder/proxy-rulesets/main/ruleset/Soul.yaml
+    interval: 86400
+    path: ./ruleset-cache/Soul.yaml
+  Kuaidi100:
+    type: http
+    behavior: classical
+    url: https://raw.githubusercontent.com/BrownieCoder/proxy-rulesets/main/ruleset/Kuaidi100.yaml
+    interval: 86400
+    path: ./ruleset-cache/Kuaidi100.yaml
   Zuoyebang:
     type: http
     behavior: classical

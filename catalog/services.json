@@ -999,6 +999,33 @@
     "warning": "仅官网主机的全部路径随组。另域隐私、素材、辅助服务及浏览器访问的第三方网站不随组；不按浏览器进程匹配。未下载安装、调用搜索、登录、上传文件或实测原生客户端流量。 规则按主机匹配，不按 URL 路径或进程匹配；跨主机请求独立匹配，可能使用不同出口。[官方依据与范围](../research/QQBrowser-routing.md)。"
   },
   {
+    "id": "maimai",
+    "provider": "Maimai",
+    "name": "脉脉 / Maimai",
+    "category": "社交",
+    "description": "仅 maimai.cn：脉脉官网及其同主机公开入口，不代表完整 App 流量。",
+    "policyLabel": "公开入口：默认直连，可选代理",
+    "warning": "官网主机的全部路径随组，包括同主机的隐私政策页面及同主机上的求职、招聘、社区或商业服务请求。另域素材、飞书招聘入口、脉脉子域和其他招聘平台不随组。未登录、提交简历、发布岗位、购买会员或实测原生 App 流量。 规则按主机匹配，不按 URL 路径或进程匹配；跨主机请求独立匹配，可能使用不同出口。[官方依据与范围](../research/Maimai-routing.md)。"
+  },
+  {
+    "id": "soul",
+    "provider": "Soul",
+    "name": "Soul / Soul App",
+    "category": "社交",
+    "description": "仅 www.soulapp.cn：Soul 官网及其同主机公开介绍，不代表完整 App 流量。",
+    "policyLabel": "公开入口：默认直连，可选代理",
+    "warning": "官网主机的全部路径随组，包括同主机的公司、招聘及产品介绍。另域 PC 介绍、隐私政策、订阅协议、图片和脚本不随组；未核实客户端的聊天、登录或接口主机。未下载安装、登录、聊天、付款或实测原生 App 流量。 规则按主机匹配，不按 URL 路径或进程匹配；跨主机请求独立匹配，可能使用不同出口。[官方依据与范围](../research/Soul-routing.md)。"
+  },
+  {
+    "id": "kuaidi100",
+    "provider": "Kuaidi100",
+    "name": "快递100 / Kuaidi100",
+    "category": "生活服务",
+    "description": "仅 www.kuaidi100.com：快递100消费者 App 对应的电脑官网，不代表完整 App 流量。",
+    "policyLabel": "公开入口：默认直连，可选代理",
+    "warning": "官网主机的全部路径随组，同主机的查询、寄件、开放平台介绍和企业服务页面请求也会匹配。另域 API、商家服务和其他快递公司不随组。未查运单、下单、登录、调用 API、支付或实测原生 App 流量。 规则按主机匹配，不按 URL 路径或进程匹配；跨主机请求独立匹配，可能使用不同出口。[官方依据与范围](../research/Kuaidi100-routing.md)。"
+  },
+  {
     "id": "zuoyebang",
     "provider": "Zuoyebang",
     "name": "作业帮 / Zuoyebang",
