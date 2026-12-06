@@ -5402,6 +5402,7 @@ def validate_lofter(root: Path = ROOT) -> None:
             "easyreadfs.nosdn.127.net", "s6.music.126.net", "l.bst.126.net",
             "gb.corp.163.com", "login.163.com", "mail.163.com",
             "music.163.com",
+            "i.lofter.com", "imglf.lf127.net", "imglf1.lf127.net",
         ),
     )
 
