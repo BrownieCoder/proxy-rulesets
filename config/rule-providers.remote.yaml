@@ -666,3 +666,9 @@ rule-providers:
     url: https://raw.githubusercontent.com/BrownieCoder/proxy-rulesets/main/ruleset/Kuaikan.yaml
     interval: 86400
     path: ./ruleset-cache/Kuaikan.yaml
+  BaiduWenku:
+    type: http
+    behavior: classical
+    url: https://raw.githubusercontent.com/BrownieCoder/proxy-rulesets/main/ruleset/BaiduWenku.yaml
+    interval: 86400
+    path: ./ruleset-cache/BaiduWenku.yaml

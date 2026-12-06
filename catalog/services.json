@@ -963,6 +963,15 @@
     "warning": "仅官网主机的全部路径随组，包括榜单、分类、用户协议和同主机请求。另域图片、脚本样式、营销和其他服务主机不另纳入。未实测登录、付费阅读、会员、购买或原生 App 流量。 规则按主机匹配，不按 URL 路径或进程匹配；跨主机页面或资源独立匹配，可能使用不同出口。[官方依据与范围](../research/Kuaikan-routing.md)。"
   },
   {
+    "id": "baidu-wenku",
+    "provider": "BaiduWenku",
+    "name": "百度文库 / Baidu Wenku",
+    "category": "工具",
+    "description": "仅 wenku.baidu.com：百度文库官网和同主机文档、AI 等公开入口，不代表完整 App 流量。",
+    "policyLabel": "公开入口：默认直连，可选代理",
+    "warning": "仅文库官网主机的全部路径随组，不能按路径区分同主机的文档、AI 或其他请求。另域登录、隐私、素材、地图、网盘及其他百度服务不随组。未实测登录、文档读取或下载、AI 生成、会员付款或原生 App 流量。 规则按主机匹配，不按 URL 路径或进程匹配；跨主机请求独立匹配，可能使用不同出口。[官方依据与范围](../research/BaiduWenku-routing.md)。"
+  },
+  {
     "id": "privacy",
     "provider": "Privacy",
     "name": "隐私拦截",

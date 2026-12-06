@@ -346,5 +346,9 @@
   "Kuaikan": {
     "path": "ruleset/Kuaikan.yaml",
     "behavior": "classical"
+  },
+  "BaiduWenku": {
+    "path": "ruleset/BaiduWenku.yaml",
+    "behavior": "classical"
   }
 }
