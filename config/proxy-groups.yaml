@@ -697,6 +697,12 @@ proxy-groups:
       - DIRECT
       - "🚀 节点选择"
       - "🧭 Final"
+  - name: "💼 脉脉"
+    type: select
+    proxies:
+      - DIRECT
+      - "🚀 节点选择"
+      - "🧭 Final"
   - name: "💬 Soul"
     type: select
     proxies:

@@ -1668,6 +1668,21 @@
       "ruleCount": 1
     },
     {
+      "id": "maimai",
+      "provider": "Maimai",
+      "name": "脉脉 / Maimai",
+      "category": "社交",
+      "description": "仅 maimai.cn：脉脉官网及其同主机公开入口，不代表完整 App 流量。",
+      "policyLabel": "公开入口：默认直连，可选代理",
+      "warning": "官网主机的全部路径随组，包括同主机的隐私政策页面及同主机上的求职、招聘、社区或商业服务请求。另域素材、飞书招聘入口、脉脉子域和其他招聘平台不随组。未登录、提交简历、发布岗位、购买会员或实测原生 App 流量。 规则按主机匹配，不按 URL 路径或进程匹配；跨主机请求独立匹配，可能使用不同出口。[官方依据与范围](../research/Maimai-routing.md)。",
+      "path": "ruleset/Maimai.yaml",
+      "policy": "💼 脉脉",
+      "rawUrl": "https://raw.githubusercontent.com/BrownieCoder/proxy-rulesets/main/ruleset/Maimai.yaml",
+      "sourceUrl": "https://github.com/BrownieCoder/proxy-rulesets/blob/main/ruleset/Maimai.yaml",
+      "page": "services/maimai.md",
+      "ruleCount": 1
+    },
+    {
       "id": "soul",
       "provider": "Soul",
       "name": "Soul / Soul App",
