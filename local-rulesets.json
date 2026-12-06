@@ -362,5 +362,9 @@
   "QQBrowser": {
     "path": "ruleset/QQBrowser.yaml",
     "behavior": "classical"
+  },
+  "Zuoyebang": {
+    "path": "ruleset/Zuoyebang.yaml",
+    "behavior": "classical"
   }
 }

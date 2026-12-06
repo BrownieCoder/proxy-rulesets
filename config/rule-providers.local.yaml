@@ -460,3 +460,7 @@ rule-providers:
     type: file
     behavior: classical
     path: ./ruleset/QQBrowser.yaml
+  Zuoyebang:
+    type: file
+    behavior: classical
+    path: ./ruleset/Zuoyebang.yaml
