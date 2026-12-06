@@ -555,6 +555,16 @@
       "rulesSha256": "92ddbb575dcf4104975be28a4ebb98ad6e81a0d0ed0e0eb9ab5efb545789eee6",
       "ruleCount": 1
     },
+    "ruleset/Maimai.yaml": {
+      "sha256": "76fd414030777ad9cec2b5c45fc4e5aaad33e1af44d3b647222daa286a7bc502",
+      "rulesSha256": "836018586ced216571ff9455be1dc058dc42fc46d8fa17364b8ee214220003eb",
+      "ruleCount": 1
+    },
+    "ruleset/Soul.yaml": {
+      "sha256": "f102858a742b7fc82399be8c9efa54ce09db765a10f19c0e46cc38d632a1850b",
+      "rulesSha256": "d502ddb2fabe13a1fe116427202392798491d6213a59763af288e8e25e78bb18",
+      "ruleCount": 1
+    },
     "ruleset/Kuaidi100.yaml": {
       "sha256": "801003c78c4195a46cd157b2539eb7390f7b2b7f98f8ba04ab936493d36cbc4d",
       "rulesSha256": "f7627f7f3c5ae246fb5df1ea5242ef580219a0e7c02fa7f5707f31e582700a7b",
@@ -581,10 +591,10 @@
       "ruleCount": 142
     }
   },
-  "readmeCatalogSha256": "1afa6585889416dad7f294bc79a62aa2c2990e322fd7663c4f36da78f4457b4b",
+  "readmeCatalogSha256": "5e487bedf653c1e663de8c94c79e7d804974fc5f58a21faeaf099ec0bad0528d",
   "artifacts": {
-    "config/rule-providers.local.yaml": "eb4e1b74469068de55e6a580b8de840d0b24e82e64a8af3cd10d13ee41196c12",
-    "config/rule-providers.remote.yaml": "cd98abac9974e98b4103f49ca89757f9d828cfc2af562e7a1e32518cbddc8167",
+    "config/rule-providers.local.yaml": "685638c558137bed326c8990aae3eaf6ee0254e08655055daf81355b6c9d421f",
+    "config/rule-providers.remote.yaml": "e94e594c4034972d9903ce51666fbb4c88ad9320c7b8d9eddc80b64a94d36999",
     "services/siri-ai.md": "ce89c6c56fc80f0be2fbc42f4958f4350878118d2bd776178472411296e03f51",
     "services/openai.md": "8fdd689c9dd39faa2b2c666c2323c81ab711a8186b4441417d8a424f3e52f59f",
     "services/claude.md": "a09a8ef15d9028416b219c549bce86557eed0eaa2edf1d4e8679766306a46867",
@@ -696,11 +706,13 @@
     "services/lofter.md": "df1f045b9092fa76d78da4b2972e8f8e423d051fd4e5b187ed73660381801588",
     "services/baidu-wenku.md": "5fa7d99f5a910aa2aa75734dcbedf72c730f03e5d1c3569d82e28ffcd046ddf5",
     "services/qq-browser.md": "f89ffd83c0459b0c60b4921f566dc5a6b9d827e3edf8f36240ca6daa369cc4b6",
+    "services/maimai.md": "29ef8ed2fe584dfc297fd236170acaacd05ac6fdd055b1fa36bf598ab0de4f9f",
+    "services/soul.md": "085abd3dcdd20bbd1eda7a7c8672c5a3679e6bb7e2f79c1cc442f78a34627269",
     "services/kuaidi100.md": "bb6daaef80c9acec5744df238f527697b2ca5d2536e7d1aa1a862113bf8b6d5d",
     "services/privacy.md": "677ec7910c10d5cb900992d78ba004f672d8f9479589da491ac8f8c7ad266d39",
     "services/hijacking.md": "294b35a9c87f5cc35f823b0e27f7a9d6b630ce89de2dd700c87f06fdc94a2c6b",
     "services/china-max.md": "6643add76f147982fc7eeb99de07c76ed94db354f765715c02ad8f8e099ecf9d",
     "services/lan.md": "d1f6618a4aff08dcbe661249968b8cc0468049a6dd378868570632dbcbb73653",
-    "catalog/index.json": "1fef28d1631ec98eccf018c726b476f5b6ab949d6a957133259de51e72f0ec4d"
+    "catalog/index.json": "6b8d9cc9d41278d49c2e566bd8173c07e5445d23bb2c1cb49b91b5162d48f55a"
   }
 }

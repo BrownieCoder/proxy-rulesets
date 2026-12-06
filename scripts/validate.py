@@ -5457,6 +5457,39 @@ def validate_qq_browser(root: Path = ROOT) -> None:
     )
 
 
+def validate_maimai(root: Path = ROOT) -> None:
+    from public_app import validate_public_app
+
+    parse_policy_groups(root)
+    validate_public_app(
+        root, provider="Maimai", target="💼 脉脉",
+        host="maimai.cn",
+        controls=(
+            "www.maimai.cn", "m.maimai.cn", "h3.maimai.cn",
+            "i9.taou.com", "s.taou.com", "maimai.jobs.feishu.cn",
+            "www.zhipin.com", "www.zhaopin.com", "www.liepin.com",
+            "mp.weixin.qq.com",
+        ),
+    )
+
+
+def validate_soul(root: Path = ROOT) -> None:
+    from public_app import validate_public_app
+
+    parse_policy_groups(root)
+    validate_public_app(
+        root, provider="Soul", target="💬 Soul",
+        host="www.soulapp.cn",
+        controls=(
+            "soulapp.cn", "app.soulapp.cn", "home.soulapp.cn",
+            "china-img.soulapp.cn", "s1-cdn.soulapp.cn", "official-cdn.soulapp.cn",
+            "themis.soulapp.cn", "www.lofter.com", "weibo.com",
+            "weixin.qq.com",
+            "soulapp.jobs.feishu.cn",
+        ),
+    )
+
+
 def validate_kuaidi100(root: Path = ROOT) -> None:
     from public_app import validate_public_app
 
@@ -5589,6 +5622,8 @@ def validate_tree(root: Path = ROOT) -> int:
     validate_lofter(root)
     validate_baidu_wenku(root)
     validate_qq_browser(root)
+    validate_maimai(root)
+    validate_soul(root)
     validate_kuaidi100(root)
     from generate_catalog import generate
     generate(root)
