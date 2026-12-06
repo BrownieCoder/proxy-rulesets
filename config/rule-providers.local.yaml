@@ -444,3 +444,7 @@ rule-providers:
     type: file
     behavior: classical
     path: ./ruleset/Kuaikan.yaml
+  T3Go:
+    type: file
+    behavior: classical
+    path: ./ruleset/T3Go.yaml
