@@ -97,6 +97,7 @@
 | [同程旅行 / Tongcheng Travel](services/tongcheng-travel.md) | 仅 m.ly.com 的移动旅行网页及 App 导流入口，不代表完整 App 流量。 | [获取地址](services/tongcheng-travel.md#规则地址) · [查看规则](ruleset/TongchengTravel.yaml) |
 | [去哪儿旅行 / Qunar](services/qunar.md) | 仅 www.qunar.com：去哪儿公开门户和同主机平台说明，不代表完整 App 流量。 | [获取地址](services/qunar.md#规则地址) · [查看规则](ruleset/Qunar.yaml) |
 | [航旅纵横 / Umetrip](services/umetrip.md) | 仅 www.umetrip.com：航旅纵横 App Store 所列隐私声明及同主机导航入口，不代表完整 App 流量。 | [获取地址](services/umetrip.md#规则地址) · [查看规则](ruleset/Umetrip.yaml) |
+| [T3 出行 / T3 Go](services/t3-go.md) | 仅 www.t3go.cn：T3 出行官网与同主机乘客、企业和司机介绍，不代表完整 App 流量。 | [获取地址](services/t3-go.md#规则地址) · [查看规则](ruleset/T3Go.yaml) |
 
 ### 社交
 
@@ -113,6 +114,7 @@
 | [腾讯 QQ / Tencent QQ](services/tencent-qq.md) | 仅 im.qq.com 一个精确公开入口主机，不是完整 QQ 客户端分流。 | [获取地址](services/tencent-qq.md#规则地址) · [查看规则](ruleset/TencentQQ.yaml) |
 | [虎扑 / Hupu](services/hupu.md) | 仅 www.hupu.com：虎扑公开门户和同主机协议，不代表完整 App 流量。 | [获取地址](services/hupu.md#规则地址) · [查看规则](ruleset/Hupu.yaml) |
 | [百度贴吧 / Baidu Tieba](services/baidu-tieba.md) | 仅 tieba.baidu.com：百度贴吧的开发者网站和同主机客户端协议入口，不代表完整 App 流量。 | [获取地址](services/baidu-tieba.md#规则地址) · [查看规则](ruleset/BaiduTieba.yaml) |
+| [网易 LOFTER / NetEase LOFTER](services/lofter.md) | 仅 www.lofter.com：网易 LOFTER 官网、同主机登录入口和公开政策，不代表完整 App 流量。 | [获取地址](services/lofter.md#规则地址) · [查看规则](ruleset/LOFTER.yaml) |
 
 ### 生活服务
 
@@ -172,6 +174,7 @@
 | [网易有道词典 / Youdao Dictionary](services/youdao-dictionary.md) | 仅 dict.youdao.com 的网易有道同主机的公开词典、查词与网页翻译入口，不代表完整 App 流量。 | [获取地址](services/youdao-dictionary.md#规则地址) · [查看规则](ruleset/YoudaoDictionary.yaml) |
 | [爱企查 / Aiqicha](services/aiqicha.md) | 仅 aiqicha.baidu.com：爱企查官网、同主机交易和公开政策入口，不代表完整 App 流量。 | [获取地址](services/aiqicha.md#规则地址) · [查看规则](ruleset/Aiqicha.yaml) |
 | [墨迹天气 / Moji Weather](services/moji-weather.md) | 仅 www.moji.com：墨迹官网和同主机 App 介绍页，不代表完整 App 流量。 | [获取地址](services/moji-weather.md#规则地址) · [查看规则](ruleset/MojiWeather.yaml) |
+| [百度文库 / Baidu Wenku](services/baidu-wenku.md) | 仅 wenku.baidu.com：百度文库官网和同主机文档、AI 等公开入口，不代表完整 App 流量。 | [获取地址](services/baidu-wenku.md#规则地址) · [查看规则](ruleset/BaiduWenku.yaml) |
 | [QQ 浏览器 / QQ Browser](services/qq-browser.md) | 仅 browser.qq.com：QQ 浏览器官网及手机版、桌面版公开介绍，不代表完整 App 流量。 | [获取地址](services/qq-browser.md#规则地址) · [查看规则](ruleset/QQBrowser.yaml) |
 
 ### 教育
