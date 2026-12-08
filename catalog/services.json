@@ -1035,6 +1035,15 @@
     "warning": "官网主机的全部路径随组，包括同主机的作业帮 App 介绍、企业信息和其他产品页面。App Store 所列另域开发者网站、隐私政策、会员协议及另域产品和素材不随组。未下载安装、登录、拍照搜题、上课、订阅、支付或实测原生 App 流量。 规则按主机匹配，不按 URL 路径或进程匹配；跨主机请求独立匹配，可能使用不同出口。[官方依据与范围](../research/Zuoyebang-routing.md)。"
   },
   {
+    "id": "zhaopin",
+    "provider": "Zhaopin",
+    "name": "智联招聘 / Zhaopin",
+    "category": "生活服务",
+    "description": "仅 www.zhaopin.com：智联招聘官网和同主机 App 介绍，不代表完整 App 流量。",
+    "policyLabel": "公开入口：默认直连，可选代理",
+    "warning": "官网主机全部路径随组，包括同主机的 App 介绍、招聘或其他页面请求。另域隐私、账号、校招、企业介绍和素材，以及脉脉、BOSS 直聘等服务不随组。匿名直连首页和 App 介绍页出现安全验证，未尝试绕过；未实测登录、查阅职位、上传简历、投递、下载或原生 App 流量。 规则按主机匹配，不按 URL 路径或进程匹配；跨主机请求独立匹配，可能使用不同出口。[官方依据与范围](../research/Zhaopin-routing.md)。"
+  },
+  {
     "id": "privacy",
     "provider": "Privacy",
     "name": "隐私拦截",

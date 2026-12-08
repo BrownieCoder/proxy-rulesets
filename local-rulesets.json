@@ -378,5 +378,9 @@
   "Zuoyebang": {
     "path": "ruleset/Zuoyebang.yaml",
     "behavior": "classical"
+  },
+  "Zhaopin": {
+    "path": "ruleset/Zhaopin.yaml",
+    "behavior": "classical"
   }
 }

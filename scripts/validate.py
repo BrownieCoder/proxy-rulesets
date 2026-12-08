@@ -5524,6 +5524,22 @@ def validate_zuoyebang(root: Path = ROOT) -> None:
     )
 
 
+def validate_zhaopin(root: Path = ROOT) -> None:
+    from public_app import validate_public_app
+
+    parse_policy_groups(root)
+    validate_public_app(
+        root, provider="Zhaopin", target="💼 智联招聘",
+        host="www.zhaopin.com",
+        controls=(
+            "zhaopin.com", "m.zhaopin.com", "rd6.zhaopin.com",
+            "webapp.zhaopin.com", "passport.zhaopin.com", "ai.zhaopin.com",
+            "xiaoyuan.zhaopin.com", "fecdn4.zhaopin.cn", "fecdn5.zhaopin.cn",
+            "maimai.cn", "www.zhipin.com",
+        ),
+    )
+
+
 def validate_tree(root: Path = ROOT) -> int:
     sources = json.loads((root / "sources.json").read_text(encoding="utf-8"))
     local_sources = json.loads((root / "local-rulesets.json").read_text(encoding="utf-8"))
@@ -5642,6 +5658,7 @@ def validate_tree(root: Path = ROOT) -> int:
     validate_soul(root)
     validate_kuaidi100(root)
     validate_zuoyebang(root)
+    validate_zhaopin(root)
     from generate_catalog import generate
     generate(root)
     validate_siri_ai(root)
