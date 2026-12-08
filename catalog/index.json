@@ -1728,6 +1728,21 @@
       "ruleCount": 1
     },
     {
+      "id": "hellobike",
+      "provider": "HelloBike",
+      "name": "哈啰 / HelloBike",
+      "category": "出行",
+      "description": "仅 hellobike.com：哈啰官网及同主机的 App 和集团业务介绍，不代表完整 App 流量。",
+      "policyLabel": "公开入口：默认直连，可选代理",
+      "warning": "官网裸域上的全部路径随组，包括同主机的 App、集团及其他业务介绍。未确认 `www.hellobike.com` 作为独立入口，该子域与另域隐私、素材、下载和招聘入口均不随组。未下载安装、登录、定位、开锁、叫车、支付或实测原生 App 流量。 规则按主机匹配，不按 URL 路径或进程匹配；跨主机请求独立匹配，可能使用不同出口。[官方依据与范围](../research/HelloBike-routing.md)。",
+      "path": "ruleset/HelloBike.yaml",
+      "policy": "🚲 哈啰",
+      "rawUrl": "https://raw.githubusercontent.com/BrownieCoder/proxy-rulesets/main/ruleset/HelloBike.yaml",
+      "sourceUrl": "https://github.com/BrownieCoder/proxy-rulesets/blob/main/ruleset/HelloBike.yaml",
+      "page": "services/hellobike.md",
+      "ruleCount": 1
+    },
+    {
       "id": "baicizhan",
       "provider": "Baicizhan",
       "name": "百词斩 / Baicizhan",

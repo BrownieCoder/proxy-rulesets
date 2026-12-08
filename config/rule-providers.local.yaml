@@ -476,6 +476,10 @@ rule-providers:
     type: file
     behavior: classical
     path: ./ruleset/Zuoyebang.yaml
+  HelloBike:
+    type: file
+    behavior: classical
+    path: ./ruleset/HelloBike.yaml
   Baicizhan:
     type: file
     behavior: classical
