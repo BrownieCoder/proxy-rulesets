@@ -18,6 +18,8 @@ from public_rules import parse_routing_rules  # noqa: E402
 from public_policy_groups import read_policy_group_model  # noqa: E402
 
 BUILTIN_POLICIES = {"DIRECT", "REJECT", "REJECT-DROP", "PASS"}
+MIHOMO_GROUP_TYPES = {"select", "url-test", "fallback", "load-balance"}
+BUILTIN_FALLBACKS = BUILTIN_POLICIES | {"COMPATIBLE", "PASS-RULE"}
 QQ_MUSIC_CONTROLS = frozenset({
     "qq.com", "gtimg.com", "gtimg.cn", "qqmusic.com", "imgcache.qq.com",
     "dldir1.qq.com", "dldir1v6.qq.com", "dlied6.qq.com", "service.qq.com",
@@ -80,6 +82,18 @@ def parse_rule_targets(text: str) -> set[str]:
         elif len(fields) >= 3:
             targets.add(fields[2])
     return targets
+
+
+def validate_policy_group_runtime_fields(root: Path) -> None:
+    for group in read_policy_group_model(root / "config/proxy-groups.yaml"):
+        name = group["name"]
+        group_type = group.get("type")
+        if group_type not in MIHOMO_GROUP_TYPES:
+            raise ValueError(f"proxy-groups.yaml: {name!r} requires a supported Mihomo group type")
+        if "empty-fallback" in group and group["empty-fallback"] not in BUILTIN_FALLBACKS:
+            # This public template defines no concrete proxy nodes; Mihomo
+            # accepts a built-in outbound here but does not accept group names.
+            raise ValueError(f"proxy-groups.yaml: {name!r} empty-fallback must name a built-in outbound")
 
 
 def validate_config_references(provider_names: set[str], root: Path = ROOT) -> None:
@@ -5727,6 +5741,7 @@ def validate_tree(root: Path = ROOT) -> int:
     validate_baicizhan(root)
     validate_zhaopin(root)
     validate_eastmoney(root)
+    validate_policy_group_runtime_fields(root)
     from generate_catalog import generate
     generate(root)
     validate_siri_ai(root)
