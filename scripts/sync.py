@@ -3,6 +3,7 @@
 
 from __future__ import annotations
 
+import errno
 import hashlib
 import json
 import os
@@ -11,6 +12,8 @@ import sys
 import tempfile
 import urllib.error
 import urllib.request
+from collections.abc import Iterator
+from contextlib import contextmanager
 from datetime import datetime, timezone
 from pathlib import Path
 
@@ -25,6 +28,30 @@ USER_AGENT = "proxy-rulesets-mirror/1.0"
 
 class PublicationRollbackError(RuntimeError):
     """A failed publication could not restore all of its original files."""
+
+
+@contextmanager
+def synchronization_lock() -> Iterator[None]:
+    lock_path = ROOT / ".sync-tmp" / "sync.lock"
+    lock_path.parent.mkdir(exist_ok=True)
+    # The same file must be used by every writer. Closing it releases the lock,
+    # including when the process exits after an error.
+    with lock_path.open("a+b") as lock:
+        try:
+            if os.name == "nt":
+                import msvcrt
+
+                lock.seek(0)
+                msvcrt.locking(lock.fileno(), msvcrt.LK_NBLCK, 1)
+            else:
+                import fcntl
+
+                fcntl.flock(lock.fileno(), fcntl.LOCK_EX | fcntl.LOCK_NB)
+        except OSError as error:
+            if error.errno in {errno.EACCES, errno.EAGAIN, errno.EWOULDBLOCK}:
+                raise BlockingIOError("another sync is already running in this checkout") from error
+            raise
+        yield
 
 
 def validate(name: str, data: bytes) -> None:
@@ -146,7 +173,7 @@ def publish_candidate(stage: Path, writes: list[str]) -> None:
         raise
 
 
-def main() -> int:
+def _sync_rulesets() -> int:
     sources = json.loads(SOURCES_FILE.read_text(encoding="utf-8"))
     if "--generate-only" in sys.argv[1:]:
         write_provider_configs(sources)
@@ -224,6 +251,15 @@ def main() -> int:
     finally:
         if not keep_stage:
             shutil.rmtree(stage, ignore_errors=True)
+
+
+def main() -> int:
+    try:
+        with synchronization_lock():
+            return _sync_rulesets()
+    except OSError as error:
+        print(f"error: {error}", file=sys.stderr)
+        return 1
 
 
 if __name__ == "__main__":

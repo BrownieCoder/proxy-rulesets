@@ -25,6 +25,11 @@ class Response(io.BytesIO):
 
 
 class SyncCatalog(unittest.TestCase):
+    def snapshot(self, root):
+        lock_path = root / '.sync-tmp/sync.lock'
+        return {str(p.relative_to(root)): hashlib.sha256(p.read_bytes()).hexdigest()
+                for p in root.rglob('*') if p.is_file() and p != lock_path}
+
     def run_sync(self, invalid=False, payload=None, rename_service=False, shadow_siri=False,
                  invalid_group=False, rednote_security=None, expected_error=None,
                  publish_error=False):
@@ -45,7 +50,7 @@ class SyncCatalog(unittest.TestCase):
                 groups.write_text(groups.read_text().replace('name: "🍎 Apple"', 'name: "Missing Apple"'))
             if publish_error:
                 (root / 'services/privacy.md').unlink()
-            before = {str(p.relative_to(root)): hashlib.sha256(p.read_bytes()).hexdigest() for p in root.rglob('*') if p.is_file()}
+            before = self.snapshot(root)
             bodies = {s['url']: (root / s['path']).read_bytes() for s in sources.values()}
             privacy_url = sources['Privacy']['url']
             if payload is not None:
@@ -79,7 +84,7 @@ class SyncCatalog(unittest.TestCase):
                 errors = io.StringIO()
                 with contextlib.redirect_stdout(io.StringIO()), contextlib.redirect_stderr(errors):
                     result = sync.main()
-            after = {str(p.relative_to(root)): hashlib.sha256(p.read_bytes()).hexdigest() for p in root.rglob('*') if p.is_file()}
+            after = self.snapshot(root)
             if invalid or payload is not None or rename_service or shadow_siri or invalid_group or publish_error:
                 self.assertEqual(result, 1)
                 if expected_error:
@@ -130,6 +135,27 @@ class SyncCatalog(unittest.TestCase):
 
     def test_publication_io_failure_restores_original_assets(self):
         self.run_sync(publish_error=True, expected_error='simulated publication failure')
+
+    def test_concurrent_sync_cannot_generate_until_lock_is_released(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            sources = root / 'sources.json'
+            sources.write_text('{}', encoding='utf-8')
+            errors = io.StringIO()
+            with (
+                patch.object(sync, 'ROOT', root),
+                patch.object(sync, 'SOURCES_FILE', sources),
+                patch.object(sys, 'argv', ['sync.py', '--generate-only']),
+                patch.object(sync, 'write_provider_configs') as generate,
+                contextlib.redirect_stdout(io.StringIO()),
+                contextlib.redirect_stderr(errors),
+            ):
+                with sync.synchronization_lock():
+                    self.assertEqual(sync.main(), 1)
+                    generate.assert_not_called()
+                self.assertIn('another sync is already running', errors.getvalue())
+                self.assertEqual(sync.main(), 0)
+                generate.assert_called_once_with({})
 
     def test_rollback_io_failure_preserves_the_original_backup(self):
         with tempfile.TemporaryDirectory() as tmp:
