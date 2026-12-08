@@ -13,7 +13,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(Path(__file__).parent))
 from sync import validate  # noqa: E402
 from siri_ai import validate as validate_siri_ai  # noqa: E402
-from siri_ai import entries  # noqa: E402
+from siri_ai import entries, read_domain_rules  # noqa: E402
 from public_rules import parse_routing_rules  # noqa: E402
 from public_policy_groups import read_policy_group_model  # noqa: E402
 
@@ -182,7 +182,7 @@ def validate_xiaohongshu(root: Path = ROOT) -> None:
     manifests = {}
     for filename in ("sources.json", "local-rulesets.json"):
         manifests.update(json.loads((root / filename).read_text()))
-    providers = {name: DomainRules(entries(root / source["path"]))
+    providers = {name: read_domain_rules(root / source["path"])
                  for name, source in manifests.items()}
     ordered = entries(root / "config/rules.yaml")
 
@@ -261,7 +261,7 @@ def validate_amap(root: Path = ROOT) -> None:
     manifests = {}
     for filename in ("sources.json", "local-rulesets.json"):
         manifests.update(json.loads((root / filename).read_text()))
-    providers = {name: DomainRules(entries(root / item["path"]))
+    providers = {name: read_domain_rules(root / item["path"])
                  for name, item in manifests.items()}
 
     def route(domain: str) -> tuple[str, str]:
@@ -334,7 +334,7 @@ def validate_netease_music(root: Path = ROOT) -> None:
     manifests = {}
     for filename in ("sources.json", "local-rulesets.json"):
         manifests.update(json.loads((root / filename).read_text()))
-    providers = {name: DomainRules(entries(root / source["path"]))
+    providers = {name: read_domain_rules(root / source["path"])
                  for name, source in manifests.items()}
 
     def route(domain: str, include_app: bool = True) -> tuple[str, str]:
@@ -409,7 +409,7 @@ def validate_zhihu(root: Path = ROOT) -> None:
     manifests = {}
     for filename in ("sources.json", "local-rulesets.json"):
         manifests.update(json.loads((root / filename).read_text()))
-    providers = {name: DomainRules(entries(root / item["path"]))
+    providers = {name: read_domain_rules(root / item["path"])
                  for name, item in manifests.items()}
 
     def route(domain: str, skip_zhihu: bool = False) -> tuple[str, str]:
@@ -490,7 +490,7 @@ def validate_douban(root: Path = ROOT) -> None:
     manifests = {}
     for filename in ("sources.json", "local-rulesets.json"):
         manifests.update(json.loads((root / filename).read_text()))
-    providers = {name: DomainRules(entries(root / source["path"]))
+    providers = {name: read_domain_rules(root / source["path"])
                  for name, source in manifests.items()}
 
     def route(domain: str, skip_douban: bool = False) -> tuple[str, str]:
@@ -572,7 +572,7 @@ def validate_douyin(root: Path = ROOT) -> None:
     missing = referenced - set(manifests)
     if missing:
         raise ValueError("Douyin routing references missing providers: " + ", ".join(sorted(missing)))
-    providers = {name: DomainRules(entries(root / item["path"]))
+    providers = {name: read_domain_rules(root / item["path"])
                  for name, item in manifests.items()}
 
     def route(domain: str, skip_douyin: bool = False) -> tuple[str, str]:
@@ -664,7 +664,7 @@ def validate_qq_music(root: Path = ROOT) -> None:
     missing = referenced - set(manifests)
     if missing:
         raise ValueError("QQMusic routing references missing providers: " + ", ".join(sorted(missing)))
-    providers = {name: DomainRules(entries(root / item["path"]))
+    providers = {name: read_domain_rules(root / item["path"])
                  for name, item in manifests.items()}
 
     def route(domain: str, skip_qq_music: bool = False) -> tuple[str, str]:
@@ -742,7 +742,7 @@ def validate_baidu_pan(root: Path = ROOT) -> None:
     manifests = {}
     for filename in ("sources.json", "local-rulesets.json"):
         manifests.update(json.loads((root / filename).read_text(encoding="utf-8")))
-    providers = {name: DomainRules(entries(root / source["path"]))
+    providers = {name: read_domain_rules(root / source["path"])
                  for name, source in manifests.items()}
 
     def route(domain: str, skip_baidu_pan: bool = False) -> tuple[str, str]:
@@ -825,7 +825,7 @@ def validate_meituan(root: Path = ROOT) -> None:
     manifests = {}
     for filename in ("sources.json", "local-rulesets.json"):
         manifests.update(json.loads((root / filename).read_text(encoding="utf-8")))
-    providers = {name: DomainRules(entries(root / source["path"]))
+    providers = {name: read_domain_rules(root / source["path"])
                  for name, source in manifests.items()}
     for rule in ordered:
         fields = rule.split(",")
@@ -912,7 +912,7 @@ def validate_jd(root: Path = ROOT) -> None:
     manifests = {}
     for filename in ("sources.json", "local-rulesets.json"):
         manifests.update(json.loads((root / filename).read_text(encoding="utf-8")))
-    providers = {name: DomainRules(entries(root / item["path"]))
+    providers = {name: read_domain_rules(root / item["path"])
                  for name, item in manifests.items()}
     for rule in ordered:
         fields = rule.split(",")
@@ -1022,7 +1022,7 @@ def validate_pinduoduo(root: Path = ROOT) -> None:
                 raise ValueError("Pinduoduo encountered an incomplete RULE-SET reference")
             if fields[1] not in manifests:
                 raise ValueError("Pinduoduo references undefined provider: " + fields[1])
-    providers = {name: DomainRules(entries(root / source["path"]))
+    providers = {name: read_domain_rules(root / source["path"])
                  for name, source in manifests.items()}
 
     def route(domain: str, skip_app: bool = False) -> tuple[str, str]:
@@ -1118,7 +1118,7 @@ def validate_ctrip(root: Path = ROOT) -> None:
     missing = {rule.split(",")[1] for rule in ordered if rule.startswith("RULE-SET,")} - set(manifests)
     if missing:
         raise ValueError("Ctrip routing references missing providers: " + ", ".join(sorted(missing)))
-    providers = {name: DomainRules(entries(root / item["path"])) for name, item in manifests.items()}
+    providers = {name: read_domain_rules(root / item["path"]) for name, item in manifests.items()}
 
     def route(domain: str, skip_ctrip: bool = False) -> tuple[str, str]:
         for rule in ordered:
@@ -1200,7 +1200,7 @@ def validate_taobao(root: Path = ROOT) -> None:
     manifests = {}
     for filename in ("sources.json", "local-rulesets.json"):
         manifests.update(json.loads((root / filename).read_text(encoding="utf-8")))
-    providers = {name: DomainRules(entries(root / item["path"]))
+    providers = {name: read_domain_rules(root / item["path"])
                  for name, item in manifests.items()}
     for rule in ordered:
         fields = rule.split(",")
@@ -1323,7 +1323,7 @@ def validate_baidu_map(root: Path = ROOT) -> None:
             raise ValueError("BaiduMap encountered an unsupported MATCH rule: " + rule)
         elif kind in {"DOMAIN", "DOMAIN-SUFFIX", "DOMAIN-KEYWORD"} and len(fields) != 3:
             raise ValueError("BaiduMap encountered an unsupported domain rule: " + rule)
-    providers = {name: DomainRules(entries(root / item["path"])) for name, item in manifests.items()}
+    providers = {name: read_domain_rules(root / item["path"]) for name, item in manifests.items()}
 
     def route(domain: str, skip_baidu_map: bool = False) -> tuple[str, str]:
         for rule in ordered:
@@ -1443,7 +1443,7 @@ def validate_kuaishou(root: Path = ROOT) -> None:
                 raise ValueError("Kuaishou encountered an incomplete RULE-SET reference")
             if fields[1] not in manifests:
                 raise ValueError("Kuaishou routing references missing provider: " + fields[1])
-    providers = {name: DomainRules(entries(root / item["path"])) for name, item in manifests.items()}
+    providers = {name: read_domain_rules(root / item["path"]) for name, item in manifests.items()}
 
     def route(domain: str, skip_kuaishou: bool = False) -> tuple[str, str]:
         for rule in ordered:
@@ -1560,7 +1560,7 @@ def validate_tencent_video(root: Path = ROOT) -> None:
     missing = referenced - set(manifests)
     if missing:
         raise ValueError("TencentVideo routing references missing providers: " + ", ".join(sorted(missing)))
-    providers = {name: DomainRules(entries(root / item["path"]))
+    providers = {name: read_domain_rules(root / item["path"])
                  for name, item in manifests.items()}
 
     def route(domain: str, skip_tencent_video: bool = False) -> tuple[str, str]:
@@ -1679,7 +1679,7 @@ def validate_alipan(root: Path = ROOT) -> None:
         if kind == "RULE-SET":
             if fields[1] not in manifests:
                 raise ValueError("AliPan routing references missing providers: " + fields[1])
-    providers = {name: DomainRules(entries(root / item["path"])) for name, item in manifests.items()}
+    providers = {name: read_domain_rules(root / item["path"]) for name, item in manifests.items()}
 
     def route(domain: str, skip_alipan: bool = False) -> tuple[str, str]:
         for rule in ordered:
@@ -1802,7 +1802,7 @@ def validate_iqiyi(root: Path = ROOT) -> None:
             raise ValueError("IQIYI domain-only model cannot validate preceding IP conditions: " + rule)
         if kind == "RULE-SET" and fields[1] not in manifests:
             raise ValueError("IQIYI routing references missing provider: " + fields[1])
-    providers = {name: DomainRules(entries(root / item["path"])) for name, item in manifests.items()}
+    providers = {name: read_domain_rules(root / item["path"]) for name, item in manifests.items()}
 
     def route(domain: str, skip_iqiyi: bool = False) -> tuple[str, str]:
         for rule in ordered:
@@ -1922,7 +1922,7 @@ def validate_xianyu(root: Path = ROOT) -> None:
         if kind == "RULE-SET":
             if fields[1] not in manifests:
                 raise ValueError("Xianyu routing references missing providers: " + fields[1])
-    providers = {name: DomainRules(entries(root / item["path"])) for name, item in manifests.items()}
+    providers = {name: read_domain_rules(root / item["path"]) for name, item in manifests.items()}
 
     def route(domain: str, skip_xianyu: bool = False) -> tuple[str, str]:
         for rule in ordered:
@@ -2043,7 +2043,7 @@ def validate_railway_12306(root: Path = ROOT) -> None:
         if kind == "RULE-SET":
             if fields[1] not in manifests:
                 raise ValueError("Railway12306 routing references missing providers: " + fields[1])
-    providers = {name: DomainRules(entries(root / item["path"])) for name, item in manifests.items()}
+    providers = {name: read_domain_rules(root / item["path"]) for name, item in manifests.items()}
 
     def route(domain: str, skip_railway_12306: bool = False) -> tuple[str, str]:
         for rule in ordered:
@@ -2164,7 +2164,7 @@ def validate_youku(root: Path = ROOT) -> None:
         if kind == "RULE-SET":
             if fields[1] not in manifests:
                 raise ValueError("Youku routing references missing providers: " + fields[1])
-    providers = {name: DomainRules(entries(root / item["path"])) for name, item in manifests.items()}
+    providers = {name: read_domain_rules(root / item["path"]) for name, item in manifests.items()}
 
     def route(domain: str, skip_youku: bool = False) -> tuple[str, str]:
         for rule in ordered:
@@ -2290,7 +2290,7 @@ def validate_wps_office(root: Path = ROOT) -> None:
             raise ValueError("WPSOffice domain-only model cannot validate preceding IP conditions: " + rule)
         if kind == "RULE-SET" and fields[1] not in manifests:
             raise ValueError("WPSOffice routing references missing providers: " + fields[1])
-    providers = {name: DomainRules(entries(root / item["path"])) for name, item in manifests.items()}
+    providers = {name: read_domain_rules(root / item["path"]) for name, item in manifests.items()}
 
     def route(domain: str, skip_wps_office: bool = False) -> tuple[str, str]:
         for rule in ordered:
@@ -2418,7 +2418,7 @@ def validate_feishu(root: Path = ROOT) -> None:
         if kind == "RULE-SET":
             if fields[1] not in manifests:
                 raise ValueError("Feishu routing references missing providers: " + fields[1])
-    providers = {name: DomainRules(entries(root / item["path"])) for name, item in manifests.items()}
+    providers = {name: read_domain_rules(root / item["path"]) for name, item in manifests.items()}
 
     def route(domain: str, skip_feishu: bool = False) -> tuple[str, str]:
         for rule in ordered:
@@ -2538,7 +2538,7 @@ def validate_dingtalk(root: Path = ROOT) -> None:
         if kind == "RULE-SET":
             if fields[1] not in manifests:
                 raise ValueError("DingTalk routing references missing providers: " + fields[1])
-    providers = {name: DomainRules(entries(root / item["path"])) for name, item in manifests.items()}
+    providers = {name: read_domain_rules(root / item["path"]) for name, item in manifests.items()}
 
     def route(domain: str, skip_dingtalk: bool = False) -> tuple[str, str]:
         for rule in ordered:
@@ -2662,7 +2662,7 @@ def validate_quark(root: Path = ROOT) -> None:
         if kind == "RULE-SET":
             if fields[1] not in manifests:
                 raise ValueError("Quark routing references missing providers: " + fields[1])
-    providers = {name: DomainRules(entries(root / item["path"])) for name, item in manifests.items()}
+    providers = {name: read_domain_rules(root / item["path"]) for name, item in manifests.items()}
 
     def route(domain: str, skip_quark: bool = False) -> tuple[str, str]:
         for rule in ordered:
@@ -2788,7 +2788,7 @@ def validate_boss_zhipin(root: Path = ROOT) -> None:
         if kind == "RULE-SET":
             if fields[1] not in manifests:
                 raise ValueError("BossZhipin routing references missing providers: " + fields[1])
-    providers = {name: DomainRules(entries(root / item["path"])) for name, item in manifests.items()}
+    providers = {name: read_domain_rules(root / item["path"]) for name, item in manifests.items()}
 
     def route(domain: str, skip_boss_zhipin: bool = False) -> tuple[str, str]:
         for rule in ordered:
@@ -2929,7 +2929,7 @@ def validate_wechat(root: Path = ROOT) -> None:
         if kind == "RULE-SET":
             if fields[1] not in manifests:
                 raise ValueError("WeChat routing references missing providers: " + fields[1])
-    providers = {name: DomainRules(entries(root / item["path"])) for name, item in manifests.items()}
+    providers = {name: read_domain_rules(root / item["path"]) for name, item in manifests.items()}
 
     def route(domain: str, skip_wechat: bool = False) -> tuple[str, str]:
         for rule in ordered:
@@ -3054,7 +3054,7 @@ def validate_sf_express(root: Path = ROOT) -> None:
         if kind == "RULE-SET":
             if fields[1] not in manifests:
                 raise ValueError("SFExpress routing references missing providers: " + fields[1])
-    providers = {name: DomainRules(entries(root / item["path"])) for name, item in manifests.items()}
+    providers = {name: read_domain_rules(root / item["path"]) for name, item in manifests.items()}
 
     def route(domain: str, skip_sf_express: bool = False) -> tuple[str, str]:
         for rule in ordered:
@@ -3185,7 +3185,7 @@ def validate_weibo(root: Path = ROOT) -> None:
         if kind == "RULE-SET":
             if fields[1] not in manifests:
                 raise ValueError("Weibo routing references missing providers: " + fields[1])
-    providers = {name: DomainRules(entries(root / item["path"])) for name, item in manifests.items()}
+    providers = {name: read_domain_rules(root / item["path"]) for name, item in manifests.items()}
 
     def route(domain: str, skip_weibo: bool = False) -> tuple[str, str]:
         for rule in ordered:
