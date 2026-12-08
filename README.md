@@ -156,6 +156,7 @@
 | [Stripe](services/stripe.md) | 含 stripe 关键词的网络请求。 | [获取地址](services/stripe.md#规则地址) · [查看规则](ruleset/Stripe_No_Resolve.yaml) |
 | [加密资产服务](services/crypto.md) | 上游加密资产服务集合。 | [获取地址](services/crypto.md#规则地址) · [查看规则](ruleset/Crypto_No_Resolve.yaml) |
 | [加密资产网页补充](services/crypto-web.md) | 本地维护的加密资产网页补充。 | [获取地址](services/crypto-web.md#规则地址) · [查看规则](ruleset/Crypto.yaml) |
+| [东方财富 / East Money](services/eastmoney.md) | 仅 www.eastmoney.com：东方财富网门户及同主机公开内容，不代表完整 App 流量。 | [获取地址](services/eastmoney.md#规则地址) · [查看规则](ruleset/EastMoney.yaml) |
 
 ### 办公
 

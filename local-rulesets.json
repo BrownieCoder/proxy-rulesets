@@ -390,5 +390,9 @@
   "Zhaopin": {
     "path": "ruleset/Zhaopin.yaml",
     "behavior": "classical"
+  },
+  "EastMoney": {
+    "path": "ruleset/EastMoney.yaml",
+    "behavior": "classical"
   }
 }

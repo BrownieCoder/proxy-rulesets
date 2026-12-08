@@ -488,3 +488,7 @@ rule-providers:
     type: file
     behavior: classical
     path: ./ruleset/Zhaopin.yaml
+  EastMoney:
+    type: file
+    behavior: classical
+    path: ./ruleset/EastMoney.yaml

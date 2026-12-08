@@ -5574,6 +5574,23 @@ def validate_zhaopin(root: Path = ROOT) -> None:
     )
 
 
+def validate_eastmoney(root: Path = ROOT) -> None:
+    from public_app import validate_public_app
+
+    parse_policy_groups(root)
+    validate_public_app(
+        root, provider="EastMoney", target="📈 东方财富",
+        host="www.eastmoney.com",
+        controls=(
+            "eastmoney.com", "www.18.com.cn", "emuserh5.eastmoney.com",
+            "about.eastmoney.com", "quote.eastmoney.com", "guba.eastmoney.com",
+            "i.eastmoney.com", "fund.eastmoney.com", "acttg.eastmoney.com",
+            "qs.dfcfw.com", "marketing.dfcfs.com",
+            "jywg.18.cn", "zqhd.18.cn", "trade.1234567.com.cn",
+        ),
+    )
+
+
 def validate_tree(root: Path = ROOT) -> int:
     sources = json.loads((root / "sources.json").read_text(encoding="utf-8"))
     local_sources = json.loads((root / "local-rulesets.json").read_text(encoding="utf-8"))
@@ -5695,6 +5712,7 @@ def validate_tree(root: Path = ROOT) -> int:
     validate_hellobike(root)
     validate_baicizhan(root)
     validate_zhaopin(root)
+    validate_eastmoney(root)
     from generate_catalog import generate
     generate(root)
     validate_siri_ai(root)
