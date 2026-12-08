@@ -5536,6 +5536,7 @@ def validate_zhaopin(root: Path = ROOT) -> None:
             "webapp.zhaopin.com", "passport.zhaopin.com", "ai.zhaopin.com",
             "xiaoyuan.zhaopin.com", "fecdn4.zhaopin.cn", "fecdn5.zhaopin.cn",
             "maimai.cn", "www.zhipin.com",
+            "dianping.zhaopin.com", "zq.zhaopin.com",
         ),
     )
 
