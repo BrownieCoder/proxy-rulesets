@@ -107,27 +107,35 @@ def main() -> int:
         )
     if release_mode:
         metadata = subprocess.run(
-            ["git", "log", "--format=%ae%n%ce", "HEAD"],
+            ["git", "log", "-z", "--format=%H%x00%ae%x00%ce", "HEAD"],
             cwd=ROOT,
             check=True,
             capture_output=True,
             text=True,
-        ).stdout.splitlines()
-        exposed = sorted(
-            {
-                email
-                for email in metadata
-                if email and not email.lower().endswith("@users.noreply.github.com")
-            }
-        )
-        if exposed:
-            problems.append(
-                "public branch commit metadata exposes email: " + ", ".join(exposed)
-            )
+            errors="replace",
+        ).stdout
+        fields = metadata.removesuffix("\0").split("\0")
+        if len(fields) % 3:
+            problems.append("could not check public branch commit email metadata")
+        else:
+            affected = [
+                commit[:12]
+                for commit, author, committer in zip(fields[::3], fields[1::3], fields[2::3])
+                if any(
+                    email and not email.lower().endswith("@users.noreply.github.com")
+                    for email in (author, committer)
+                )
+            ]
+            if affected:
+                problems.append(
+                    f"non-noreply email in {len(affected)} commit(s); "
+                    f"first affected IDs: {', '.join(affected[:5])}"
+                )
 
     if problems:
         for problem in problems:
-            print(f"error: {problem}", file=sys.stderr)
+            safe_problem = EMAIL_PATTERN.sub("[email omitted]", problem)
+            print(f"error: {safe_problem}", file=sys.stderr)
         return 1
 
     print(f"Public working-tree check passed ({len(public_files())} files).")
