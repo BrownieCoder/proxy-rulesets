@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Atomically mirror and validate all configured Clash/Mihomo rulesets."""
+"""Mirror and validate all configured Clash/Mihomo rulesets."""
 
 from __future__ import annotations
 
@@ -21,6 +21,10 @@ SOURCES_FILE = ROOT / "sources.json"
 LOCAL_RULESETS_FILE = ROOT / "local-rulesets.json"
 LOCK_FILE = ROOT / "sources.lock.json"
 USER_AGENT = "proxy-rulesets-mirror/1.0"
+
+
+class PublicationRollbackError(RuntimeError):
+    """A failed publication could not restore all of its original files."""
 
 
 def validate(name: str, data: bytes) -> None:
@@ -102,6 +106,46 @@ def write_provider_configs(sources: dict[str, dict[str, str]]) -> None:
         path.write_text(content, encoding="utf-8")
 
 
+def publish_candidate(stage: Path, writes: list[str]) -> None:
+    recovery = stage / ".previous"
+    backups: dict[str, Path] = {}
+    for relative in writes:
+        target = ROOT / relative
+        try:
+            target.lstat()
+        except FileNotFoundError:
+            continue
+        backup = recovery / relative
+        backup.parent.mkdir(parents=True, exist_ok=True)
+        shutil.copy2(target, backup, follow_symlinks=False)
+        backups[relative] = backup
+
+    published: list[str] = []
+    try:
+        for relative in writes:
+            target = ROOT / relative
+            target.parent.mkdir(parents=True, exist_ok=True)
+            os.replace(stage / relative, target)
+            published.append(relative)
+    except OSError as error:
+        rollback_errors = []
+        for relative in reversed(published):
+            target = ROOT / relative
+            try:
+                if relative in backups:
+                    os.replace(backups[relative], target)
+                else:
+                    target.unlink(missing_ok=True)
+            except OSError as rollback_error:
+                rollback_errors.append(f"{relative}: {rollback_error}")
+        if rollback_errors:
+            raise PublicationRollbackError(
+                f"{error}\nCould not restore {', '.join(rollback_errors)}"
+                f"\nStaging directory retained at {stage} for recovery"
+            ) from error
+        raise
+
+
 def main() -> int:
     sources = json.loads(SOURCES_FILE.read_text(encoding="utf-8"))
     if "--generate-only" in sys.argv[1:]:
@@ -110,6 +154,7 @@ def main() -> int:
         return 0
     stage = Path(tempfile.mkdtemp(prefix="proxy-rulesets-", dir=ROOT))
     records: dict[str, dict[str, object]] = {}
+    keep_stage = False
     try:
         for name, source in sources.items():
             request = urllib.request.Request(source["url"], headers={"User-Agent": USER_AGENT})
@@ -169,18 +214,16 @@ def main() -> int:
             shutil.copyfile(LOCK_FILE, stage / "sources.lock.json")
         from validate import validate_tree
         validate_tree(stage)
-        # Preserve the existing per-file atomic replace after all validation.
-        for relative in writes:
-            target = ROOT / relative
-            target.parent.mkdir(parents=True, exist_ok=True)
-            os.replace(stage / relative, target)
+        publish_candidate(stage, writes)
         print(f"\nSynced {len(records)} rulesets.")
         return 0
     except Exception as exc:
+        keep_stage = isinstance(exc, PublicationRollbackError)
         print(f"error: {exc}", file=sys.stderr)
         return 1
     finally:
-        shutil.rmtree(stage, ignore_errors=True)
+        if not keep_stage:
+            shutil.rmtree(stage, ignore_errors=True)
 
 
 if __name__ == "__main__":

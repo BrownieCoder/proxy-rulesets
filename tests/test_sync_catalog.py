@@ -1,5 +1,6 @@
 """Exercise the real synchronization path with public bytes and mocked networking."""
 import contextlib
+import errno
 import hashlib
 import io
 import json
@@ -25,7 +26,8 @@ class Response(io.BytesIO):
 
 class SyncCatalog(unittest.TestCase):
     def run_sync(self, invalid=False, payload=None, rename_service=False, shadow_siri=False,
-                 invalid_group=False, rednote_security=None, expected_error=None):
+                 invalid_group=False, rednote_security=None, expected_error=None,
+                 publish_error=False):
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)
             for directory in ('ruleset', 'catalog', 'docs', 'rules', 'research', 'config', 'services'):
@@ -41,6 +43,8 @@ class SyncCatalog(unittest.TestCase):
             if invalid_group:
                 groups = root / 'config/proxy-groups.yaml'
                 groups.write_text(groups.read_text().replace('name: "🍎 Apple"', 'name: "Missing Apple"'))
+            if publish_error:
+                (root / 'services/privacy.md').unlink()
             before = {str(p.relative_to(root)): hashlib.sha256(p.read_bytes()).hexdigest() for p in root.rglob('*') if p.is_file()}
             bodies = {s['url']: (root / s['path']).read_bytes() for s in sources.values()}
             privacy_url = sources['Privacy']['url']
@@ -55,12 +59,28 @@ class SyncCatalog(unittest.TestCase):
             if rednote_security:
                 url = sources[rednote_security]['url']
                 bodies[url] += b'  - DOMAIN,creator.rednote.com\n'
-            with patch.object(sync, 'ROOT', root), patch.object(sync, 'SOURCES_FILE', root / 'sources.json'), patch.object(sync, 'LOCAL_RULESETS_FILE', root / 'local-rulesets.json'), patch.object(sync, 'LOCK_FILE', root / 'sources.lock.json'), patch.object(sys, 'argv', ['sync.py']), patch.object(sync.urllib.request, 'urlopen', side_effect=lambda request, timeout: Response(bodies[request.full_url], request.full_url)):
+            replace = sync.os.replace
+
+            def replace_asset(source, target):
+                if publish_error and target == root / 'sources.lock.json':
+                    raise OSError(errno.EIO, 'simulated publication failure')
+                replace(source, target)
+
+            with (
+                patch.object(sync, 'ROOT', root),
+                patch.object(sync, 'SOURCES_FILE', root / 'sources.json'),
+                patch.object(sync, 'LOCAL_RULESETS_FILE', root / 'local-rulesets.json'),
+                patch.object(sync, 'LOCK_FILE', root / 'sources.lock.json'),
+                patch.object(sys, 'argv', ['sync.py']),
+                patch.object(sync.urllib.request, 'urlopen',
+                             side_effect=lambda request, timeout: Response(bodies[request.full_url], request.full_url)),
+                patch.object(sync.os, 'replace', side_effect=replace_asset),
+            ):
                 errors = io.StringIO()
                 with contextlib.redirect_stdout(io.StringIO()), contextlib.redirect_stderr(errors):
                     result = sync.main()
             after = {str(p.relative_to(root)): hashlib.sha256(p.read_bytes()).hexdigest() for p in root.rglob('*') if p.is_file()}
-            if invalid or payload is not None or rename_service or shadow_siri or invalid_group:
+            if invalid or payload is not None or rename_service or shadow_siri or invalid_group or publish_error:
                 self.assertEqual(result, 1)
                 if expected_error:
                     self.assertIn(expected_error, errors.getvalue())
@@ -68,7 +88,7 @@ class SyncCatalog(unittest.TestCase):
                     self.assertIn('更早规则抢先匹配', errors.getvalue())
                 if invalid_group:
                     self.assertIn('undefined policy groups', errors.getvalue())
-                self.assertEqual(before, after, 'failed candidate must not modify any live asset')
+                self.assertEqual(before, after, 'failed sync must preserve the live assets')
             else:
                 self.assertEqual(result, 0, errors.getvalue())
                 self.assertNotEqual(before['catalog/assets.lock.json'], after['catalog/assets.lock.json'])
@@ -107,6 +127,33 @@ class SyncCatalog(unittest.TestCase):
 
     def test_valid_download_updates_derived_assets_together(self):
         self.run_sync(invalid=False)
+
+    def test_publication_io_failure_restores_original_assets(self):
+        self.run_sync(publish_error=True, expected_error='simulated publication failure')
+
+    def test_rollback_io_failure_preserves_the_original_backup(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            stage = root / 'stage'
+            stage.mkdir()
+            first = root / 'first.txt'
+            first.write_text('original', encoding='utf-8')
+            (stage / 'first.txt').write_text('candidate', encoding='utf-8')
+            (stage / 'second.txt').write_text('candidate', encoding='utf-8')
+            backup = stage / '.previous/first.txt'
+            replace = sync.os.replace
+
+            def replace_asset(source, target):
+                if target == root / 'second.txt' or source == backup:
+                    raise OSError(errno.EIO, 'simulated I/O failure')
+                replace(source, target)
+
+            with (patch.object(sync, 'ROOT', root),
+                  patch.object(sync.os, 'replace', side_effect=replace_asset)):
+                with self.assertRaises(sync.PublicationRollbackError) as caught:
+                    sync.publish_candidate(stage, ['first.txt', 'second.txt'])
+            self.assertIn(str(stage), str(caught.exception))
+            self.assertEqual(backup.read_text(encoding='utf-8'), 'original')
 
     def test_rednote_security_updates_sync_successfully(self):
         for provider in ('Privacy', 'Hijacking'):
