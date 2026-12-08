@@ -4,6 +4,7 @@ from __future__ import annotations
 import argparse
 import concurrent.futures
 import hashlib
+import http.client
 import json
 import urllib.error
 import urllib.request
@@ -26,7 +27,7 @@ def check(item: tuple[str, str, str | None]) -> dict:
                 record['matchesSnapshotAtCheck'] = record['sha256'] == expected_hash
     except urllib.error.HTTPError as error:
         record['status'] = error.code
-    except (urllib.error.URLError, TimeoutError) as error:
+    except (OSError, http.client.HTTPException) as error:
         record.update(status=0, error=type(error).__name__)
     return record
 
