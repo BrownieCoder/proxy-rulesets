@@ -1,11 +1,13 @@
 """Regression tests for release-only commit metadata checks."""
 
 import io
+import os
+import subprocess
 import sys
+import tempfile
 import unittest
 from contextlib import redirect_stderr, redirect_stdout
 from pathlib import Path
-from types import SimpleNamespace
 from unittest.mock import patch
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
@@ -18,19 +20,43 @@ class CommitEmailTests(unittest.TestCase):
         if release:
             argv.append("--release")
         errors = io.StringIO()
-        with (
-            patch.object(public_check.sys, "argv", argv),
-            patch.object(public_check, "public_files", return_value=[]),
-            patch.object(
-                public_check.subprocess,
-                "run",
-                return_value=SimpleNamespace(stdout="\n".join(emails)),
-            ) as git_log,
-            redirect_stdout(io.StringIO()),
-            redirect_stderr(errors),
-        ):
-            status = public_check.main()
-        return status, errors.getvalue(), git_log.called
+        with tempfile.TemporaryDirectory() as directory:
+            repo = Path(directory).resolve()
+
+            def git(*args, env=None):
+                subprocess.run(
+                    ["git", *args], cwd=repo, env=env, check=True, capture_output=True
+                )
+
+            git("init", "--quiet")
+            preview = repo / "assets" / "social-preview.png"
+            preview.parent.mkdir()
+            preview.write_bytes(bytes.fromhex(
+                "89504e470d0a1a0a0000000d494844520000050000000280"
+            ))
+            git("add", "--", "assets/social-preview.png")
+            for email in emails:
+                env = {
+                    **os.environ,
+                    "GIT_AUTHOR_NAME": "Synthetic fixture",
+                    "GIT_AUTHOR_EMAIL": email,
+                    "GIT_COMMITTER_NAME": "Synthetic fixture",
+                    "GIT_COMMITTER_EMAIL": email,
+                }
+                git("-c", "commit.gpgsign=false", "commit", "--allow-empty",
+                    "--quiet", "-m", "Fixture", env=env)
+            with (
+                patch.object(public_check, "ROOT", repo),
+                patch.object(public_check, "__file__", str(repo / "scripts/public_check.py")),
+                patch.object(public_check, "REQUIRED", set()),
+                patch.object(public_check.sys, "argv", argv),
+                patch.object(public_check.subprocess, "run", wraps=subprocess.run) as git_calls,
+                redirect_stdout(io.StringIO()),
+                redirect_stderr(errors),
+            ):
+                status = public_check.main()
+            history_read = any(call.args[0][:2] == ["git", "log"] for call in git_calls.call_args_list)
+        return status, errors.getvalue(), history_read
 
     def test_release_accepts_github_web_flow_and_user_noreply_addresses(self):
         web_flow = "@".join(("noreply", "github.com"))
