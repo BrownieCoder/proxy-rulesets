@@ -386,5 +386,9 @@
   "Baicizhan": {
     "path": "ruleset/Baicizhan.yaml",
     "behavior": "classical"
+  },
+  "Zhaopin": {
+    "path": "ruleset/Zhaopin.yaml",
+    "behavior": "classical"
   }
 }

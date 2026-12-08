@@ -484,3 +484,7 @@ rule-providers:
     type: file
     behavior: classical
     path: ./ruleset/Baicizhan.yaml
+  Zhaopin:
+    type: file
+    behavior: classical
+    path: ./ruleset/Zhaopin.yaml
