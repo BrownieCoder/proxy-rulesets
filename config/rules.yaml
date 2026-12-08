@@ -4,6 +4,8 @@ rules:
   # Exact mainland override required by the HoYoverse international suffix below.
   - DOMAIN,fastcdn.hoyoverse.com,DIRECT
   - RULE-SET,InternationalGaming,🎮 国际游戏
+  # Keep the fixed fallback adjacent to its proxy rule.
+  - RULE-SET,InternationalGaming,REJECT
   - RULE-SET,ChinaGaming,DIRECT
   # QQ 音乐公开入口和下载主机；安全与游戏规则仍优先。
   - RULE-SET,QQMusic,🎧 QQ 音乐
