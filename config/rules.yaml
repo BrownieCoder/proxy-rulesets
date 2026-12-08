@@ -189,6 +189,8 @@ rules:
   - RULE-SET,Zuoyebang,📚 作业帮
   # 哈啰：只纳入已核实的精确公开主机；安全与游戏优先。
   - RULE-SET,HelloBike,🚲 哈啰
+  # 百词斩：只纳入已核实的精确公开主机；安全与游戏优先。
+  - RULE-SET,Baicizhan,📖 百词斩
   # 精确 Siri/PCC/AI 扩展主机必须先于通用 Apple；复用已有 AI 策略。
   - RULE-SET,SiriAI,🤖 AI 服务
   - RULE-SET,Apple,🍎 Apple

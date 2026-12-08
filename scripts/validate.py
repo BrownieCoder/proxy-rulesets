@@ -5540,6 +5540,23 @@ def validate_hellobike(root: Path = ROOT) -> None:
     )
 
 
+def validate_baicizhan(root: Path = ROOT) -> None:
+    from public_app import validate_public_app
+
+    parse_policy_groups(root)
+    validate_public_app(
+        root, provider="Baicizhan", target="📖 百词斩",
+        host="www.baicizhan.com",
+        controls=(
+            "baicizhan.com", "passport.baicizhan.com", "learn.baicizhan.com",
+            "7n.bczcdn.com", "vol-v6.bczcdn.com", "activity.baicizhan.com",
+            "company.baicizhan.com", "danciji.baicizhan.com", "reading.baicizhan.com",
+            "pie.baicizhan.com", "www.zybang.com", "www.icourse163.org",
+            "jinshuju.com", "weibo.com",
+        ),
+    )
+
+
 def validate_tree(root: Path = ROOT) -> int:
     sources = json.loads((root / "sources.json").read_text(encoding="utf-8"))
     local_sources = json.loads((root / "local-rulesets.json").read_text(encoding="utf-8"))
@@ -5659,6 +5676,7 @@ def validate_tree(root: Path = ROOT) -> int:
     validate_kuaidi100(root)
     validate_zuoyebang(root)
     validate_hellobike(root)
+    validate_baicizhan(root)
     from generate_catalog import generate
     generate(root)
     validate_siri_ai(root)

@@ -382,5 +382,9 @@
   "HelloBike": {
     "path": "ruleset/HelloBike.yaml",
     "behavior": "classical"
+  },
+  "Baicizhan": {
+    "path": "ruleset/Baicizhan.yaml",
+    "behavior": "classical"
   }
 }
