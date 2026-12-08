@@ -714,3 +714,9 @@ rule-providers:
     url: https://raw.githubusercontent.com/BrownieCoder/proxy-rulesets/main/ruleset/Zuoyebang.yaml
     interval: 86400
     path: ./ruleset-cache/Zuoyebang.yaml
+  HelloBike:
+    type: http
+    behavior: classical
+    url: https://raw.githubusercontent.com/BrownieCoder/proxy-rulesets/main/ruleset/HelloBike.yaml
+    interval: 86400
+    path: ./ruleset-cache/HelloBike.yaml

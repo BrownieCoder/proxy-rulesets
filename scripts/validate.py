@@ -5524,6 +5524,22 @@ def validate_zuoyebang(root: Path = ROOT) -> None:
     )
 
 
+def validate_hellobike(root: Path = ROOT) -> None:
+    from public_app import validate_public_app
+
+    parse_policy_groups(root)
+    validate_public_app(
+        root, provider="HelloBike", target="🚲 哈啰",
+        host="hellobike.com",
+        controls=(
+            "www.hellobike.com", "m.hellobike.com", "www.hello-inc.com",
+            "m1.hllinks.com", "hellobike.zhiye.com", "www.didiglobal.com",
+            "www.t3go.cn", "www.meituan.com", "www.ctrip.com",
+            "www.wjx.top",
+        ),
+    )
+
+
 def validate_tree(root: Path = ROOT) -> int:
     sources = json.loads((root / "sources.json").read_text(encoding="utf-8"))
     local_sources = json.loads((root / "local-rulesets.json").read_text(encoding="utf-8"))
@@ -5642,6 +5658,7 @@ def validate_tree(root: Path = ROOT) -> int:
     validate_soul(root)
     validate_kuaidi100(root)
     validate_zuoyebang(root)
+    validate_hellobike(root)
     from generate_catalog import generate
     generate(root)
     validate_siri_ai(root)

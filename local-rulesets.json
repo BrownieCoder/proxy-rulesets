@@ -378,5 +378,9 @@
   "Zuoyebang": {
     "path": "ruleset/Zuoyebang.yaml",
     "behavior": "classical"
+  },
+  "HelloBike": {
+    "path": "ruleset/HelloBike.yaml",
+    "behavior": "classical"
   }
 }
