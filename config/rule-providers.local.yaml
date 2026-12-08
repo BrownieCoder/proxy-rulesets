@@ -476,3 +476,7 @@ rule-providers:
     type: file
     behavior: classical
     path: ./ruleset/Zuoyebang.yaml
+  Baicizhan:
+    type: file
+    behavior: classical
+    path: ./ruleset/Baicizhan.yaml

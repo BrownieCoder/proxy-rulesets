@@ -714,3 +714,9 @@ rule-providers:
     url: https://raw.githubusercontent.com/BrownieCoder/proxy-rulesets/main/ruleset/Zuoyebang.yaml
     interval: 86400
     path: ./ruleset-cache/Zuoyebang.yaml
+  Baicizhan:
+    type: http
+    behavior: classical
+    url: https://raw.githubusercontent.com/BrownieCoder/proxy-rulesets/main/ruleset/Baicizhan.yaml
+    interval: 86400
+    path: ./ruleset-cache/Baicizhan.yaml

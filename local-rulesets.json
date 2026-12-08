@@ -378,5 +378,9 @@
   "Zuoyebang": {
     "path": "ruleset/Zuoyebang.yaml",
     "behavior": "classical"
+  },
+  "Baicizhan": {
+    "path": "ruleset/Baicizhan.yaml",
+    "behavior": "classical"
   }
 }
