@@ -378,5 +378,9 @@
   "Zuoyebang": {
     "path": "ruleset/Zuoyebang.yaml",
     "behavior": "classical"
+  },
+  "EastMoney": {
+    "path": "ruleset/EastMoney.yaml",
+    "behavior": "classical"
   }
 }
