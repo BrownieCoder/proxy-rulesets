@@ -5595,6 +5595,9 @@ def validate_tree(root: Path = ROOT) -> int:
     sources = json.loads((root / "sources.json").read_text(encoding="utf-8"))
     local_sources = json.loads((root / "local-rulesets.json").read_text(encoding="utf-8"))
     lock = json.loads((root / "sources.lock.json").read_text(encoding="utf-8"))
+    lock_records = lock.get("rulesets") if isinstance(lock, dict) else None
+    if not isinstance(lock_records, dict) or lock_records.keys() != sources.keys():
+        raise ValueError("sources.lock.json providers do not match sources.json")
     expected_paths = {
         entry["path"] for entry in list(sources.values()) + list(local_sources.values())
     }
@@ -5604,8 +5607,19 @@ def validate_tree(root: Path = ROOT) -> int:
     for name, source in sources.items():
         data = (root / source["path"]).read_bytes()
         validate(name, data)
+        record = lock_records[name]
+        if not isinstance(record, dict):
+            raise ValueError(f"{name}: expected a record in sources.lock.json")
+        expected_metadata = {
+            "path": source["path"],
+            "source_url": source["url"],
+            "bytes": len(data),
+        }
+        for field, expected in expected_metadata.items():
+            if record.get(field) != expected:
+                raise ValueError(f"{name}: sources.lock.json {field} does not match the mirror")
         digest = hashlib.sha256(data).hexdigest()
-        if digest != lock["rulesets"][name]["sha256"]:
+        if digest != record.get("sha256"):
             raise ValueError(f"{name}: SHA-256 does not match sources.lock.json")
     for name, source in local_sources.items():
         data = (root / source["path"]).read_bytes()
