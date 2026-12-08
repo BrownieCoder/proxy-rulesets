@@ -117,7 +117,9 @@ def main() -> int:
             {
                 email
                 for email in metadata
-                if email and not email.lower().endswith("@users.noreply.github.com")
+                if email
+                and email.lower() != "noreply@github.com"
+                and not email.lower().endswith("@users.noreply.github.com")
             }
         )
         if exposed:
