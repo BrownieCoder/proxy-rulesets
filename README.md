@@ -98,6 +98,7 @@
 | [去哪儿旅行 / Qunar](services/qunar.md) | 仅 www.qunar.com：去哪儿公开门户和同主机平台说明，不代表完整 App 流量。 | [获取地址](services/qunar.md#规则地址) · [查看规则](ruleset/Qunar.yaml) |
 | [航旅纵横 / Umetrip](services/umetrip.md) | 仅 www.umetrip.com：航旅纵横 App Store 所列隐私声明及同主机导航入口，不代表完整 App 流量。 | [获取地址](services/umetrip.md#规则地址) · [查看规则](ruleset/Umetrip.yaml) |
 | [T3 出行 / T3 Go](services/t3-go.md) | 仅 www.t3go.cn：T3 出行官网与同主机乘客、企业和司机介绍，不代表完整 App 流量。 | [获取地址](services/t3-go.md#规则地址) · [查看规则](ruleset/T3Go.yaml) |
+| [哈啰 / HelloBike](services/hellobike.md) | 仅 hellobike.com：哈啰官网及同主机的 App 和集团业务介绍，不代表完整 App 流量。 | [获取地址](services/hellobike.md#规则地址) · [查看规则](ruleset/HelloBike.yaml) |
 
 ### 社交
 
@@ -188,6 +189,7 @@
 | [中国大学 MOOC / China University MOOC](services/china-university-mooc.md) | 仅 www.icourse163.org：中国大学 MOOC 官网，不代表完整 App 流量。 | [获取地址](services/china-university-mooc.md#规则地址) · [查看规则](ruleset/ChinaUniversityMOOC.yaml) |
 | [得到 / Dedao](services/dedao.md) | 仅 www.dedao.cn：得到官网和同主机学习圈协议入口，不代表完整 App 流量。 | [获取地址](services/dedao.md#规则地址) · [查看规则](ruleset/Dedao.yaml) |
 | [作业帮 / Zuoyebang](services/zuoyebang.md) | 仅 www.zybang.com：作业帮官网的 App 介绍和同主机产品页面，不代表完整 App 流量。 | [获取地址](services/zuoyebang.md#规则地址) · [查看规则](ruleset/Zuoyebang.yaml) |
+| [百词斩 / Baicizhan](services/baicizhan.md) | 仅 www.baicizhan.com：百词斩官网和同主机产品介绍，不代表完整 App 流量。 | [获取地址](services/baicizhan.md#规则地址) · [查看规则](ruleset/Baicizhan.yaml) |
 
 ### 安全与基础
 

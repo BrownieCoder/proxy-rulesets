@@ -5524,6 +5524,39 @@ def validate_zuoyebang(root: Path = ROOT) -> None:
     )
 
 
+def validate_hellobike(root: Path = ROOT) -> None:
+    from public_app import validate_public_app
+
+    parse_policy_groups(root)
+    validate_public_app(
+        root, provider="HelloBike", target="🚲 哈啰",
+        host="hellobike.com",
+        controls=(
+            "www.hellobike.com", "m.hellobike.com", "www.hello-inc.com",
+            "m1.hllinks.com", "hellobike.zhiye.com", "www.didiglobal.com",
+            "www.t3go.cn", "www.meituan.com", "www.ctrip.com",
+            "www.wjx.top",
+        ),
+    )
+
+
+def validate_baicizhan(root: Path = ROOT) -> None:
+    from public_app import validate_public_app
+
+    parse_policy_groups(root)
+    validate_public_app(
+        root, provider="Baicizhan", target="📖 百词斩",
+        host="www.baicizhan.com",
+        controls=(
+            "baicizhan.com", "passport.baicizhan.com", "learn.baicizhan.com",
+            "7n.bczcdn.com", "vol-v6.bczcdn.com", "activity.baicizhan.com",
+            "company.baicizhan.com", "danciji.baicizhan.com", "reading.baicizhan.com",
+            "pie.baicizhan.com", "www.zybang.com", "www.icourse163.org",
+            "jinshuju.com", "weibo.com",
+        ),
+    )
+
+
 def validate_zhaopin(root: Path = ROOT) -> None:
     from public_app import validate_public_app
 
@@ -5659,6 +5692,8 @@ def validate_tree(root: Path = ROOT) -> int:
     validate_soul(root)
     validate_kuaidi100(root)
     validate_zuoyebang(root)
+    validate_hellobike(root)
+    validate_baicizhan(root)
     validate_zhaopin(root)
     from generate_catalog import generate
     generate(root)
