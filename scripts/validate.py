@@ -5536,6 +5536,7 @@ def validate_eastmoney(root: Path = ROOT) -> None:
             "about.eastmoney.com", "quote.eastmoney.com", "guba.eastmoney.com",
             "i.eastmoney.com", "fund.eastmoney.com", "acttg.eastmoney.com",
             "qs.dfcfw.com", "marketing.dfcfs.com",
+            "jywg.18.cn", "zqhd.18.cn", "trade.1234567.com.cn",
         ),
     )
 
