@@ -379,6 +379,18 @@
     "path": "ruleset/Zuoyebang.yaml",
     "behavior": "classical"
   },
+  "HelloBike": {
+    "path": "ruleset/HelloBike.yaml",
+    "behavior": "classical"
+  },
+  "Baicizhan": {
+    "path": "ruleset/Baicizhan.yaml",
+    "behavior": "classical"
+  },
+  "Zhaopin": {
+    "path": "ruleset/Zhaopin.yaml",
+    "behavior": "classical"
+  },
   "EastMoney": {
     "path": "ruleset/EastMoney.yaml",
     "behavior": "classical"
