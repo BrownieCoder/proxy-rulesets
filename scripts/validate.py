@@ -14,12 +14,12 @@ sys.path.insert(0, str(Path(__file__).parent))
 from sync import validate  # noqa: E402
 from siri_ai import validate as validate_siri_ai  # noqa: E402
 from siri_ai import entries  # noqa: E402
+from public_rules import parse_routing_rules  # noqa: E402
+from public_policy_groups import read_policy_group_model  # noqa: E402
 from public_rules import (  # noqa: E402
-    parse_routing_rules,
     primary_provider_positions,
     validate_international_gaming_fallback,
 )
-from public_policy_groups import read_policy_group_model  # noqa: E402
 
 BUILTIN_POLICIES = {"DIRECT", "REJECT", "REJECT-DROP", "PASS"}
 QQ_MUSIC_CONTROLS = frozenset({
