@@ -57,6 +57,12 @@ class EmailDiagnostics(unittest.TestCase):
                  f"user.email={self.address}", "commit", "-qm", "Fixture")
         status, log = self.scan("--release")
         self.assertEqual(status, 1)
-        self.assertIn("non-noreply email in 1 commit(s)", log)
+        self.assertIn("public branch commit metadata exposes email in 1 commit(s)", log)
         self.assertIn(self.git("rev-parse", "HEAD")[:12], log)
         self.assertNotIn(self.address, log)
+
+    def test_release_history_accepts_web_flow_without_reporting_it(self):
+        web_flow = "@".join(("noreply", "github.com"))
+        self.git("-c", "user.name=Synthetic web merge", "-c",
+                 f"user.email={web_flow}", "commit", "-qm", "Web-merge fixture")
+        self.assertEqual(self.scan("--release")[0], 0)

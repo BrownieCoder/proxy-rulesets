@@ -57,6 +57,26 @@ def public_files() -> list[Path]:
     ]
 
 
+def affected_commit_ids(exposed: set[str]) -> list[str]:
+    """Get location details only after the history check detects a problem."""
+    metadata = subprocess.run(
+        ["git", "log", "-z", "--format=%H%x00%ae%x00%ce", "HEAD"],
+        cwd=ROOT,
+        capture_output=True,
+        text=True,
+        errors="replace",
+    )
+    fields = metadata.stdout.removesuffix("\0").split("\0")
+    if len(fields) % 3:
+        return []
+    return [
+        commit[:12]
+        for commit, author, committer in zip(fields[::3], fields[1::3], fields[2::3])
+        if re.fullmatch(r"(?:[0-9a-f]{40}|[0-9a-f]{64})", commit)
+        and (author in exposed or committer in exposed)
+    ]
+
+
 def main() -> int:
     release_mode = "--release" in sys.argv[1:]
     missing = sorted(name for name in REQUIRED if not (ROOT / name).is_file())
@@ -107,30 +127,31 @@ def main() -> int:
         )
     if release_mode:
         metadata = subprocess.run(
-            ["git", "log", "-z", "--format=%H%x00%ae%x00%ce", "HEAD"],
+            ["git", "log", "--format=%ae%n%ce", "HEAD"],
             cwd=ROOT,
             check=True,
             capture_output=True,
             text=True,
             errors="replace",
-        ).stdout
-        fields = metadata.removesuffix("\0").split("\0")
-        if len(fields) % 3:
-            problems.append("could not check public branch commit email metadata")
-        else:
-            affected = [
-                commit[:12]
-                for commit, author, committer in zip(fields[::3], fields[1::3], fields[2::3])
-                if any(
-                    email and not email.lower().endswith("@users.noreply.github.com")
-                    for email in (author, committer)
-                )
-            ]
+        ).stdout.splitlines()
+        exposed = sorted(
+            {
+                email
+                for email in metadata
+                if email
+                and email.lower() != "noreply@github.com"
+                and not email.lower().endswith("@users.noreply.github.com")
+            }
+        )
+        if exposed:
+            affected = affected_commit_ids(set(exposed))
+            problem = "public branch commit metadata exposes email"
             if affected:
-                problems.append(
-                    f"non-noreply email in {len(affected)} commit(s); "
+                problem += (
+                    f" in {len(affected)} commit(s); "
                     f"first affected IDs: {', '.join(affected[:5])}"
                 )
+            problems.append(problem)
 
     if problems:
         for problem in problems:
