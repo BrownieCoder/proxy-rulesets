@@ -39,6 +39,22 @@ class SharedDomainRules(unittest.TestCase):
                 self.assertFalse(matcher.matches(negative))
 
 
+    def test_provider_model_observes_same_path_edits_and_restores(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            path = Path(tmp) / "provider.yaml"
+            original = "payload:\n  - DOMAIN,first.example.org\n"
+            path.write_text(original)
+            self.assertTrue(siri_ai.read_domain_rules(path).matches("first.example.org"))
+
+            path.write_text(original.replace("first", "other"))
+            changed = siri_ai.read_domain_rules(path)
+            self.assertFalse(changed.matches("first.example.org"))
+            self.assertTrue(changed.matches("other.example.org"))
+
+            path.write_text(original)
+            self.assertTrue(siri_ai.read_domain_rules(path).matches("first.example.org"))
+
+
 class SiriAIContract(unittest.TestCase):
     def setUp(self):
         self.temp = tempfile.TemporaryDirectory()

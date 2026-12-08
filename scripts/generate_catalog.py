@@ -7,6 +7,7 @@ import hashlib
 import ipaddress
 import json
 import re
+from functools import lru_cache
 from pathlib import Path
 
 from public_rules import read_routing_rules
@@ -57,6 +58,12 @@ def check_rule(rule: str) -> None:
 
 def read_rules(text: str) -> list[str]:
     """Parse the repository's deliberately restricted classical YAML subset."""
+    return list(_read_rules(text))
+
+
+@lru_cache(maxsize=128)
+def _read_rules(text: str) -> tuple[str, ...]:
+    # Validate exact contents, including edits in temporary candidate trees.
     validate_yaml_characters(text)
     rules = []
     payload = False
@@ -93,7 +100,7 @@ def read_rules(text: str) -> list[str]:
         rules.append(rule)
     if not rules or len(rules) != len(set(rules)):
         raise ValueError('Empty or duplicate rules')
-    return rules
+    return tuple(rules)
 
 
 def routing(root: Path) -> tuple[list[str], dict[str, str]]:
