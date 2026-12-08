@@ -23,6 +23,47 @@ class Response(io.BytesIO):
         return self.url
 
 
+class SyncCommandLine(unittest.TestCase):
+    def assert_exits_before_reading_sources(self, args, status):
+        stdout, stderr = io.StringIO(), io.StringIO()
+        with (
+            patch.object(sys, 'argv', ['sync.py', *args]),
+            patch.object(sync, 'SOURCES_FILE') as manifest,
+            patch.object(sync.urllib.request, 'urlopen', side_effect=AssertionError('no network')),
+            contextlib.redirect_stdout(stdout),
+            contextlib.redirect_stderr(stderr),
+        ):
+            manifest.read_text.side_effect = AssertionError('no manifest read')
+            with self.assertRaises(SystemExit) as raised:
+                sync.main()
+        self.assertEqual(raised.exception.code, status)
+        manifest.read_text.assert_not_called()
+        return stdout.getvalue(), stderr.getvalue()
+
+    def test_help_exits_without_reading_sources(self):
+        help_text, errors = self.assert_exits_before_reading_sources(['--help'], 0)
+        self.assertIn('--generate-only', help_text)
+        self.assertEqual(errors, '')
+
+    def test_unknown_arguments_exit_without_reading_sources(self):
+        for args in (['--generate-onyl'], ['--generate'], ['--generate-only', '--unknown']):
+            with self.subTest(args=args):
+                _, errors = self.assert_exits_before_reading_sources(args, 2)
+                self.assertIn('unrecognized arguments', errors)
+
+    def test_generate_only_still_uses_local_manifests(self):
+        with (
+            patch.object(sys, 'argv', ['sync.py', '--generate-only']),
+            patch.object(sync, 'SOURCES_FILE') as manifest,
+            patch.object(sync, 'write_provider_configs') as generate,
+            patch.object(sync.urllib.request, 'urlopen', side_effect=AssertionError('no network')),
+            contextlib.redirect_stdout(io.StringIO()),
+        ):
+            manifest.read_text.return_value = '{"Fixture": {}}'
+            self.assertEqual(sync.main(), 0)
+        generate.assert_called_once_with({'Fixture': {}})
+
+
 class SyncCatalog(unittest.TestCase):
     def run_sync(self, invalid=False, payload=None, rename_service=False, shadow_siri=False,
                  invalid_group=False, rednote_security=None, expected_error=None):

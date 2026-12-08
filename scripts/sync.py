@@ -3,6 +3,7 @@
 
 from __future__ import annotations
 
+import argparse
 import hashlib
 import json
 import os
@@ -103,8 +104,16 @@ def write_provider_configs(sources: dict[str, dict[str, str]]) -> None:
 
 
 def main() -> int:
+    parser = argparse.ArgumentParser(description=__doc__, allow_abbrev=False)
+    parser.add_argument(
+        "--generate-only",
+        action="store_true",
+        help="Regenerate provider configs from local manifests without downloading rulesets.",
+    )
+    args = parser.parse_args()
+
     sources = json.loads(SOURCES_FILE.read_text(encoding="utf-8"))
-    if "--generate-only" in sys.argv[1:]:
+    if args.generate_only:
         write_provider_configs(sources)
         print("Generated provider config files.")
         return 0
