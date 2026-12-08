@@ -5536,6 +5536,7 @@ def validate_baicizhan(root: Path = ROOT) -> None:
             "7n.bczcdn.com", "vol-v6.bczcdn.com", "activity.baicizhan.com",
             "company.baicizhan.com", "danciji.baicizhan.com", "reading.baicizhan.com",
             "pie.baicizhan.com", "www.zybang.com", "www.icourse163.org",
+            "jinshuju.com", "weibo.com",
         ),
     )
 
