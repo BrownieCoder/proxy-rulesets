@@ -5535,6 +5535,7 @@ def validate_hellobike(root: Path = ROOT) -> None:
             "www.hellobike.com", "m.hellobike.com", "www.hello-inc.com",
             "m1.hllinks.com", "hellobike.zhiye.com", "www.didiglobal.com",
             "www.t3go.cn", "www.meituan.com", "www.ctrip.com",
+            "www.wjx.top",
         ),
     )
 
