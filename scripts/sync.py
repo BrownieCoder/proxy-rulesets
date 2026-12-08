@@ -3,7 +3,7 @@
 
 from __future__ import annotations
 
-import errno
+import argparse
 import hashlib
 import json
 import os
@@ -12,9 +12,10 @@ import sys
 import tempfile
 import urllib.error
 import urllib.request
-from collections.abc import Iterator
+from collections.abc import Callable, Iterator
 from contextlib import contextmanager
 from datetime import datetime, timezone
+from functools import wraps
 from pathlib import Path
 
 from yaml_characters import validate_yaml_characters
@@ -32,6 +33,8 @@ class PublicationRollbackError(RuntimeError):
 
 @contextmanager
 def synchronization_lock() -> Iterator[None]:
+    import errno
+
     lock_path = ROOT / ".sync-tmp" / "sync.lock"
     lock_path.parent.mkdir(exist_ok=True)
     # The same file must be used by every writer. Closing it releases the lock,
@@ -126,11 +129,12 @@ def render_provider_configs(sources: dict[str, dict[str, str]], local_sources: d
 
 
 def write_provider_configs(sources: dict[str, dict[str, str]]) -> None:
-    local_sources = json.loads(LOCAL_RULESETS_FILE.read_text(encoding="utf-8"))
-    for name, content in render_provider_configs(sources, local_sources).items():
-        path = ROOT / name
-        path.parent.mkdir(parents=True, exist_ok=True)
-        path.write_text(content, encoding="utf-8")
+    with synchronization_lock():
+        local_sources = json.loads(LOCAL_RULESETS_FILE.read_text(encoding="utf-8"))
+        for name, content in render_provider_configs(sources, local_sources).items():
+            path = ROOT / name
+            path.parent.mkdir(parents=True, exist_ok=True)
+            path.write_text(content, encoding="utf-8")
 
 
 def publish_candidate(stage: Path, writes: list[str]) -> None:
@@ -173,12 +177,38 @@ def publish_candidate(stage: Path, writes: list[str]) -> None:
         raise
 
 
-def _sync_rulesets() -> int:
+def _report_sync_io_errors(command: Callable[[], int]) -> Callable[[], int]:
+    @wraps(command)
+    def run() -> int:
+        try:
+            return command()
+        except OSError as error:
+            print(f"error: {error}", file=sys.stderr)
+            return 1
+
+    return run
+
+
+@_report_sync_io_errors
+def main() -> int:
+    parser = argparse.ArgumentParser(description=__doc__, allow_abbrev=False)
+    parser.add_argument(
+        "--generate-only",
+        action="store_true",
+        help="Regenerate provider configs from local manifests without downloading rulesets.",
+    )
+    args = parser.parse_args()
+
     sources = json.loads(SOURCES_FILE.read_text(encoding="utf-8"))
-    if "--generate-only" in sys.argv[1:]:
+    if args.generate_only:
         write_provider_configs(sources)
         print("Generated provider config files.")
         return 0
+    with synchronization_lock():
+        return _sync_rulesets(sources)
+
+
+def _sync_rulesets(sources: dict[str, dict[str, str]]) -> int:
     stage = Path(tempfile.mkdtemp(prefix="proxy-rulesets-", dir=ROOT))
     records: dict[str, dict[str, object]] = {}
     keep_stage = False
@@ -251,15 +281,6 @@ def _sync_rulesets() -> int:
     finally:
         if not keep_stage:
             shutil.rmtree(stage, ignore_errors=True)
-
-
-def main() -> int:
-    try:
-        with synchronization_lock():
-            return _sync_rulesets()
-    except OSError as error:
-        print(f"error: {error}", file=sys.stderr)
-        return 1
 
 
 if __name__ == "__main__":

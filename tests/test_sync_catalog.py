@@ -136,26 +136,63 @@ class SyncCatalog(unittest.TestCase):
     def test_publication_io_failure_restores_original_assets(self):
         self.run_sync(publish_error=True, expected_error='simulated publication failure')
 
-    def test_concurrent_sync_cannot_generate_until_lock_is_released(self):
+    def test_help_and_invalid_arguments_do_not_acquire_lock(self):
+        for argv, status in (
+            (['--help'], 0),
+            (['--generate-onyl'], 2),
+            (['--generate'], 2),
+        ):
+            with (
+                self.subTest(argv=argv),
+                patch.object(sys, 'argv', ['sync.py', *argv]),
+                patch.object(sync, 'SOURCES_FILE') as manifest,
+                patch.object(sync, 'synchronization_lock') as lock,
+                contextlib.redirect_stdout(io.StringIO()),
+                contextlib.redirect_stderr(io.StringIO()),
+            ):
+                with self.assertRaises(SystemExit) as result:
+                    sync.main()
+                self.assertEqual(result.exception.code, status)
+                lock.assert_not_called()
+                manifest.read_text.assert_not_called()
+
+    def test_concurrent_sync_blocks_both_modes_until_lock_is_released(self):
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)
             sources = root / 'sources.json'
             sources.write_text('{}', encoding='utf-8')
+            local_sources = root / 'local-rulesets.json'
+            local_sources.write_text('{}', encoding='utf-8')
+            generated = root / 'config' / 'provider.yaml'
             errors = io.StringIO()
             with (
                 patch.object(sync, 'ROOT', root),
                 patch.object(sync, 'SOURCES_FILE', sources),
-                patch.object(sys, 'argv', ['sync.py', '--generate-only']),
-                patch.object(sync, 'write_provider_configs') as generate,
+                patch.object(sync, 'LOCAL_RULESETS_FILE', local_sources),
+                patch.object(sync, 'render_provider_configs',
+                             return_value={'config/provider.yaml': 'fixture\n'}) as render,
+                patch.object(sync, '_sync_rulesets', return_value=0) as mirror,
                 contextlib.redirect_stdout(io.StringIO()),
                 contextlib.redirect_stderr(errors),
             ):
                 with sync.synchronization_lock():
-                    self.assertEqual(sync.main(), 1)
-                    generate.assert_not_called()
-                self.assertIn('another sync is already running', errors.getvalue())
-                self.assertEqual(sync.main(), 0)
-                generate.assert_called_once_with({})
+                    for argv in ([], ['--generate-only']):
+                        with (
+                            self.subTest(argv=argv),
+                            patch.object(sys, 'argv', ['sync.py', *argv]),
+                        ):
+                            self.assertEqual(sync.main(), 1)
+                    mirror.assert_not_called()
+                    render.assert_not_called()
+                    self.assertFalse(generated.exists())
+                self.assertEqual(errors.getvalue().count('another sync is already running'), 2)
+                with patch.object(sys, 'argv', ['sync.py']):
+                    self.assertEqual(sync.main(), 0)
+                mirror.assert_called_once_with({})
+                with patch.object(sys, 'argv', ['sync.py', '--generate-only']):
+                    self.assertEqual(sync.main(), 0)
+                render.assert_called_once_with({}, {})
+                self.assertEqual(generated.read_text(encoding='utf-8'), 'fixture\n')
 
     def test_rollback_io_failure_preserves_the_original_backup(self):
         with tempfile.TemporaryDirectory() as tmp:
