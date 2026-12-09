@@ -16,6 +16,10 @@ from siri_ai import validate as validate_siri_ai  # noqa: E402
 from siri_ai import entries, read_domain_rules  # noqa: E402
 from public_rules import parse_routing_rules  # noqa: E402
 from public_policy_groups import read_policy_group_model  # noqa: E402
+from public_rules import (  # noqa: E402
+    primary_provider_positions,
+    validate_international_gaming_fallback,
+)
 
 BUILTIN_POLICIES = {"DIRECT", "REJECT", "REJECT-DROP", "PASS"}
 MIHOMO_GROUP_TYPES = {"select", "url-test", "fallback", "load-balance"}
@@ -125,6 +129,7 @@ def validate_config_references(provider_names: set[str], root: Path = ROOT) -> N
             f"rules.yaml references undefined providers: {referenced-provider_names}"
         )
 
+    validate_international_gaming_fallback(ordered_rules)
     ordered_markers = (
         "RULE-SET,InternationalGaming,🎮 国际游戏",
         "RULE-SET,ChinaGaming,DIRECT",
@@ -3272,7 +3277,7 @@ def validate_tencent_qq(root: Path = ROOT) -> None:
     )
     for names, before in ((earlier, True), (later, False)):
         for name in names:
-            indices = [i for i, f in enumerate(ordered) if f[:2] == ["RULE-SET", name]]
+            indices = primary_provider_positions(ordered, name)
             if len(indices) != 1 or (indices[0] < current) != before:
                 raise ValueError("TencentQQ rule order relative to " + name + " is unsafe")
 
@@ -3515,8 +3520,7 @@ def validate_didi(root: Path = ROOT) -> None:
     )
 
     def provider_position(provider: str, policy: str | None = None) -> int:
-        found = [idx for idx, fields in enumerate(ordered)
-                 if fields[:2] == ["RULE-SET", provider]]
+        found = primary_provider_positions(ordered, provider)
         if len(found) != 1 or (policy is not None and ordered[found[0]] != ["RULE-SET", provider, policy]):
             raise ValueError(f"Didi requires exactly one valid {provider} policy reference")
         return found[0]
@@ -3762,7 +3766,7 @@ def validate_wecom(root: Path = ROOT) -> None:
     after = ("SiriAI", "Apple", "Bilibili", "Gemini", "Google", "GlobalMedia", "ChinaMax")
     for names, earlier in ((before, True), (after, False)):
         for name in names:
-            positions = [i for i, row in enumerate(ordered) if row[:2] == ["RULE-SET", name]]
+            positions = primary_provider_positions(ordered, name)
             if len(positions) != 1 or (positions[0] < current) != earlier:
                 raise ValueError(f"{provider} has an invalid routing position relative to {name}")
 
@@ -3867,7 +3871,7 @@ def validate_tencent_meeting(root: Path = ROOT) -> None:
     after = ("SiriAI", "Apple", "Bilibili", "Gemini", "Google", "GlobalMedia", "ChinaMax")
     for names, earlier in ((before, True), (after, False)):
         for name in names:
-            positions = [i for i, row in enumerate(ordered) if row[:2] == ["RULE-SET", name]]
+            positions = primary_provider_positions(ordered, name)
             if len(positions) != 1 or (positions[0] < current) != earlier:
                 raise ValueError(f"{provider} has an invalid routing position relative to {name}")
 
@@ -3972,7 +3976,7 @@ def validate_tencent_map(root: Path = ROOT) -> None:
     after = ("SiriAI", "Apple", "Bilibili", "Gemini", "Google", "GlobalMedia", "ChinaMax")
     for names, earlier in ((before, True), (after, False)):
         for name in names:
-            positions = [i for i, row in enumerate(ordered) if row[:2] == ["RULE-SET", name]]
+            positions = primary_provider_positions(ordered, name)
             if len(positions) != 1 or (positions[0] < current) != earlier:
                 raise ValueError(f"{provider} has an invalid routing position relative to {name}")
 
@@ -4077,7 +4081,7 @@ def validate_meitu_xiuxiu(root: Path = ROOT) -> None:
     after = ("SiriAI", "Apple", "Bilibili", "Gemini", "Google", "GlobalMedia", "ChinaMax")
     for names, earlier in ((before, True), (after, False)):
         for name in names:
-            positions = [i for i, row in enumerate(ordered) if row[:2] == ["RULE-SET", name]]
+            positions = primary_provider_positions(ordered, name)
             if len(positions) != 1 or (positions[0] < current) != earlier:
                 raise ValueError(f"{provider} has an invalid routing position relative to {name}")
 
@@ -4181,7 +4185,7 @@ def validate_freshippo(root: Path = ROOT) -> None:
     after = ("SiriAI", "Apple", "Bilibili", "Gemini", "Google", "GlobalMedia", "ChinaMax")
     for names, earlier in ((before, True), (after, False)):
         for name in names:
-            positions = [i for i, row in enumerate(ordered) if row[:2] == ["RULE-SET", name]]
+            positions = primary_provider_positions(ordered, name)
             if len(positions) != 1 or (positions[0] < current) != earlier:
                 raise ValueError(f"{provider} has an invalid routing position relative to {name}")
 
@@ -4286,7 +4290,7 @@ def validate_huolala(root: Path = ROOT) -> None:
     after = ("SiriAI", "Apple", "Bilibili", "Gemini", "Google", "GlobalMedia", "ChinaMax")
     for names, earlier in ((before, True), (after, False)):
         for name in names:
-            positions = [i for i, row in enumerate(ordered) if row[:2] == ["RULE-SET", name]]
+            positions = primary_provider_positions(ordered, name)
             if len(positions) != 1 or (positions[0] < current) != earlier:
                 raise ValueError(f"{provider} has an invalid routing position relative to {name}")
 
@@ -4391,7 +4395,7 @@ def validate_fliggy(root: Path = ROOT) -> None:
     after = ("SiriAI", "Apple", "Bilibili", "Gemini", "Google", "GlobalMedia", "ChinaMax")
     for names, earlier in ((before, True), (after, False)):
         for name in names:
-            positions = [i for i, row in enumerate(ordered) if row[:2] == ["RULE-SET", name]]
+            positions = primary_provider_positions(ordered, name)
             if len(positions) != 1 or (positions[0] < current) != earlier:
                 raise ValueError(f"{provider} has an invalid routing position relative to {name}")
 
@@ -4496,7 +4500,7 @@ def validate_netease_mail_master(root: Path = ROOT) -> None:
     after = ("SiriAI", "Apple", "Bilibili", "Gemini", "Google", "GlobalMedia", "ChinaMax")
     for names, earlier in ((before, True), (after, False)):
         for name in names:
-            positions = [i for i, row in enumerate(ordered) if row[:2] == ["RULE-SET", name]]
+            positions = primary_provider_positions(ordered, name)
             if len(positions) != 1 or (positions[0] < current) != earlier:
                 raise ValueError(f"{provider} has an invalid routing position relative to {name}")
 
@@ -4600,7 +4604,7 @@ def validate_maoyan(root: Path = ROOT) -> None:
     after = ("SiriAI", "Apple", "Bilibili", "Gemini", "Google", "GlobalMedia", "ChinaMax")
     for names, earlier in ((before, True), (after, False)):
         for name in names:
-            positions = [i for i, row in enumerate(ordered) if row[:2] == ["RULE-SET", name]]
+            positions = primary_provider_positions(ordered, name)
             if len(positions) != 1 or (positions[0] < current) != earlier:
                 raise ValueError(f"{provider} has an invalid routing position relative to {name}")
 
@@ -4704,7 +4708,7 @@ def validate_wechat_reading(root: Path = ROOT) -> None:
     after = ("SiriAI", "Apple", "Bilibili", "Gemini", "Google", "GlobalMedia", "ChinaMax")
     for names, earlier in ((before, True), (after, False)):
         for name in names:
-            positions = [i for i, row in enumerate(ordered) if row[:2] == ["RULE-SET", name]]
+            positions = primary_provider_positions(ordered, name)
             if len(positions) != 1 or (positions[0] < current) != earlier:
                 raise ValueError(f"{provider} has an invalid routing position relative to {name}")
 
