@@ -57,6 +57,26 @@ def public_files() -> list[Path]:
     ]
 
 
+def affected_commit_ids(exposed: set[str]) -> list[str]:
+    """Get location details only after the history check detects a problem."""
+    metadata = subprocess.run(
+        ["git", "log", "-z", "--format=%H%x00%ae%x00%ce", "HEAD"],
+        cwd=ROOT,
+        capture_output=True,
+        text=True,
+        errors="replace",
+    )
+    fields = metadata.stdout.removesuffix("\0").split("\0")
+    if len(fields) % 3:
+        return []
+    return [
+        commit[:12]
+        for commit, author, committer in zip(fields[::3], fields[1::3], fields[2::3])
+        if re.fullmatch(r"(?:[0-9a-f]{40}|[0-9a-f]{64})", commit)
+        and (author in exposed or committer in exposed)
+    ]
+
+
 def main() -> int:
     release_mode = "--release" in sys.argv[1:]
     missing = sorted(name for name in REQUIRED if not (ROOT / name).is_file())
@@ -112,6 +132,7 @@ def main() -> int:
             check=True,
             capture_output=True,
             text=True,
+            errors="replace",
         ).stdout.splitlines()
         exposed = sorted(
             {
@@ -123,13 +144,19 @@ def main() -> int:
             }
         )
         if exposed:
-            problems.append(
-                "public branch commit metadata exposes email: " + ", ".join(exposed)
-            )
+            affected = affected_commit_ids(set(exposed))
+            problem = "public branch commit metadata exposes email"
+            if affected:
+                problem += (
+                    f" in {len(affected)} commit(s); "
+                    f"first affected IDs: {', '.join(affected[:5])}"
+                )
+            problems.append(problem)
 
     if problems:
         for problem in problems:
-            print(f"error: {problem}", file=sys.stderr)
+            safe_problem = EMAIL_PATTERN.sub("[email omitted]", problem)
+            print(f"error: {safe_problem}", file=sys.stderr)
         return 1
 
     print(f"Public working-tree check passed ({len(public_files())} files).")
