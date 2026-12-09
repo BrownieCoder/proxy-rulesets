@@ -3,7 +3,10 @@
 
 from __future__ import annotations
 
+import hashlib
+import os
 import re
+import stat
 import struct
 import subprocess
 import sys
@@ -30,7 +33,8 @@ FORBIDDEN = {
     "@gmail.com": "personal email address",
 }
 PLACEHOLDER = "YOUR_GITHUB_USERNAME"
-SKIP_DIRS = {".git", "__pycache__"}
+PUBLIC_ENV_TEMPLATES = {".env.example", ".env.sample", ".env.template"}
+SOCIAL_PREVIEW = Path("assets/social-preview.png")
 EMAIL_PATTERN = re.compile(
     r"\b[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}\b"
 )
@@ -47,14 +51,48 @@ SECRET_PATTERNS = {
 }
 
 
-def public_files() -> list[Path]:
-    return [
-        path
-        for path in ROOT.rglob("*")
-        if path.is_file()
-        and path.resolve() != Path(__file__).resolve()
-        and not any(part in SKIP_DIRS for part in path.parts)
-    ]
+def git_output(*args: str) -> bytes:
+    return subprocess.run(
+        ["git", *args], cwd=ROOT, check=True, capture_output=True
+    ).stdout
+
+
+def public_files() -> dict[Path, tuple[bytes, str]]:
+    """Return candidate paths, their Git modes, and their indexed object IDs."""
+    files = {}
+    for record in git_output("ls-files", "--stage", "-z").split(b"\0"):
+        if not record:
+            continue
+        metadata, name = record.split(b"\t", 1)
+        mode, object_id, stage = metadata.split()
+        if stage != b"0":
+            raise ValueError("resolve unmerged paths before checking the public candidate")
+        relative = Path(os.fsdecode(name))
+        if relative != Path(__file__).resolve().relative_to(ROOT):
+            files[relative] = (mode, object_id.decode("ascii"))
+    return files
+
+
+def working_file(relative: Path) -> bytes:
+    path = ROOT / relative
+    # A non-regular path can point outside the candidate, including via an
+    # intermediate directory. Check the entire path before opening it.
+    if path.resolve() != path or not stat.S_ISREG(path.lstat().st_mode):
+        raise ValueError("expected a regular file within the working tree")
+    return path.read_bytes()
+
+
+def preview_problems(data: bytes) -> list[str]:
+    problems = []
+    if len(data) >= 24 and data.startswith(b"\x89PNG\r\n\x1a\n"):
+        width, height = struct.unpack(">II", data[16:24])
+        if (width, height) != (1280, 640):
+            problems.append(f"social preview must be 1280x640, got {width}x{height}")
+    else:
+        problems.append("social preview is not a valid PNG")
+    if len(data) >= 1_000_000:
+        problems.append(f"social preview must be under 1 MB, got {len(data)} bytes")
+    return problems
 
 
 def affected_commit_ids(exposed: set[str]) -> list[str]:
@@ -79,47 +117,76 @@ def affected_commit_ids(exposed: set[str]) -> list[str]:
 
 def main() -> int:
     release_mode = "--release" in sys.argv[1:]
-    missing = sorted(name for name in REQUIRED if not (ROOT / name).is_file())
     problems: list[str] = []
-    placeholders: list[str] = []
+    placeholders: set[str] = set()
+    present: set[Path] = set()
 
-    for path in public_files():
-        try:
-            text = path.read_text(encoding="utf-8")
-        except UnicodeDecodeError:
+    try:
+        files = public_files()
+        object_format = git_output("rev-parse", "--show-object-format").strip().decode("ascii")
+    except (OSError, subprocess.CalledProcessError, ValueError):
+        print("error: cannot determine the public Git candidate", file=sys.stderr)
+        return 1
+
+    for relative, (mode, object_id) in files.items():
+        if mode not in {b"100644", b"100755"}:
+            problems.append(f"{relative}: Git candidate must contain a regular file")
             continue
-        relative = path.relative_to(ROOT)
-        for value, description in FORBIDDEN.items():
-            if value in text:
-                problems.append(f"{relative}: {description}")
-        for description, pattern in SECRET_PATTERNS.items():
-            if pattern.search(text):
-                problems.append(f"{relative}: possible {description}")
-        for email in EMAIL_PATTERN.findall(text):
-            if not email.lower().endswith("@users.noreply.github.com"):
-                problems.append(f"{relative}: public email address {email}")
-        if PLACEHOLDER in text:
-            placeholders.append(str(relative))
+        if any(
+            (part == ".env" or part.startswith(".env.")) and part not in PUBLIC_ENV_TEMPLATES
+            for part in relative.parts
+        ):
+            problems.append(f"{relative}: private environment file cannot be published")
+            continue
+        try:
+            live = working_file(relative)
+            present.add(relative)
+        except FileNotFoundError:
+            live = None
+        except (OSError, RuntimeError, ValueError):
+            problems.append(f"{relative}: cannot read a regular worktree file")
+            continue
 
+        candidates = [live] if live is not None else []
+        if live is not None:
+            blob_hash = hashlib.new(object_format, f"blob {len(live)}\0".encode("ascii"))
+            blob_hash.update(live)
+            matches_index = blob_hash.hexdigest() == object_id
+        else:
+            matches_index = False
+        if not matches_index:
+            try:
+                indexed = git_output("cat-file", "blob", object_id)
+            except (OSError, subprocess.CalledProcessError):
+                problems.append(f"{relative}: cannot read the indexed public file")
+                continue
+            if indexed != live:
+                candidates.append(indexed)
+
+        for data in candidates:
+            if relative == SOCIAL_PREVIEW:
+                problems.extend(preview_problems(data))
+            try:
+                text = data.decode("utf-8")
+            except UnicodeDecodeError:
+                continue
+            for value, description in FORBIDDEN.items():
+                if value in text:
+                    problems.append(f"{relative}: {description}")
+            for description, pattern in SECRET_PATTERNS.items():
+                if pattern.search(text):
+                    problems.append(f"{relative}: possible {description}")
+            for email in EMAIL_PATTERN.findall(text):
+                if not email.lower().endswith("@users.noreply.github.com"):
+                    problems.append(f"{relative}: public email address {email}")
+            if PLACEHOLDER in text:
+                placeholders.add(str(relative))
+
+    missing = sorted(REQUIRED - {path.as_posix() for path in present})
     if missing:
         problems.append(f"missing required public files: {', '.join(missing)}")
-    social_preview = ROOT / "assets" / "social-preview.png"
-    if not social_preview.is_file():
+    if SOCIAL_PREVIEW not in present:
         problems.append("missing social preview: assets/social-preview.png")
-    else:
-        data = social_preview.read_bytes()
-        if len(data) >= 24 and data.startswith(b"\x89PNG\r\n\x1a\n"):
-            width, height = struct.unpack(">II", data[16:24])
-            if (width, height) != (1280, 640):
-                problems.append(
-                    f"social preview must be 1280x640, got {width}x{height}"
-                )
-        else:
-            problems.append("social preview is not a valid PNG")
-        if len(data) >= 1_000_000:
-            problems.append(
-                f"social preview must be under 1 MB, got {len(data)} bytes"
-            )
     if release_mode and placeholders:
         problems.append(
             "repository owner placeholder remains in: "
@@ -159,7 +226,7 @@ def main() -> int:
             print(f"error: {safe_problem}", file=sys.stderr)
         return 1
 
-    print(f"Public working-tree check passed ({len(public_files())} files).")
+    print(f"Public candidate check passed ({len(files)} Git paths).")
     if placeholders:
         print(
             "Release warning: replace YOUR_GITHUB_USERNAME before public push "
