@@ -750,3 +750,9 @@ rule-providers:
     url: https://raw.githubusercontent.com/BrownieCoder/proxy-rulesets/main/ruleset/IflytekIME.yaml
     interval: 86400
     path: ./ruleset-cache/IflytekIME.yaml
+  AcFun:
+    type: http
+    behavior: classical
+    url: https://raw.githubusercontent.com/BrownieCoder/proxy-rulesets/main/ruleset/AcFun.yaml
+    interval: 86400
+    path: ./ruleset-cache/AcFun.yaml

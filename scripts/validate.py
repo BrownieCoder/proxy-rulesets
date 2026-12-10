@@ -5644,6 +5644,24 @@ def validate_iflytek_ime(root: Path = ROOT) -> None:
     )
 
 
+def validate_acfun(root: Path = ROOT) -> None:
+    from public_app import validate_public_app
+
+    parse_policy_groups(root)
+    validate_public_app(
+        root, provider="AcFun", target="📺 AcFun",
+        host="www.acfun.cn",
+        controls=(
+            "acfun.cn", "m.acfun.cn", "open.app.acfun.cn",
+            "ali-imgs.acfun.cn", "h1.static.yximgs.com", "cdnfile.aixifan.com",
+            "cdn.aixifan.com", "www.kuaishou.com", "www.bilibili.com",
+            "www.douyu.com", "www.huya.com",
+            "live.acfun.cn", "member.acfun.cn",
+            "imgs.aixifan.com",
+        ),
+    )
+
+
 def validate_tree(root: Path = ROOT) -> int:
     sources = json.loads((root / "sources.json").read_text(encoding="utf-8"))
     local_sources = json.loads((root / "local-rulesets.json").read_text(encoding="utf-8"))
@@ -5782,6 +5800,7 @@ def validate_tree(root: Path = ROOT) -> int:
     validate_eastmoney(root)
     validate_xunlei(root)
     validate_iflytek_ime(root)
+    validate_acfun(root)
     validate_policy_group_runtime_fields(root)
     from generate_catalog import generate
     generate(root)

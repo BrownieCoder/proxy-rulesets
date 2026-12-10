@@ -402,5 +402,9 @@
   "IflytekIME": {
     "path": "ruleset/IflytekIME.yaml",
     "behavior": "classical"
+  },
+  "AcFun": {
+    "path": "ruleset/AcFun.yaml",
+    "behavior": "classical"
   }
 }
