@@ -738,3 +738,9 @@ rule-providers:
     url: https://raw.githubusercontent.com/BrownieCoder/proxy-rulesets/main/ruleset/EastMoney.yaml
     interval: 86400
     path: ./ruleset-cache/EastMoney.yaml
+  IflytekIME:
+    type: http
+    behavior: classical
+    url: https://raw.githubusercontent.com/BrownieCoder/proxy-rulesets/main/ruleset/IflytekIME.yaml
+    interval: 86400
+    path: ./ruleset-cache/IflytekIME.yaml

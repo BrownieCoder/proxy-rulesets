@@ -1788,6 +1788,21 @@
       "ruleCount": 1
     },
     {
+      "id": "iflytek-ime",
+      "provider": "IflytekIME",
+      "name": "讯飞输入法 / iFlytek IME",
+      "category": "工具",
+      "description": "仅 srf.xunfei.cn：讯飞输入法官网及同主机的手机版介绍，不代表完整 App 流量。",
+      "policyLabel": "公开入口：默认直连，可选代理",
+      "warning": "官网主机的全部路径随组，包括手机版介绍和 App Store 所列隐私链接的同主机起始请求；跳转后的另域政策正文、另域统计和备案链接、科大讯飞其他服务不随组。未下载安装、登录、输入、语音识别、云词库同步或实测原生 App 流量。 规则按主机匹配，不按 URL 路径或进程匹配；跨主机请求独立匹配，可能使用不同出口。[官方依据与范围](../research/IflytekIME-routing.md)。",
+      "path": "ruleset/IflytekIME.yaml",
+      "policy": "⌨️ 讯飞输入法",
+      "rawUrl": "https://raw.githubusercontent.com/BrownieCoder/proxy-rulesets/main/ruleset/IflytekIME.yaml",
+      "sourceUrl": "https://github.com/BrownieCoder/proxy-rulesets/blob/main/ruleset/IflytekIME.yaml",
+      "page": "services/iflytek-ime.md",
+      "ruleCount": 1
+    },
+    {
       "id": "privacy",
       "provider": "Privacy",
       "name": "隐私拦截",
