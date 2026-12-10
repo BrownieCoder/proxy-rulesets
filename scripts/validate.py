@@ -5609,6 +5609,41 @@ def validate_eastmoney(root: Path = ROOT) -> None:
     )
 
 
+def validate_xunlei(root: Path = ROOT) -> None:
+    from public_app import validate_public_app
+
+    parse_policy_groups(root)
+    validate_public_app(
+        root, provider="Xunlei", target="⚡ 迅雷",
+        host="www.xunlei.com",
+        controls=(
+            "xunlei.com", "mobile.xunlei.com", "pc.xunlei.com",
+            "vip.xunlei.com", "i.xunlei.com", "xlpan.xunlei.com",
+            "video.xunlei.com", "youxi.xunlei.com", "open.xunlei.com",
+            "open.thunderurl.com", "down.sandai.net", "hm.baidu.com",
+            "mac.xunlei.com", "nas.xunlei.com",
+            "tv.xunlei.com", "xmp.down.sandai.net",
+        ),
+    )
+
+
+def validate_iflytek_ime(root: Path = ROOT) -> None:
+    from public_app import validate_public_app
+
+    parse_policy_groups(root)
+    validate_public_app(
+        root, provider="IflytekIME", target="⌨️ 讯飞输入法",
+        host="srf.xunfei.cn",
+        controls=(
+            "xunfei.cn", "www.xunfei.cn", "x.xunfei.cn",
+            "www.iflytek.com", "s1.voicecloud.cn", "hm.baidu.com",
+            "beian.miit.gov.cn", "www.beian.gov.cn", "apps.apple.com",
+            "ime.sogou.com",
+            "www.iflyrec.com",
+        ),
+    )
+
+
 def validate_acfun(root: Path = ROOT) -> None:
     from public_app import validate_public_app
 
@@ -5763,6 +5798,8 @@ def validate_tree(root: Path = ROOT) -> int:
     validate_baicizhan(root)
     validate_zhaopin(root)
     validate_eastmoney(root)
+    validate_xunlei(root)
+    validate_iflytek_ime(root)
     validate_acfun(root)
     validate_policy_group_runtime_fields(root)
     from generate_catalog import generate

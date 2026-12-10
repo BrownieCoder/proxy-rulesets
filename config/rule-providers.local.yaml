@@ -492,6 +492,14 @@ rule-providers:
     type: file
     behavior: classical
     path: ./ruleset/EastMoney.yaml
+  Xunlei:
+    type: file
+    behavior: classical
+    path: ./ruleset/Xunlei.yaml
+  IflytekIME:
+    type: file
+    behavior: classical
+    path: ./ruleset/IflytekIME.yaml
   AcFun:
     type: file
     behavior: classical
