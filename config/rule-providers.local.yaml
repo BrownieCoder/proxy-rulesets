@@ -492,3 +492,7 @@ rule-providers:
     type: file
     behavior: classical
     path: ./ruleset/EastMoney.yaml
+  Weiyun:
+    type: file
+    behavior: classical
+    path: ./ruleset/Weiyun.yaml
