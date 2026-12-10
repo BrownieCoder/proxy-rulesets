@@ -5662,6 +5662,23 @@ def validate_acfun(root: Path = ROOT) -> None:
     )
 
 
+def validate_weiyun(root: Path = ROOT) -> None:
+    from public_app import validate_public_app
+
+    parse_policy_groups(root)
+    validate_public_app(
+        root, provider="Weiyun", target="☁️ 腾讯微云",
+        host="www.weiyun.com",
+        controls=(
+            "weiyun.com", "img.weiyun.com", "www.tencent.com",
+            "docs.qq.com", "imgcache.qq.com", "qzonestyle.gtimg.cn",
+            "kf.qq.com", "cloud.tencent.com", "www.qq.com",
+            "pan.baidu.com", "www.alipan.com",
+            "ui.ptlogin2.weiyun.com",
+        ),
+    )
+
+
 def validate_tree(root: Path = ROOT) -> int:
     sources = json.loads((root / "sources.json").read_text(encoding="utf-8"))
     local_sources = json.loads((root / "local-rulesets.json").read_text(encoding="utf-8"))
@@ -5801,6 +5818,7 @@ def validate_tree(root: Path = ROOT) -> int:
     validate_xunlei(root)
     validate_iflytek_ime(root)
     validate_acfun(root)
+    validate_weiyun(root)
     validate_policy_group_runtime_fields(root)
     from generate_catalog import generate
     generate(root)

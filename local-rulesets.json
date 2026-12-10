@@ -406,5 +406,9 @@
   "AcFun": {
     "path": "ruleset/AcFun.yaml",
     "behavior": "classical"
+  },
+  "Weiyun": {
+    "path": "ruleset/Weiyun.yaml",
+    "behavior": "classical"
   }
 }

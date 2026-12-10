@@ -185,6 +185,7 @@
 | [QQ 浏览器 / QQ Browser](services/qq-browser.md) | 仅 browser.qq.com：QQ 浏览器官网及手机版、桌面版公开介绍，不代表完整 App 流量。 | [获取地址](services/qq-browser.md#规则地址) · [查看规则](ruleset/QQBrowser.yaml) |
 | [迅雷 / Xunlei](services/xunlei.md) | 仅 www.xunlei.com：迅雷官网及同主机的公开产品介绍，不代表完整 App 流量。 | [获取地址](services/xunlei.md#规则地址) · [查看规则](ruleset/Xunlei.yaml) |
 | [讯飞输入法 / iFlytek IME](services/iflytek-ime.md) | 仅 srf.xunfei.cn：讯飞输入法官网及同主机的手机版介绍，不代表完整 App 流量。 | [获取地址](services/iflytek-ime.md#规则地址) · [查看规则](ruleset/IflytekIME.yaml) |
+| [腾讯微云 / Tencent Weiyun](services/weiyun.md) | 仅 www.weiyun.com：腾讯微云官网及同主机的公开帮助与协议，不代表完整 App 流量。 | [获取地址](services/weiyun.md#规则地址) · [查看规则](ruleset/Weiyun.yaml) |
 
 ### 教育
 

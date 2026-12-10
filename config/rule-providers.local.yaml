@@ -504,3 +504,7 @@ rule-providers:
     type: file
     behavior: classical
     path: ./ruleset/AcFun.yaml
+  Weiyun:
+    type: file
+    behavior: classical
+    path: ./ruleset/Weiyun.yaml
