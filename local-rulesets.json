@@ -394,5 +394,9 @@
   "EastMoney": {
     "path": "ruleset/EastMoney.yaml",
     "behavior": "classical"
+  },
+  "Xunlei": {
+    "path": "ruleset/Xunlei.yaml",
+    "behavior": "classical"
   }
 }

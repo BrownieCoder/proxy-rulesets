@@ -492,3 +492,7 @@ rule-providers:
     type: file
     behavior: classical
     path: ./ruleset/EastMoney.yaml
+  Xunlei:
+    type: file
+    behavior: classical
+    path: ./ruleset/Xunlei.yaml
