@@ -68,6 +68,7 @@
 | [好看视频 / Haokan Video](services/haokan-video.md) | 仅 haokan.baidu.com：好看视频公开网页、下载介绍与条款，不代表完整 App 流量。 | [获取地址](services/haokan-video.md#规则地址) · [查看规则](ruleset/HaokanVideo.yaml) |
 | [央视频 / Yangshipin](services/yangshipin.md) | 仅 www.yangshipin.cn：央视频官网、节目入口与 App 下载展示，不代表完整 App 流量。 | [获取地址](services/yangshipin.md#规则地址) · [查看规则](ruleset/Yangshipin.yaml) |
 | [快看漫画 / Kuaikan Comics](services/kuaikan.md) | 仅 www.kuaikanmanhua.com：快看漫画官网、公开漫画栏目和同主机用户协议，不代表完整 App 流量。 | [获取地址](services/kuaikan.md#规则地址) · [查看规则](ruleset/Kuaikan.yaml) |
+| [AcFun 弹幕视频网 / AcFun](services/acfun.md) | 仅 www.acfun.cn：AcFun 官网及同主机的帮助与政策入口，不代表完整 App 流量。 | [获取地址](services/acfun.md#规则地址) · [查看规则](ruleset/AcFun.yaml) |
 
 ### 购物
 
@@ -182,6 +183,8 @@
 | [墨迹天气 / Moji Weather](services/moji-weather.md) | 仅 www.moji.com：墨迹官网和同主机 App 介绍页，不代表完整 App 流量。 | [获取地址](services/moji-weather.md#规则地址) · [查看规则](ruleset/MojiWeather.yaml) |
 | [百度文库 / Baidu Wenku](services/baidu-wenku.md) | 仅 wenku.baidu.com：百度文库官网和同主机文档、AI 等公开入口，不代表完整 App 流量。 | [获取地址](services/baidu-wenku.md#规则地址) · [查看规则](ruleset/BaiduWenku.yaml) |
 | [QQ 浏览器 / QQ Browser](services/qq-browser.md) | 仅 browser.qq.com：QQ 浏览器官网及手机版、桌面版公开介绍，不代表完整 App 流量。 | [获取地址](services/qq-browser.md#规则地址) · [查看规则](ruleset/QQBrowser.yaml) |
+| [迅雷 / Xunlei](services/xunlei.md) | 仅 www.xunlei.com：迅雷官网及同主机的公开产品介绍，不代表完整 App 流量。 | [获取地址](services/xunlei.md#规则地址) · [查看规则](ruleset/Xunlei.yaml) |
+| [讯飞输入法 / iFlytek IME](services/iflytek-ime.md) | 仅 srf.xunfei.cn：讯飞输入法官网及同主机的手机版介绍，不代表完整 App 流量。 | [获取地址](services/iflytek-ime.md#规则地址) · [查看规则](ruleset/IflytekIME.yaml) |
 | [腾讯微云 / Tencent Weiyun](services/weiyun.md) | 仅 www.weiyun.com：腾讯微云官网及同主机的公开帮助与协议，不代表完整 App 流量。 | [获取地址](services/weiyun.md#规则地址) · [查看规则](ruleset/Weiyun.yaml) |
 
 ### 教育
