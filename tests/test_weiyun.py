@@ -14,5 +14,6 @@ class WeiyunContract(contract.PublicAppContract):
         "docs.qq.com", "imgcache.qq.com", "qzonestyle.gtimg.cn",
         "kf.qq.com", "cloud.tencent.com", "www.qq.com",
         "pan.baidu.com", "www.alipan.com",
+        "ui.ptlogin2.weiyun.com",
     )
     gate = staticmethod(validate_weiyun)

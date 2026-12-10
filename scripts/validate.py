@@ -5621,6 +5621,7 @@ def validate_weiyun(root: Path = ROOT) -> None:
             "docs.qq.com", "imgcache.qq.com", "qzonestyle.gtimg.cn",
             "kf.qq.com", "cloud.tencent.com", "www.qq.com",
             "pan.baidu.com", "www.alipan.com",
+            "ui.ptlogin2.weiyun.com",
         ),
     )
 
