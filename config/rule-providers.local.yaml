@@ -496,3 +496,7 @@ rule-providers:
     type: file
     behavior: classical
     path: ./ruleset/Xunlei.yaml
+  IflytekIME:
+    type: file
+    behavior: classical
+    path: ./ruleset/IflytekIME.yaml

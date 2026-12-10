@@ -744,3 +744,9 @@ rule-providers:
     url: https://raw.githubusercontent.com/BrownieCoder/proxy-rulesets/main/ruleset/Xunlei.yaml
     interval: 86400
     path: ./ruleset-cache/Xunlei.yaml
+  IflytekIME:
+    type: http
+    behavior: classical
+    url: https://raw.githubusercontent.com/BrownieCoder/proxy-rulesets/main/ruleset/IflytekIME.yaml
+    interval: 86400
+    path: ./ruleset-cache/IflytekIME.yaml

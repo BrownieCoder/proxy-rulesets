@@ -5627,6 +5627,23 @@ def validate_xunlei(root: Path = ROOT) -> None:
     )
 
 
+def validate_iflytek_ime(root: Path = ROOT) -> None:
+    from public_app import validate_public_app
+
+    parse_policy_groups(root)
+    validate_public_app(
+        root, provider="IflytekIME", target="⌨️ 讯飞输入法",
+        host="srf.xunfei.cn",
+        controls=(
+            "xunfei.cn", "www.xunfei.cn", "x.xunfei.cn",
+            "www.iflytek.com", "s1.voicecloud.cn", "hm.baidu.com",
+            "beian.miit.gov.cn", "www.beian.gov.cn", "apps.apple.com",
+            "ime.sogou.com",
+            "www.iflyrec.com",
+        ),
+    )
+
+
 def validate_tree(root: Path = ROOT) -> int:
     sources = json.loads((root / "sources.json").read_text(encoding="utf-8"))
     local_sources = json.loads((root / "local-rulesets.json").read_text(encoding="utf-8"))
@@ -5764,6 +5781,7 @@ def validate_tree(root: Path = ROOT) -> int:
     validate_zhaopin(root)
     validate_eastmoney(root)
     validate_xunlei(root)
+    validate_iflytek_ime(root)
     validate_policy_group_runtime_fields(root)
     from generate_catalog import generate
     generate(root)
