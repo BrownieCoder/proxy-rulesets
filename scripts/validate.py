@@ -5621,6 +5621,8 @@ def validate_xunlei(root: Path = ROOT) -> None:
             "vip.xunlei.com", "i.xunlei.com", "xlpan.xunlei.com",
             "video.xunlei.com", "youxi.xunlei.com", "open.xunlei.com",
             "open.thunderurl.com", "down.sandai.net", "hm.baidu.com",
+            "mac.xunlei.com", "nas.xunlei.com",
+            "tv.xunlei.com", "xmp.down.sandai.net",
         ),
     )
 
