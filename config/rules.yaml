@@ -197,6 +197,8 @@ rules:
   - RULE-SET,Zhaopin,💼 智联招聘
   # 东方财富：只纳入已核实的精确公开主机；安全与游戏优先。
   - RULE-SET,EastMoney,📈 东方财富
+  # 迅雷：只纳入已核实的精确公开主机；安全与游戏优先。
+  - RULE-SET,Xunlei,⚡ 迅雷
   # 精确 Siri/PCC/AI 扩展主机必须先于通用 Apple；复用已有 AI 策略。
   - RULE-SET,SiriAI,🤖 AI 服务
   - RULE-SET,Apple,🍎 Apple
