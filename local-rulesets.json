@@ -411,6 +411,18 @@
     "path": "ruleset/Weiyun.yaml",
     "behavior": "classical"
   },
+  "DidaChuxing": {
+    "path": "ruleset/DidaChuxing.yaml",
+    "behavior": "classical"
+  },
+  "QidianReading": {
+    "path": "ruleset/QidianReading.yaml",
+    "behavior": "classical"
+  },
+  "UCBrowser": {
+    "path": "ruleset/UCBrowser.yaml",
+    "behavior": "classical"
+  },
   "Xueqiu": {
     "path": "ruleset/Xueqiu.yaml",
     "behavior": "classical"

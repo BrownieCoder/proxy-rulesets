@@ -5679,6 +5679,57 @@ def validate_weiyun(root: Path = ROOT) -> None:
     )
 
 
+def validate_dida_chuxing(root: Path = ROOT) -> None:
+    from public_app import validate_public_app
+
+    parse_policy_groups(root)
+    validate_public_app(
+        root, provider="DidaChuxing", target="🚗 嘀嗒出行",
+        host="www.didachuxing.com",
+        controls=(
+            "didachuxing.com", "web.didachuxing.com", "web-static.didachuxing.com",
+            "static.didapinche.com", "www.didapinche.com", "www.didiglobal.com",
+            "www.t3go.cn", "hellobike.com", "www.amap.com",
+            "www.meituan.com",
+            "manager.wisdomir.com",
+        ),
+    )
+
+
+def validate_qidian_reading(root: Path = ROOT) -> None:
+    from public_app import validate_public_app
+
+    parse_policy_groups(root)
+    validate_public_app(
+        root, provider="QidianReading", target="📖 起点读书",
+        host="www.qidian.com",
+        controls=(
+            "qidian.com", "m.qidian.com", "acts.qidian.com",
+            "ataru.qidian.com", "passport.qidian.com", "pay.qidian.com",
+            "img1.qidian.com", "bookcover.yuewen.com", "qdfepccdn.yuewen.com",
+            "www.qdmm.com", "www.yuewen.com", "hm.baidu.com",
+            "c.qidian.com",
+        ),
+    )
+
+
+def validate_uc_browser(root: Path = ROOT) -> None:
+    from public_app import validate_public_app
+
+    parse_policy_groups(root)
+    validate_public_app(
+        root, provider="UCBrowser", target="🔎 UC 浏览器",
+        host="www.uc.cn",
+        controls=(
+            "uc.cn", "terms.alicdn.com", "cs-center.uc.cn",
+            "peco-img.uc.cn", "image.uc.cn", "images.uc.cn",
+            "g.alicdn.com", "www.ucweb.com", "weibo.com",
+            "track.uc.cn", "px-intl.ucweb.com", "browser.qq.com",
+            "drive.uc.cn",
+        ),
+    )
+
+
 def validate_xueqiu(root: Path = ROOT) -> None:
     from public_app import validate_public_app
 
@@ -5836,6 +5887,9 @@ def validate_tree(root: Path = ROOT) -> int:
     validate_iflytek_ime(root)
     validate_acfun(root)
     validate_weiyun(root)
+    validate_dida_chuxing(root)
+    validate_qidian_reading(root)
+    validate_uc_browser(root)
     validate_xueqiu(root)
     validate_policy_group_runtime_fields(root)
     from generate_catalog import generate
