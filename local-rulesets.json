@@ -410,5 +410,9 @@
   "Weiyun": {
     "path": "ruleset/Weiyun.yaml",
     "behavior": "classical"
+  },
+  "UCBrowser": {
+    "path": "ruleset/UCBrowser.yaml",
+    "behavior": "classical"
   }
 }

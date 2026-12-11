@@ -508,3 +508,7 @@ rule-providers:
     type: file
     behavior: classical
     path: ./ruleset/Weiyun.yaml
+  UCBrowser:
+    type: file
+    behavior: classical
+    path: ./ruleset/UCBrowser.yaml
