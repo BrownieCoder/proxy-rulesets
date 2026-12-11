@@ -1854,7 +1854,7 @@
       "category": "出行",
       "description": "仅 www.didachuxing.com：嘀嗒出行官网和同主机的公开介绍，不代表完整 App 流量。",
       "policyLabel": "公开入口：默认直连，可选代理",
-      "warning": "官网主机全部路径随组，包括同主机的公司、业务、招聘、投资者关系和隐私入口。裸域及另域政策、素材和其他出行平台不随组。未登录、发布或接单、定位、付款、下载或实测原生 App 流量。 规则按主机匹配，不按 URL 路径或进程匹配；跨主机请求分别匹配，可能使用不同出口。[官方依据与范围](../research/DidaChuxing-routing.md)。",
+      "warning": "官网主机全部路径随组，包括同主机的公司、业务、招聘、投资者关系和隐私入口。裸域及另域政策、素材和其他出行平台不随组。未登录、发布或接单、定位、付款、下载或实测原生 App 流量。投资者关系的公告与财务报告索引在官网；另域文件主机 `manager.wisdomir.com` 保留原路由。 规则按主机匹配，不按 URL 路径或进程匹配；跨主机请求分别匹配，可能使用不同出口。[官方依据与范围](../research/DidaChuxing-routing.md)。",
       "path": "ruleset/DidaChuxing.yaml",
       "policy": "🚗 嘀嗒出行",
       "rawUrl": "https://raw.githubusercontent.com/BrownieCoder/proxy-rulesets/main/ruleset/DidaChuxing.yaml",

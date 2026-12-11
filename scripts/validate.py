@@ -5691,6 +5691,7 @@ def validate_dida_chuxing(root: Path = ROOT) -> None:
             "static.didapinche.com", "www.didapinche.com", "www.didiglobal.com",
             "www.t3go.cn", "hellobike.com", "www.amap.com",
             "www.meituan.com",
+            "manager.wisdomir.com",
         ),
     )
 

@@ -14,5 +14,6 @@ class DidaChuxingContract(contract.PublicAppContract):
         "static.didapinche.com", "www.didapinche.com", "www.didiglobal.com",
         "www.t3go.cn", "hellobike.com", "www.amap.com",
         "www.meituan.com",
+        "manager.wisdomir.com",
     )
     gate = staticmethod(validate_dida_chuxing)
