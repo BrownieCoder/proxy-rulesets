@@ -101,6 +101,7 @@
 | [航旅纵横 / Umetrip](services/umetrip.md) | 仅 www.umetrip.com：航旅纵横 App Store 所列隐私声明及同主机导航入口，不代表完整 App 流量。 | [获取地址](services/umetrip.md#规则地址) · [查看规则](ruleset/Umetrip.yaml) |
 | [T3 出行 / T3 Go](services/t3-go.md) | 仅 www.t3go.cn：T3 出行官网与同主机乘客、企业和司机介绍，不代表完整 App 流量。 | [获取地址](services/t3-go.md#规则地址) · [查看规则](ruleset/T3Go.yaml) |
 | [哈啰 / HelloBike](services/hellobike.md) | 仅 hellobike.com：哈啰官网及同主机的 App 和集团业务介绍，不代表完整 App 流量。 | [获取地址](services/hellobike.md#规则地址) · [查看规则](ruleset/HelloBike.yaml) |
+| [嘀嗒出行 / Dida Chuxing](services/dida-chuxing.md) | 仅 www.didachuxing.com：嘀嗒出行官网和同主机的公开介绍，不代表完整 App 流量。 | [获取地址](services/dida-chuxing.md#规则地址) · [查看规则](ruleset/DidaChuxing.yaml) |
 
 ### 社交
 

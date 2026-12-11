@@ -205,6 +205,8 @@ rules:
   - RULE-SET,AcFun,📺 AcFun
   # 腾讯微云：只纳入已核实的精确公开主机；安全与游戏优先。
   - RULE-SET,Weiyun,☁️ 腾讯微云
+  # 嘀嗒出行：只纳入已核实的精确公开主机；安全与游戏优先。
+  - RULE-SET,DidaChuxing,🚗 嘀嗒出行
   # 起点读书：只纳入已核实的精确公开主机；安全与游戏优先。
   - RULE-SET,QidianReading,📖 起点读书
   # 精确 Siri/PCC/AI 扩展主机必须先于通用 Apple；复用已有 AI 策略。
