@@ -422,5 +422,9 @@
   "UCBrowser": {
     "path": "ruleset/UCBrowser.yaml",
     "behavior": "classical"
+  },
+  "Xueqiu": {
+    "path": "ruleset/Xueqiu.yaml",
+    "behavior": "classical"
   }
 }
