@@ -418,5 +418,9 @@
   "QidianReading": {
     "path": "ruleset/QidianReading.yaml",
     "behavior": "classical"
+  },
+  "UCBrowser": {
+    "path": "ruleset/UCBrowser.yaml",
+    "behavior": "classical"
   }
 }

@@ -774,3 +774,9 @@ rule-providers:
     url: https://raw.githubusercontent.com/BrownieCoder/proxy-rulesets/main/ruleset/QidianReading.yaml
     interval: 86400
     path: ./ruleset-cache/QidianReading.yaml
+  UCBrowser:
+    type: http
+    behavior: classical
+    url: https://raw.githubusercontent.com/BrownieCoder/proxy-rulesets/main/ruleset/UCBrowser.yaml
+    interval: 86400
+    path: ./ruleset-cache/UCBrowser.yaml

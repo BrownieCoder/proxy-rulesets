@@ -5713,6 +5713,23 @@ def validate_qidian_reading(root: Path = ROOT) -> None:
     )
 
 
+def validate_uc_browser(root: Path = ROOT) -> None:
+    from public_app import validate_public_app
+
+    parse_policy_groups(root)
+    validate_public_app(
+        root, provider="UCBrowser", target="🔎 UC 浏览器",
+        host="www.uc.cn",
+        controls=(
+            "uc.cn", "terms.alicdn.com", "cs-center.uc.cn",
+            "peco-img.uc.cn", "image.uc.cn", "images.uc.cn",
+            "g.alicdn.com", "www.ucweb.com", "weibo.com",
+            "track.uc.cn", "px-intl.ucweb.com", "browser.qq.com",
+            "drive.uc.cn",
+        ),
+    )
+
+
 def validate_tree(root: Path = ROOT) -> int:
     sources = json.loads((root / "sources.json").read_text(encoding="utf-8"))
     local_sources = json.loads((root / "local-rulesets.json").read_text(encoding="utf-8"))
@@ -5855,6 +5872,7 @@ def validate_tree(root: Path = ROOT) -> int:
     validate_weiyun(root)
     validate_dida_chuxing(root)
     validate_qidian_reading(root)
+    validate_uc_browser(root)
     validate_policy_group_runtime_fields(root)
     from generate_catalog import generate
     generate(root)
