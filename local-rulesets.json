@@ -410,5 +410,9 @@
   "Weiyun": {
     "path": "ruleset/Weiyun.yaml",
     "behavior": "classical"
+  },
+  "QidianReading": {
+    "path": "ruleset/QidianReading.yaml",
+    "behavior": "classical"
   }
 }

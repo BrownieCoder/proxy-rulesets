@@ -1848,6 +1848,21 @@
       "ruleCount": 1
     },
     {
+      "id": "qidian-reading",
+      "provider": "QidianReading",
+      "name": "起点读书 / Qidian Reading",
+      "category": "影音",
+      "description": "仅 www.qidian.com：起点中文网官网公开入口，不代表完整 App 流量。",
+      "policyLabel": "公开入口：默认直连，可选代理",
+      "warning": "官网主机全部路径随组；同主机若有阅读、账号或付费路径，也不能按路径排除。另域隐私、会员协议及其他主机保留原路由。匿名直连首页仅返回 HTTP 202，未获得可读正文；未尝试绕过，未测试登录、阅读、付费、下载或原生 App 流量。 规则按主机匹配，不按 URL 路径或进程匹配；跨主机请求分别匹配，可能使用不同出口。[官方依据与范围](../research/QidianReading-routing.md)。",
+      "path": "ruleset/QidianReading.yaml",
+      "policy": "📖 起点读书",
+      "rawUrl": "https://raw.githubusercontent.com/BrownieCoder/proxy-rulesets/main/ruleset/QidianReading.yaml",
+      "sourceUrl": "https://github.com/BrownieCoder/proxy-rulesets/blob/main/ruleset/QidianReading.yaml",
+      "page": "services/qidian-reading.md",
+      "ruleCount": 1
+    },
+    {
       "id": "privacy",
       "provider": "Privacy",
       "name": "隐私拦截",

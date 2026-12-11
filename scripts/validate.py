@@ -5679,6 +5679,22 @@ def validate_weiyun(root: Path = ROOT) -> None:
     )
 
 
+def validate_qidian_reading(root: Path = ROOT) -> None:
+    from public_app import validate_public_app
+
+    parse_policy_groups(root)
+    validate_public_app(
+        root, provider="QidianReading", target="📖 起点读书",
+        host="www.qidian.com",
+        controls=(
+            "qidian.com", "m.qidian.com", "acts.qidian.com",
+            "ataru.qidian.com", "passport.qidian.com", "pay.qidian.com",
+            "img1.qidian.com", "bookcover.yuewen.com", "qdfepccdn.yuewen.com",
+            "www.qdmm.com", "www.yuewen.com", "hm.baidu.com",
+        ),
+    )
+
+
 def validate_tree(root: Path = ROOT) -> int:
     sources = json.loads((root / "sources.json").read_text(encoding="utf-8"))
     local_sources = json.loads((root / "local-rulesets.json").read_text(encoding="utf-8"))
@@ -5819,6 +5835,7 @@ def validate_tree(root: Path = ROOT) -> int:
     validate_iflytek_ime(root)
     validate_acfun(root)
     validate_weiyun(root)
+    validate_qidian_reading(root)
     validate_policy_group_runtime_fields(root)
     from generate_catalog import generate
     generate(root)

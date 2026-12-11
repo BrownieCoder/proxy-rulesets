@@ -508,3 +508,7 @@ rule-providers:
     type: file
     behavior: classical
     path: ./ruleset/Weiyun.yaml
+  QidianReading:
+    type: file
+    behavior: classical
+    path: ./ruleset/QidianReading.yaml
