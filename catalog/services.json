@@ -1107,6 +1107,15 @@
     "warning": "官网主机的全部路径随组，包括同主机的首页、帮助、会员协议和隐私指引。App Store 所列另域隐私链接、首页所列另域隐私链接、另域素材、客服和其他网盘服务不随组。未登录、上传、下载、同步、打开分享链接或实测原生 App 流量。 规则按主机匹配，不按 URL 路径或进程匹配；跨主机请求独立匹配，可能使用不同出口。[官方依据与范围](../research/Weiyun-routing.md)。"
   },
   {
+    "id": "dida-chuxing",
+    "provider": "DidaChuxing",
+    "name": "嘀嗒出行 / Dida Chuxing",
+    "category": "出行",
+    "description": "仅 www.didachuxing.com：嘀嗒出行官网和同主机的公开介绍，不代表完整 App 流量。",
+    "policyLabel": "公开入口：默认直连，可选代理",
+    "warning": "官网主机全部路径随组，包括同主机的公司、业务、招聘、投资者关系和隐私入口。裸域及另域政策、素材和其他出行平台不随组。未登录、发布或接单、定位、付款、下载或实测原生 App 流量。 规则按主机匹配，不按 URL 路径或进程匹配；跨主机请求分别匹配，可能使用不同出口。[官方依据与范围](../research/DidaChuxing-routing.md)。"
+  },
+  {
     "id": "privacy",
     "provider": "Privacy",
     "name": "隐私拦截",
