@@ -414,5 +414,9 @@
   "DidaChuxing": {
     "path": "ruleset/DidaChuxing.yaml",
     "behavior": "classical"
+  },
+  "QidianReading": {
+    "path": "ruleset/QidianReading.yaml",
+    "behavior": "classical"
   }
 }
