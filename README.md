@@ -69,6 +69,7 @@
 | [央视频 / Yangshipin](services/yangshipin.md) | 仅 www.yangshipin.cn：央视频官网、节目入口与 App 下载展示，不代表完整 App 流量。 | [获取地址](services/yangshipin.md#规则地址) · [查看规则](ruleset/Yangshipin.yaml) |
 | [快看漫画 / Kuaikan Comics](services/kuaikan.md) | 仅 www.kuaikanmanhua.com：快看漫画官网、公开漫画栏目和同主机用户协议，不代表完整 App 流量。 | [获取地址](services/kuaikan.md#规则地址) · [查看规则](ruleset/Kuaikan.yaml) |
 | [AcFun 弹幕视频网 / AcFun](services/acfun.md) | 仅 www.acfun.cn：AcFun 官网及同主机的帮助与政策入口，不代表完整 App 流量。 | [获取地址](services/acfun.md#规则地址) · [查看规则](ruleset/AcFun.yaml) |
+| [起点读书 / Qidian Reading](services/qidian-reading.md) | 仅 www.qidian.com：起点中文网官网公开入口，不代表完整 App 流量。 | [获取地址](services/qidian-reading.md#规则地址) · [查看规则](ruleset/QidianReading.yaml) |
 
 ### 购物
 
@@ -100,6 +101,7 @@
 | [航旅纵横 / Umetrip](services/umetrip.md) | 仅 www.umetrip.com：航旅纵横 App Store 所列隐私声明及同主机导航入口，不代表完整 App 流量。 | [获取地址](services/umetrip.md#规则地址) · [查看规则](ruleset/Umetrip.yaml) |
 | [T3 出行 / T3 Go](services/t3-go.md) | 仅 www.t3go.cn：T3 出行官网与同主机乘客、企业和司机介绍，不代表完整 App 流量。 | [获取地址](services/t3-go.md#规则地址) · [查看规则](ruleset/T3Go.yaml) |
 | [哈啰 / HelloBike](services/hellobike.md) | 仅 hellobike.com：哈啰官网及同主机的 App 和集团业务介绍，不代表完整 App 流量。 | [获取地址](services/hellobike.md#规则地址) · [查看规则](ruleset/HelloBike.yaml) |
+| [嘀嗒出行 / Dida Chuxing](services/dida-chuxing.md) | 仅 www.didachuxing.com：嘀嗒出行官网和同主机的公开介绍，不代表完整 App 流量。 | [获取地址](services/dida-chuxing.md#规则地址) · [查看规则](ruleset/DidaChuxing.yaml) |
 
 ### 社交
 

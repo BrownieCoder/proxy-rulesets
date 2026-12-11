@@ -615,6 +615,16 @@
       "rulesSha256": "279ca3c4e2726d17e5d1c3db3849c1a05729af5b85c7843ea891981336ecb42e",
       "ruleCount": 1
     },
+    "ruleset/DidaChuxing.yaml": {
+      "sha256": "67d1ecaae7cc53b086c449ed8e87aa614c403f6403c5ace5cc40aecec02c6e18",
+      "rulesSha256": "fcc38aa4e75b970bf874cd9bf577d1b23aa6deea40e9580ce1e2defa9d75c1b4",
+      "ruleCount": 1
+    },
+    "ruleset/QidianReading.yaml": {
+      "sha256": "5e46e2f0623fc04f0e350d178a93767312d2afde23888825b62aa7a048dbe2db",
+      "rulesSha256": "23d663a41a45e979602236bd01dc587ad07373c4926d85d56d937a0a6ec9fb50",
+      "ruleCount": 1
+    },
     "ruleset/UCBrowser.yaml": {
       "sha256": "0ac7a4de98151c5fd66eb4a5534c9cf5128aba34569d412c16b42a50b2f925ac",
       "rulesSha256": "121acd72d7ae372c5bf677210860df5e29584d445948366f11c1c50bcbc1faf2",
@@ -641,10 +651,10 @@
       "ruleCount": 142
     }
   },
-  "readmeCatalogSha256": "15dedc19e503cb06af02bf34ea1c8e8bf0c72ee6a1305d3d809d76a429a6ce0c",
+  "readmeCatalogSha256": "5f156886752ef2ad726a958f32cd5fbf08ccf8ef36f00298d6f362216a933b1e",
   "artifacts": {
-    "config/rule-providers.local.yaml": "1afbc30f102bcd00d670cd8436147e0d0cc66c3aca2580a30fe551e9b98bc8a4",
-    "config/rule-providers.remote.yaml": "84e4bbd3bb4371b30e6ff8e7627e1b5ec7129d12d4560c358b7a0abe11969311",
+    "config/rule-providers.local.yaml": "c53e097c8be0a2d9964be48449f53e309b9c600a035b140f890921d5945eb2cb",
+    "config/rule-providers.remote.yaml": "aae2c5c2766ba43a4c4f6532337cc2571188a0863124b3b0600c8dc7a3213c08",
     "services/siri-ai.md": "ce89c6c56fc80f0be2fbc42f4958f4350878118d2bd776178472411296e03f51",
     "services/openai.md": "8fdd689c9dd39faa2b2c666c2323c81ab711a8186b4441417d8a424f3e52f59f",
     "services/claude.md": "a09a8ef15d9028416b219c549bce86557eed0eaa2edf1d4e8679766306a46867",
@@ -768,11 +778,13 @@
     "services/iflytek-ime.md": "7dea9fcc84594bfb85124cd8c32878ba2d750beaafe5d81139e64977977c0295",
     "services/acfun.md": "9efd3462cb0b1519ff01d8c97ce9e20148c2bc9b07a441119e76383f0af13149",
     "services/weiyun.md": "f0ade680ac02cd930e1115166d5501cbaefa1f00fb5ad589a771eee91343fb90",
+    "services/dida-chuxing.md": "5bd4ec4593c6b1f3797f946381cfa37ef290effb600102e383913c049179418c",
+    "services/qidian-reading.md": "411045eb9fcb3b6db3daadac74431ca721f5e25f7a4e097b32ed1226337ce2b0",
     "services/uc-browser.md": "a46065c199f29bf7d9610eea9116fd1989d72e45c92e334867053f77045f6c11",
     "services/privacy.md": "677ec7910c10d5cb900992d78ba004f672d8f9479589da491ac8f8c7ad266d39",
     "services/hijacking.md": "294b35a9c87f5cc35f823b0e27f7a9d6b630ce89de2dd700c87f06fdc94a2c6b",
     "services/china-max.md": "6643add76f147982fc7eeb99de07c76ed94db354f765715c02ad8f8e099ecf9d",
     "services/lan.md": "d1f6618a4aff08dcbe661249968b8cc0468049a6dd378868570632dbcbb73653",
-    "catalog/index.json": "f834f2775f028988b66978b623be0081388706015a7a18995cd08e5f3705a31b"
+    "catalog/index.json": "ba590572774a17fd908e94f59d27a2f29770ad68ff31f0ea2cef93f7b2d32111"
   }
 }

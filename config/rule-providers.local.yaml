@@ -508,6 +508,14 @@ rule-providers:
     type: file
     behavior: classical
     path: ./ruleset/Weiyun.yaml
+  DidaChuxing:
+    type: file
+    behavior: classical
+    path: ./ruleset/DidaChuxing.yaml
+  QidianReading:
+    type: file
+    behavior: classical
+    path: ./ruleset/QidianReading.yaml
   UCBrowser:
     type: file
     behavior: classical
