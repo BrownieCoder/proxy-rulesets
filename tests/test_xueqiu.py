@@ -14,5 +14,6 @@ class XueqiuContract(contract.PublicAppContract):
         "stock.xueqiu.com", "fd.xueqiu.com", "danjuanapp.com",
         "www.eastmoney.com", "quote.eastmoney.com", "apps.apple.com",
         "www.10jqka.com.cn",
+        "www.danjuanfunds.com", "www.danjuanapp.com", "danjuanfunds.com",
     )
     gate = staticmethod(validate_xueqiu)

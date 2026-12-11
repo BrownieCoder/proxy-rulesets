@@ -19,7 +19,7 @@ https://raw.githubusercontent.com/BrownieCoder/proxy-rulesets/main/ruleset/Xueqi
 
 推荐：**公开入口：默认直连，可选代理**。现有规则目标：`📊 雪球`。共 **1 条**规则。
 
-仅 `www.xueqiu.com` 的全部路径随组，包括商店隐私链接落到该主机上的请求。裸域起始请求、其他子域、另域图片和其他财经服务不随组。同主机与另域请求独立匹配；未验证账号、行情或交易功能，也未实测登录、开户、交易、下载或原生 App 流量。 规则按主机匹配，不按 URL 路径或进程匹配；跨主机请求分别匹配，可能使用不同出口。[官方依据与范围](../research/Xueqiu-routing.md)。
+仅 `www.xueqiu.com` 的全部路径随组，包括商店隐私链接落到该主机上的请求。裸域起始请求、其他子域、另域图片和其他财经服务不随组。同主机与另域请求独立匹配；未验证账号、行情或交易功能，也未实测登录、开户、交易、下载或原生 App 流量。雪球官网不包含另域基金平台；`www.danjuanfunds.com`、`www.danjuanapp.com` 和 `danjuanfunds.com` 保留原路由。 规则按主机匹配，不按 URL 路径或进程匹配；跨主机请求分别匹配，可能使用不同出口。[官方依据与范围](../research/Xueqiu-routing.md)。
 
 单个文件不包含完整分流方案中的前置保护和补充规则；组合使用时参考[有序规则](../config/rules.yaml)与[高级说明](../docs/advanced.md)。
 

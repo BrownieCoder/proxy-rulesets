@@ -1113,7 +1113,7 @@
     "category": "支付与其他",
     "description": "仅 www.xueqiu.com：雪球官网主机上的公开入口，不代表完整 App 流量。",
     "policyLabel": "公开入口：默认直连，可选代理",
-    "warning": "仅 `www.xueqiu.com` 的全部路径随组，包括商店隐私链接落到该主机上的请求。裸域起始请求、其他子域、另域图片和其他财经服务不随组。同主机与另域请求独立匹配；未验证账号、行情或交易功能，也未实测登录、开户、交易、下载或原生 App 流量。 规则按主机匹配，不按 URL 路径或进程匹配；跨主机请求分别匹配，可能使用不同出口。[官方依据与范围](../research/Xueqiu-routing.md)。"
+    "warning": "仅 `www.xueqiu.com` 的全部路径随组，包括商店隐私链接落到该主机上的请求。裸域起始请求、其他子域、另域图片和其他财经服务不随组。同主机与另域请求独立匹配；未验证账号、行情或交易功能，也未实测登录、开户、交易、下载或原生 App 流量。雪球官网不包含另域基金平台；`www.danjuanfunds.com`、`www.danjuanapp.com` 和 `danjuanfunds.com` 保留原路由。 规则按主机匹配，不按 URL 路径或进程匹配；跨主机请求分别匹配，可能使用不同出口。[官方依据与范围](../research/Xueqiu-routing.md)。"
   },
   {
     "id": "privacy",
