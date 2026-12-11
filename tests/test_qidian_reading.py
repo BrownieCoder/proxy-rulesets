@@ -14,5 +14,6 @@ class QidianReadingContract(contract.PublicAppContract):
         "ataru.qidian.com", "passport.qidian.com", "pay.qidian.com",
         "img1.qidian.com", "bookcover.yuewen.com", "qdfepccdn.yuewen.com",
         "www.qdmm.com", "www.yuewen.com", "hm.baidu.com",
+        "c.qidian.com",
     )
     gate = staticmethod(validate_qidian_reading)
