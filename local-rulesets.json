@@ -410,5 +410,9 @@
   "Weiyun": {
     "path": "ruleset/Weiyun.yaml",
     "behavior": "classical"
+  },
+  "DidaChuxing": {
+    "path": "ruleset/DidaChuxing.yaml",
+    "behavior": "classical"
   }
 }

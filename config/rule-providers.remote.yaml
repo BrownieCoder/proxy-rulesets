@@ -762,3 +762,9 @@ rule-providers:
     url: https://raw.githubusercontent.com/BrownieCoder/proxy-rulesets/main/ruleset/Weiyun.yaml
     interval: 86400
     path: ./ruleset-cache/Weiyun.yaml
+  DidaChuxing:
+    type: http
+    behavior: classical
+    url: https://raw.githubusercontent.com/BrownieCoder/proxy-rulesets/main/ruleset/DidaChuxing.yaml
+    interval: 86400
+    path: ./ruleset-cache/DidaChuxing.yaml
