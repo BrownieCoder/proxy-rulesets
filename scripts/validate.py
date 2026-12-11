@@ -5691,6 +5691,7 @@ def validate_uc_browser(root: Path = ROOT) -> None:
             "peco-img.uc.cn", "image.uc.cn", "images.uc.cn",
             "g.alicdn.com", "www.ucweb.com", "weibo.com",
             "track.uc.cn", "px-intl.ucweb.com", "browser.qq.com",
+            "drive.uc.cn",
         ),
     )
 

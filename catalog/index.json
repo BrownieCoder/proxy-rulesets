@@ -1854,7 +1854,7 @@
       "category": "工具",
       "description": "仅 www.uc.cn：UC 浏览器官网及同主机的产品介绍，不代表完整 App 流量。",
       "policyLabel": "公开入口：默认直连，可选代理",
-      "warning": "官网主机全部路径随组，包括同主机的浏览器、搜索或网盘等产品介绍。裸域起始请求、另域政策、客服、素材和其他服务不随组；用 UC 浏览器打开的第三方网站也不会因浏览器名称被纳入。未下载安装、登录、搜索、传输文件或实测原生 App 流量。 规则按主机匹配，不按 URL 路径或进程匹配；跨主机请求分别匹配，可能使用不同出口。[官方依据与范围](../research/UCBrowser-routing.md)。",
+      "warning": "官网主机全部路径随组，包括同主机的浏览器、搜索或网盘等产品介绍。裸域起始请求、另域政策、客服、素材和其他服务不随组；用 UC 浏览器打开的第三方网站也不会因浏览器名称被纳入。未下载安装、登录、搜索、传输文件或实测原生 App 流量。官网的网盘介绍页随组，另域网页版 `drive.uc.cn` 保留原路由。 规则按主机匹配，不按 URL 路径或进程匹配；跨主机请求分别匹配，可能使用不同出口。[官方依据与范围](../research/UCBrowser-routing.md)。",
       "path": "ruleset/UCBrowser.yaml",
       "policy": "🔎 UC 浏览器",
       "rawUrl": "https://raw.githubusercontent.com/BrownieCoder/proxy-rulesets/main/ruleset/UCBrowser.yaml",
