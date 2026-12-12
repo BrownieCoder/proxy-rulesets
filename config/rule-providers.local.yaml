@@ -524,3 +524,7 @@ rule-providers:
     type: file
     behavior: classical
     path: ./ruleset/Xueqiu.yaml
+  ChinaTelecom:
+    type: file
+    behavior: classical
+    path: ./ruleset/ChinaTelecom.yaml

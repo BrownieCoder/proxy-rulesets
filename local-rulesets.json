@@ -426,5 +426,9 @@
   "Xueqiu": {
     "path": "ruleset/Xueqiu.yaml",
     "behavior": "classical"
+  },
+  "ChinaTelecom": {
+    "path": "ruleset/ChinaTelecom.yaml",
+    "behavior": "classical"
   }
 }
