@@ -427,6 +427,26 @@
     "path": "ruleset/Xueqiu.yaml",
     "behavior": "classical"
   },
+  "ChinaTelecom": {
+    "path": "ruleset/ChinaTelecom.yaml",
+    "behavior": "classical"
+  },
+  "Beike": {
+    "path": "ruleset/Beike.yaml",
+    "behavior": "classical"
+  },
+  "SMZDM": {
+    "path": "ruleset/SMZDM.yaml",
+    "behavior": "classical"
+  },
+  "Autohome": {
+    "path": "ruleset/Autohome.yaml",
+    "behavior": "classical"
+  },
+  "LizhiFM": {
+    "path": "ruleset/LizhiFM.yaml",
+    "behavior": "classical"
+  },
   "HeyteaGo": {
     "path": "ruleset/HeyteaGo.yaml",
     "behavior": "classical"

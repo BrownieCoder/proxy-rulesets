@@ -635,6 +635,31 @@
       "rulesSha256": "c56da83f5e7b904f4884cfbf4871a388e7bc574db810292297c9bb2d29759f38",
       "ruleCount": 1
     },
+    "ruleset/ChinaTelecom.yaml": {
+      "sha256": "ef0e50971126993b694de8fcf7472caa70ba0595c145d3b4f0804228168ace61",
+      "rulesSha256": "cad2ff304126d9e226038c2cb9f002ca2ff7a06d1d3f0dd65f18006c5b0f6b5f",
+      "ruleCount": 1
+    },
+    "ruleset/Beike.yaml": {
+      "sha256": "d1673b50b314c4a60d780229d3d16146520ce857a0345ca0f4544adbf4cc0ec8",
+      "rulesSha256": "58fdac49c81feb7c44e2fce926e186e944a46e33c778fa632e28a3f1082a2a9f",
+      "ruleCount": 1
+    },
+    "ruleset/SMZDM.yaml": {
+      "sha256": "6e94daafff2be35cab571193cb1a5b61221ef0b3888fcab2c2ca81c5a7e1c24f",
+      "rulesSha256": "b47eeca0bad682cdde6c803590f1059aa15185e66e9042c743c8f9aec876228a",
+      "ruleCount": 1
+    },
+    "ruleset/Autohome.yaml": {
+      "sha256": "971ea4407435efef86cca68e79d583712ad0992ae021c6dad6cb182c9ba5686d",
+      "rulesSha256": "bd3c24e2032c9aa8eb14c881480b724d2b1cce4413cf48aa43a2270a7d5a6d33",
+      "ruleCount": 1
+    },
+    "ruleset/LizhiFM.yaml": {
+      "sha256": "f70af9412438f9e1aee991387b09552bbab228bd108aa045a074bfd30f15aa2a",
+      "rulesSha256": "8d029c2c2ea0a753299c9f9d5ceafb8cfcd057c965d9eb3cf0e5355e5bb1e77d",
+      "ruleCount": 1
+    },
     "ruleset/HeyteaGo.yaml": {
       "sha256": "4824e0565f7aab27753b65a18f943d1e692d0c38a4061766c2a6e1ed3327625b",
       "rulesSha256": "77f51115b1e01e6e1578dbce5d64dd5ac775428b575edae1709299a7adfe2b6c",
@@ -661,10 +686,10 @@
       "ruleCount": 142
     }
   },
-  "readmeCatalogSha256": "fd2af33b96e6baf738e421046697048f8677d486d69eafa98b563ea9c7f4e9ee",
+  "readmeCatalogSha256": "32edad5178f31eda79b5768d66baff3ff24aa13e3531ca55d822d8f78255b882",
   "artifacts": {
-    "config/rule-providers.local.yaml": "dda81c51e5dbf470256ee5171177b0109bf3bb13b6dc2fd2e26c80a210352c02",
-    "config/rule-providers.remote.yaml": "cac29dca383a2a7639613f3fcb9de77eeec2225885520b24058aba2baf6812f5",
+    "config/rule-providers.local.yaml": "bbb9a15f5e3a8e0c7bf4c123594bd30253658410973a4da3d381fc8755fc2588",
+    "config/rule-providers.remote.yaml": "a0f818d9d9e6ceece914daa81a11e4b461a43d9e0a33f83e844d57588e73da44",
     "services/siri-ai.md": "ce89c6c56fc80f0be2fbc42f4958f4350878118d2bd776178472411296e03f51",
     "services/openai.md": "8fdd689c9dd39faa2b2c666c2323c81ab711a8186b4441417d8a424f3e52f59f",
     "services/claude.md": "a09a8ef15d9028416b219c549bce86557eed0eaa2edf1d4e8679766306a46867",
@@ -792,11 +817,16 @@
     "services/qidian-reading.md": "411045eb9fcb3b6db3daadac74431ca721f5e25f7a4e097b32ed1226337ce2b0",
     "services/uc-browser.md": "a46065c199f29bf7d9610eea9116fd1989d72e45c92e334867053f77045f6c11",
     "services/xueqiu.md": "91fd85203556040e34e3b8b03152b947d5612c4da9f0ddee6d5156958f60e858",
+    "services/china-telecom.md": "4550b59e2bd18367e233a639f41821ea4474903d0cfb010288d78c7e51d44c72",
+    "services/beike.md": "506187822679760115915f51455107ba1a344a97d3db58d2f6740205e534706f",
+    "services/smzdm.md": "70c6b4457619e9026f45384e28272d459863364b61ea04690910bf3adae85cb3",
+    "services/autohome.md": "6b0b3d5e87ba73a10edc50bdf9d713ef2688160db99583fbbe7ac2336ee6838d",
+    "services/lizhi-fm.md": "1940c4ebac003bd5719914985e94b93c7fa87e4f3eba8b4b093b70193341d478",
     "services/heytea-go.md": "8519afecba91f80b8e858705dc9730f1840e9d22faa00da21ef6010cdb4d4d7f",
     "services/privacy.md": "677ec7910c10d5cb900992d78ba004f672d8f9479589da491ac8f8c7ad266d39",
     "services/hijacking.md": "294b35a9c87f5cc35f823b0e27f7a9d6b630ce89de2dd700c87f06fdc94a2c6b",
     "services/china-max.md": "6643add76f147982fc7eeb99de07c76ed94db354f765715c02ad8f8e099ecf9d",
     "services/lan.md": "d1f6618a4aff08dcbe661249968b8cc0468049a6dd378868570632dbcbb73653",
-    "catalog/index.json": "6807c91598d2ec068264b27a304f3533795ce1f39953f284747e2c333c107e38"
+    "catalog/index.json": "ad089f7f95f78c7e2965238dd51ff71f548f465fe0d00a5ced3871e7f15536ed"
   }
 }

@@ -70,6 +70,7 @@
 | [快看漫画 / Kuaikan Comics](services/kuaikan.md) | 仅 www.kuaikanmanhua.com：快看漫画官网、公开漫画栏目和同主机用户协议，不代表完整 App 流量。 | [获取地址](services/kuaikan.md#规则地址) · [查看规则](ruleset/Kuaikan.yaml) |
 | [AcFun 弹幕视频网 / AcFun](services/acfun.md) | 仅 www.acfun.cn：AcFun 官网及同主机的帮助与政策入口，不代表完整 App 流量。 | [获取地址](services/acfun.md#规则地址) · [查看规则](ruleset/AcFun.yaml) |
 | [起点读书 / Qidian Reading](services/qidian-reading.md) | 仅 www.qidian.com：起点中文网官网公开入口，不代表完整 App 流量。 | [获取地址](services/qidian-reading.md#规则地址) · [查看规则](ruleset/QidianReading.yaml) |
+| [荔枝 / Lizhi FM](services/lizhi-fm.md) | 仅 www.lizhi.fm：荔枝官网及同主机的公开节目与平台页面；不代表完整 App 流量。 | [获取地址](services/lizhi-fm.md#规则地址) · [查看规则](ruleset/LizhiFM.yaml) |
 
 ### 购物
 
@@ -84,6 +85,7 @@
 | [叮咚买菜 / Dingdong Maicai](services/dingdong-maicai.md) | 仅 www.100.me 的官网及同主机 App 下载入口，不代表完整 App 流量。 | [获取地址](services/dingdong-maicai.md#规则地址) · [查看规则](ruleset/DingdongMaicai.yaml) |
 | [唯品会 / Vipshop](services/vipshop.md) | 仅 www.vip.com 的中国消费者公开主站，不代表完整 App 流量。 | [获取地址](services/vipshop.md#规则地址) · [查看规则](ruleset/Vipshop.yaml) |
 | [朴朴超市 / Pupu Mall](services/pupu-mall.md) | 仅 www.pupumall.com：朴朴超市公开官网、业务介绍及 App 下载展示，不代表完整 App 流量。 | [获取地址](services/pupu-mall.md#规则地址) · [查看规则](ruleset/PupuMall.yaml) |
+| [什么值得买 / SMZDM](services/smzdm.md) | 仅 www.smzdm.com：消费指南、好价和产品内容的官网入口，不代表完整 App 流量。 | [获取地址](services/smzdm.md#规则地址) · [查看规则](ruleset/SMZDM.yaml) |
 
 ### 出行
 
@@ -148,6 +150,9 @@
 | [懂球帝 / Dongqiudi](services/dongqiudi.md) | 仅 pc.dongqiudi.com：懂球帝 PC 体育内容网页和客户端介绍，不代表完整 App 流量。 | [获取地址](services/dongqiudi.md#规则地址) · [查看规则](ruleset/Dongqiudi.yaml) |
 | [快递100 / Kuaidi100](services/kuaidi100.md) | 仅 www.kuaidi100.com：快递100消费者 App 对应的电脑官网，不代表完整 App 流量。 | [获取地址](services/kuaidi100.md#规则地址) · [查看规则](ruleset/Kuaidi100.yaml) |
 | [智联招聘 / Zhaopin](services/zhaopin.md) | 仅 www.zhaopin.com：智联招聘官网和同主机 App 介绍，不代表完整 App 流量。 | [获取地址](services/zhaopin.md#规则地址) · [查看规则](ruleset/Zhaopin.yaml) |
+| [中国电信 / China Telecom](services/china-telecom.md) | 仅 www.189.cn：中国电信网上营业厅的公开入口，不代表完整 App 流量。 | [获取地址](services/china-telecom.md#规则地址) · [查看规则](ruleset/ChinaTelecom.yaml) |
+| [贝壳找房 / Beike](services/beike.md) | 仅 www.ke.com：贝壳官网与 App 下载介绍，不代表完整 App 流量。 | [获取地址](services/beike.md#规则地址) · [查看规则](ruleset/Beike.yaml) |
+| [汽车之家 / Autohome](services/autohome.md) | 仅 www.autohome.com.cn：汽车之家官网、汽车资讯和选车页面的公开入口，不代表完整 App 流量。 | [获取地址](services/autohome.md#规则地址) · [查看规则](ruleset/Autohome.yaml) |
 | [喜茶官网 / HEYTEA Official Website](services/heytea-go.md) | 仅 www.heytea.com：喜茶品牌官网公开入口，不是喜茶GO点单接口；不代表完整 App 流量。 | [获取地址](services/heytea-go.md#规则地址) · [查看规则](ruleset/HeyteaGo.yaml) |
 
 ### 支付与其他
