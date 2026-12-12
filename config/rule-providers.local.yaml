@@ -552,3 +552,7 @@ rule-providers:
     type: file
     behavior: classical
     path: ./ruleset/Anjuke.yaml
+  KugouMusic:
+    type: file
+    behavior: classical
+    path: ./ruleset/KugouMusic.yaml

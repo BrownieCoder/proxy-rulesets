@@ -454,5 +454,9 @@
   "Anjuke": {
     "path": "ruleset/Anjuke.yaml",
     "behavior": "classical"
+  },
+  "KugouMusic": {
+    "path": "ruleset/KugouMusic.yaml",
+    "behavior": "classical"
   }
 }
