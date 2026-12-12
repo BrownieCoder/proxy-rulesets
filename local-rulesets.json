@@ -426,5 +426,9 @@
   "Xueqiu": {
     "path": "ruleset/Xueqiu.yaml",
     "behavior": "classical"
+  },
+  "LizhiFM": {
+    "path": "ruleset/LizhiFM.yaml",
+    "behavior": "classical"
   }
 }

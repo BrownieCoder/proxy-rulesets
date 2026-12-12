@@ -70,6 +70,7 @@
 | [快看漫画 / Kuaikan Comics](services/kuaikan.md) | 仅 www.kuaikanmanhua.com：快看漫画官网、公开漫画栏目和同主机用户协议，不代表完整 App 流量。 | [获取地址](services/kuaikan.md#规则地址) · [查看规则](ruleset/Kuaikan.yaml) |
 | [AcFun 弹幕视频网 / AcFun](services/acfun.md) | 仅 www.acfun.cn：AcFun 官网及同主机的帮助与政策入口，不代表完整 App 流量。 | [获取地址](services/acfun.md#规则地址) · [查看规则](ruleset/AcFun.yaml) |
 | [起点读书 / Qidian Reading](services/qidian-reading.md) | 仅 www.qidian.com：起点中文网官网公开入口，不代表完整 App 流量。 | [获取地址](services/qidian-reading.md#规则地址) · [查看规则](ruleset/QidianReading.yaml) |
+| [荔枝 / Lizhi FM](services/lizhi-fm.md) | 仅 www.lizhi.fm：荔枝官网及同主机的公开节目与平台页面；不代表完整 App 流量。 | [获取地址](services/lizhi-fm.md#规则地址) · [查看规则](ruleset/LizhiFM.yaml) |
 
 ### 购物
 
