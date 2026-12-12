@@ -5846,6 +5846,23 @@ def validate_heytea_go(root: Path = ROOT) -> None:
     )
 
 
+def validate_anjuke(root: Path = ROOT) -> None:
+    from public_app import validate_public_app
+
+    parse_policy_groups(root)
+    validate_public_app(
+        root, provider="Anjuke", target="🏠 安居客",
+        host="www.anjuke.com",
+        controls=(
+            "anjuke.com", "shanghai.anjuke.com", "beijing.anjuke.com",
+            "m.anjuke.com", "mobile.anjuke.com", "pages.anjuke.com",
+            "pages.anjukestatic.com", "bj.fang.anjuke.com", "bj.zu.anjuke.com",
+            "about.anjuke.com", "biz.anjuke.com", "www.58.com",
+            "anquan-security.anjuke.com",
+        ),
+    )
+
+
 def validate_tree(root: Path = ROOT) -> int:
     sources = json.loads((root / "sources.json").read_text(encoding="utf-8"))
     local_sources = json.loads((root / "local-rulesets.json").read_text(encoding="utf-8"))
@@ -5996,6 +6013,7 @@ def validate_tree(root: Path = ROOT) -> int:
     validate_autohome(root)
     validate_lizhi_fm(root)
     validate_heytea_go(root)
+    validate_anjuke(root)
     validate_policy_group_runtime_fields(root)
     from generate_catalog import generate
     generate(root)

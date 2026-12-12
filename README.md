@@ -154,6 +154,7 @@
 | [贝壳找房 / Beike](services/beike.md) | 仅 www.ke.com：贝壳官网与 App 下载介绍，不代表完整 App 流量。 | [获取地址](services/beike.md#规则地址) · [查看规则](ruleset/Beike.yaml) |
 | [汽车之家 / Autohome](services/autohome.md) | 仅 www.autohome.com.cn：汽车之家官网、汽车资讯和选车页面的公开入口，不代表完整 App 流量。 | [获取地址](services/autohome.md#规则地址) · [查看规则](ruleset/Autohome.yaml) |
 | [喜茶官网 / HEYTEA Official Website](services/heytea-go.md) | 仅 www.heytea.com：喜茶品牌官网公开入口，不是喜茶GO点单接口；不代表完整 App 流量。 | [获取地址](services/heytea-go.md#规则地址) · [查看规则](ruleset/HeyteaGo.yaml) |
+| [安居客 / Anjuke](services/anjuke.md) | 仅 www.anjuke.com：安居客官网起始请求和同主机帮助中心；不代表完整 App 流量。 | [获取地址](services/anjuke.md#规则地址) · [查看规则](ruleset/Anjuke.yaml) |
 
 ### 支付与其他
 

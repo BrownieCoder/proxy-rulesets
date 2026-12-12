@@ -450,5 +450,9 @@
   "HeyteaGo": {
     "path": "ruleset/HeyteaGo.yaml",
     "behavior": "classical"
+  },
+  "Anjuke": {
+    "path": "ruleset/Anjuke.yaml",
+    "behavior": "classical"
   }
 }
