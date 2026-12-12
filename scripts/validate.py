@@ -5814,6 +5814,23 @@ def validate_autohome(root: Path = ROOT) -> None:
     )
 
 
+def validate_lizhi_fm(root: Path = ROOT) -> None:
+    from public_app import validate_public_app
+
+    parse_policy_groups(root)
+    validate_public_app(
+        root, provider="LizhiFM", target="🎙️ 荔枝",
+        host="www.lizhi.fm",
+        controls=(
+            "lizhi.fm", "short.lizhi.fm", "www.lizhiinc.com",
+            "lizhi2021.jobs.feishu.cn", "nj.lizhi.fm", "www.lzpipi.com",
+            "m.lizhifm.com", "www.xiaoyuzhoufm.com", "www.ximalaya.com",
+            "apps.apple.com",
+            "m.lzpipi.com",
+        ),
+    )
+
+
 def validate_tree(root: Path = ROOT) -> int:
     sources = json.loads((root / "sources.json").read_text(encoding="utf-8"))
     local_sources = json.loads((root / "local-rulesets.json").read_text(encoding="utf-8"))
@@ -5962,6 +5979,7 @@ def validate_tree(root: Path = ROOT) -> int:
     validate_beike(root)
     validate_smzdm(root)
     validate_autohome(root)
+    validate_lizhi_fm(root)
     validate_policy_group_runtime_fields(root)
     from generate_catalog import generate
     generate(root)

@@ -1968,6 +1968,21 @@
       "ruleCount": 1
     },
     {
+      "id": "lizhi-fm",
+      "provider": "LizhiFM",
+      "name": "荔枝 / Lizhi FM",
+      "category": "影音",
+      "description": "仅 www.lizhi.fm：荔枝官网及同主机的公开节目与平台页面；不代表完整 App 流量。",
+      "policyLabel": "公开入口：默认直连，可选代理",
+      "warning": "仅官网主机全部路径随组，包括同主机的节目目录、主播页面和平台说明；裸域首次请求、另域图片或隐私政策、集团、招聘及另一个荔枝播客产品均不随组。匿名直连 `www` 首页与节目目录均返回 HTTP 403；网页索引可用于核对归属，不代表访问成功。未试听、登录、上传、下载或实测原生 App 流量。独立「荔枝播客」App 在商店所列的隐私主机 `m.lzpipi.com` 也保留原路由。 规则按主机匹配，不按 URL 路径或进程匹配；跨主机请求独立匹配，可能使用不同出口。[官方依据与范围](../research/LizhiFM-routing.md)。",
+      "path": "ruleset/LizhiFM.yaml",
+      "policy": "🎙️ 荔枝",
+      "rawUrl": "https://raw.githubusercontent.com/BrownieCoder/proxy-rulesets/main/ruleset/LizhiFM.yaml",
+      "sourceUrl": "https://github.com/BrownieCoder/proxy-rulesets/blob/main/ruleset/LizhiFM.yaml",
+      "page": "services/lizhi-fm.md",
+      "ruleCount": 1
+    },
+    {
       "id": "privacy",
       "provider": "Privacy",
       "name": "隐私拦截",
