@@ -115,8 +115,9 @@ class PayloadCharacterIntegration(unittest.TestCase):
             shutil.copyfile(ROOT / name, self.root / name)
 
     def snapshot(self):
+        lock_path = self.root / '.sync-tmp/sync.lock'
         return {str(p.relative_to(self.root)): hashlib.sha256(p.read_bytes()).hexdigest()
-                for p in self.root.rglob('*') if p.is_file()}
+                for p in self.root.rglob('*') if p.is_file() and p != lock_path}
 
     def test_real_generate_rejects_before_any_asset_write(self):
         path = self.root / 'ruleset/Quark.yaml'

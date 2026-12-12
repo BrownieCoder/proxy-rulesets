@@ -819,6 +819,357 @@
     "warning": "同主机所有路径均随组；独立登录、会员协议、央视其他服务与播放 CDN 不另纳入。未验证原生 App、安装、登录、会员或播放链路。 规则按主机匹配，不按 URL 路径或发起进程匹配；不同主机可能走不同出口。[官方依据与范围](../research/Yangshipin-routing.md)。"
   },
   {
+    "id": "qunar",
+    "provider": "Qunar",
+    "name": "去哪儿旅行 / Qunar",
+    "category": "出行",
+    "description": "仅 www.qunar.com：去哪儿公开门户和同主机平台说明，不代表完整 App 流量。",
+    "policyLabel": "公开入口：默认直连，可选代理",
+    "warning": "同主机全部路径（含隐私政策和帮助说明）均随组。移动站、机票、酒店、火车、度假、订单和素材的其他主机不另纳入。未验证安装、登录、价格查询、预订、订单或支付链路。 规则按主机匹配，不按 URL 路径或进程匹配；若跳转到不同主机，按新主机独立匹配，可能使用不同出口。[官方依据与范围](../research/Qunar-routing.md)。"
+  },
+  {
+    "id": "qimao",
+    "provider": "Qimao",
+    "name": "七猫免费小说 / Qimao",
+    "category": "生活服务",
+    "description": "仅 xiaoshuo.wtzw.com：七猫免费小说的官方 App 介绍及同主机协议入口，不代表完整 App 流量。",
+    "policyLabel": "公开入口：默认直连，可选代理",
+    "warning": "同主机全部路径（含 App 介绍和 App Store 所列隐私政策链接）均随组。七猫中文网、独立作者站、实际 Android 安装文件主机和其他素材主机不另纳入。未验证安装、登录、原生阅读或听书、广告奖励、会员或支付链路。 规则按主机匹配，不按 URL 路径或进程匹配；若跳转到不同主机，按新主机独立匹配，可能使用不同出口。[官方依据与范围](../research/Qimao-routing.md)。"
+  },
+  {
+    "id": "hupu",
+    "provider": "Hupu",
+    "name": "虎扑 / Hupu",
+    "category": "社交",
+    "description": "仅 www.hupu.com：虎扑公开门户和同主机协议，不代表完整 App 流量。",
+    "policyLabel": "公开入口：默认直连，可选代理",
+    "warning": "同主机全部路径（含隐私政策）均随组。移动站、App 下载介绍、论坛、赛事子站和图片的其他主机不另纳入。未验证原生 App、登录、下载、论坛或播放链路。 规则按主机匹配，不按 URL 路径或进程匹配；若跳转到不同主机，按新主机独立匹配，可能使用不同出口。[官方依据与范围](../research/Hupu-routing.md)。"
+  },
+  {
+    "id": "tencent-yuanbao",
+    "provider": "TencentYuanbao",
+    "name": "腾讯元宝 / Tencent Yuanbao",
+    "category": "AI",
+    "description": "仅 yuanbao.tencent.com：元宝网页版和下载中心导航，不代表完整 App 流量。",
+    "policyLabel": "公开入口：默认直连，可选代理",
+    "warning": "同主机全部路径均随组，包括网页版页面内向此主机发出的请求。独立开放平台、腾讯应用宝、隐私政策、素材、认证和后端的其他主机不另纳入。未登录、发消息、上传文件或触发下载；不保证原生 App 或跨服务功能完整。 规则按主机匹配，不按 URL 路径或进程匹配；若跳转到不同主机，按新主机独立匹配，可能使用不同出口。[官方依据与范围](../research/TencentYuanbao-routing.md)。"
+  },
+  {
+    "id": "doubao",
+    "provider": "Doubao",
+    "name": "豆包 / Doubao",
+    "category": "AI",
+    "description": "仅 www.doubao.com：豆包网页版、桌面版下载介绍和同主机协议，不代表完整 App 流量。",
+    "policyLabel": "公开入口：默认直连，可选代理",
+    "warning": "同主机所有路径（含聊天页面、桌面版下载介绍和 App Store 所列隐私政策）随组。裸域、另域反馈邮箱、字节跳动及火山引擎其他服务、其他素材、认证和接口主机不另纳入。未登录、发送消息、上传文件、测试安装或付款；不代表覆盖整个原生 App。 规则按主机匹配，不按 URL 路径或进程匹配；跨主机跳转独立匹配，可能使用不同出口。[官方依据与范围](../research/Doubao-routing.md)。"
+  },
+  {
+    "id": "tencent-news",
+    "provider": "TencentNews",
+    "name": "腾讯新闻 / Tencent News",
+    "category": "生活服务",
+    "description": "仅 news.qq.com：腾讯新闻公开门户和同主机客户端下载入口，不代表完整 App 流量。",
+    "policyLabel": "公开入口：默认直连，可选代理",
+    "warning": "同主机所有路径均随组，包括门户与下载介绍页的请求。页面声明的另域 iframe 请求、隐私政策、素材、账号和其他业务主机不另纳入。未验证 iframe 渲染、安装、登录、订阅或播放链路，不代表完整原生 App。 规则按主机匹配，不按 URL 路径或进程匹配；跨主机跳转独立匹配，可能使用不同出口。[官方依据与范围](../research/TencentNews-routing.md)。"
+  },
+  {
+    "id": "umetrip",
+    "provider": "Umetrip",
+    "name": "航旅纵横 / Umetrip",
+    "category": "出行",
+    "description": "仅 www.umetrip.com：航旅纵横 App Store 所列隐私声明及同主机导航入口，不代表完整 App 流量。",
+    "policyLabel": "公开入口：默认直连，可选代理",
+    "warning": "同主机全部路径（含 App Store 所列公开隐私声明和根页请求）均随组。企业与产品网站 `www.umetrip.com.cn`、静态资源和其他账号或业务主机不另纳入。未验证页面声明的导航实际发生、下载、登录、值机、订票或支付链路。 规则按主机匹配，不按 URL 路径或进程匹配；跨主机跳转独立匹配，可能使用不同出口。[官方依据与范围](../research/Umetrip-routing.md)。"
+  },
+  {
+    "id": "starbucks-china",
+    "provider": "StarbucksChina",
+    "name": "星巴克中国 / Starbucks China",
+    "category": "生活服务",
+    "description": "仅 www.starbucks.com.cn：星巴克中国官网、移动应用入口和同主机页面，不代表完整 App 流量。",
+    "policyLabel": "公开入口：默认直连，可选代理",
+    "warning": "同主机所有路径（含门店、菜单、账户、移动应用和隐私页面）均随组。独立烘焙工坊、隐私 iframe、素材、第三方商店及其他服务主机不另纳入。未验证下载、登录、会员码、下单、支付或配送链路。 规则按主机匹配，不按 URL 路径或进程匹配；跨主机跳转独立匹配，可能使用不同出口。[官方依据与范围](../research/StarbucksChina-routing.md)。"
+  },
+  {
+    "id": "baidu-tieba",
+    "provider": "BaiduTieba",
+    "name": "百度贴吧 / Baidu Tieba",
+    "category": "社交",
+    "description": "仅 tieba.baidu.com：百度贴吧的开发者网站和同主机客户端协议入口，不代表完整 App 流量。",
+    "policyLabel": "公开入口：默认直连，可选代理",
+    "warning": "同主机全部路径（含开发者网站、客户端协议和 App Store 所列隐私页面请求）随组。另域静态素材、百度登录和其他百度产品不另纳入。匿名访问首页遇到安全验证，未尝试绕过；未验证论坛浏览、发帖、登录、下载或原生 App 流量。 规则按主机匹配，不按 URL 路径或进程匹配；跨主机页面或资源独立匹配，可能使用不同出口。[官方依据与范围](../research/BaiduTieba-routing.md)。"
+  },
+  {
+    "id": "dedao",
+    "provider": "Dedao",
+    "name": "得到 / Dedao",
+    "category": "教育",
+    "description": "仅 www.dedao.cn：得到官网和同主机学习圈协议入口，不代表完整 App 流量。",
+    "policyLabel": "公开入口：默认直连，可选代理",
+    "warning": "App Store 所列开发者网站和同主机的全部路径随组。另域协议、静态资源、账户及其他业务主机不另纳入。开发者站本次只验证 HTTP 响应及 HTML 引用，未验证课程渲染或播放、登录、订阅、支付或原生 App 流量。 规则按主机匹配，不按 URL 路径或进程匹配；跨主机页面或资源独立匹配，可能使用不同出口。[官方依据与范围](../research/Dedao-routing.md)。"
+  },
+  {
+    "id": "damai",
+    "provider": "Damai",
+    "name": "大麦 / Damai",
+    "category": "生活服务",
+    "description": "仅 www.damai.cn：大麦官网和同主机公开页面，不代表完整 App 流量。",
+    "policyLabel": "公开入口：默认直连，可选代理",
+    "warning": "仅官网主机上的全部路径随组。另域搜索、登录、订单、移动端、隐私入口及其落地主机、共享 CDN 不另纳入。未验证登录、抢票、出票、支付或原生 App 流量。 规则按主机匹配，不按 URL 路径或进程匹配；跨主机页面或资源独立匹配，可能使用不同出口。[官方依据与范围](../research/Damai-routing.md)。"
+  },
+  {
+    "id": "aiqicha",
+    "provider": "Aiqicha",
+    "name": "爱企查 / Aiqicha",
+    "category": "工具",
+    "description": "仅 aiqicha.baidu.com：爱企查官网、同主机交易和公开政策入口，不代表完整 App 流量。",
+    "policyLabel": "公开入口：默认直连，可选代理",
+    "warning": "同主机所有路径（含官网、交易协议和同主机隐私入口请求）随组；无法按 URL 路径区分同主机 API。另域百度通用隐私、登录、静态资源及其他业务主机不另纳入。未验证脚本渲染、企业查询、登录、会员、付款或原生 App 流量。 规则按主机匹配，不按 URL 路径或进程匹配；跨主机页面或资源独立匹配，可能使用不同出口。[官方依据与范围](../research/Aiqicha-routing.md)。"
+  },
+  {
+    "id": "xiachufang",
+    "provider": "Xiachufang",
+    "name": "下厨房 / Xiachufang",
+    "category": "生活服务",
+    "description": "仅 www.xiachufang.com：下厨房官网、菜谱网页和同主机隐私政策入口，不代表完整 App 流量。",
+    "policyLabel": "公开入口：默认直连，可选代理",
+    "warning": "官网主机全部路径随组，包括菜谱、隐私政策和登录发起入口（手机／邮箱 `/auth/login/`、QQ／微博 `/social/`）。后续若请求另域认证主机，按该主机独立匹配；移动站、另域资源和其他主机也维持原路由。仅核对公开页面和链接，未实测认证流程、发布、订阅、付款或原生 App 流量。 规则按主机匹配，不按 URL 路径或进程匹配；跨主机页面或资源独立匹配，可能使用不同出口。[官方依据与范围](../research/Xiachufang-routing.md)。"
+  },
+  {
+    "id": "moji-weather",
+    "provider": "MojiWeather",
+    "name": "墨迹天气 / Moji Weather",
+    "category": "工具",
+    "description": "仅 www.moji.com：墨迹官网和同主机 App 介绍页，不代表完整 App 流量。",
+    "policyLabel": "公开入口：默认直连，可选代理",
+    "warning": "官网主机全部路径随组，含国内版、国际版、会员及企业介绍页面。另域天气查询站、App Store 所列隐私链接、素材、下载和商业气象主机不另纳入。未实测天气数据、定位、预警、登录、支付、安装包或原生 App 流量。 规则按主机匹配，不按 URL 路径或进程匹配；跨主机页面或资源独立匹配，可能使用不同出口。[官方依据与范围](../research/MojiWeather-routing.md)。"
+  },
+  {
+    "id": "dongqiudi",
+    "provider": "Dongqiudi",
+    "name": "懂球帝 / Dongqiudi",
+    "category": "生活服务",
+    "description": "仅 pc.dongqiudi.com：懂球帝 PC 体育内容网页和客户端介绍，不代表完整 App 流量。",
+    "policyLabel": "公开入口：默认直连，可选代理",
+    "warning": "仅 PC 站主机的全部路径随组，包括该主机上的新闻、赛事和客户端介绍。移动站、另域图片、账号及 App Store 所列隐私页等主机不另纳入。未验证客户端下载安装、登录、直播播放、会员或原生 App 流量。 规则按主机匹配，不按 URL 路径或进程匹配；跨主机页面或资源独立匹配，可能使用不同出口。[官方依据与范围](../research/Dongqiudi-routing.md)。"
+  },
+  {
+    "id": "kuaikan",
+    "provider": "Kuaikan",
+    "name": "快看漫画 / Kuaikan Comics",
+    "category": "影音",
+    "description": "仅 www.kuaikanmanhua.com：快看漫画官网、公开漫画栏目和同主机用户协议，不代表完整 App 流量。",
+    "policyLabel": "公开入口：默认直连，可选代理",
+    "warning": "仅官网主机的全部路径随组，包括榜单、分类、用户协议和同主机请求。另域图片、脚本样式、营销和其他服务主机不另纳入。未实测登录、付费阅读、会员、购买或原生 App 流量。 规则按主机匹配，不按 URL 路径或进程匹配；跨主机页面或资源独立匹配，可能使用不同出口。[官方依据与范围](../research/Kuaikan-routing.md)。"
+  },
+  {
+    "id": "t3-go",
+    "provider": "T3Go",
+    "name": "T3 出行 / T3 Go",
+    "category": "出行",
+    "description": "仅 www.t3go.cn：T3 出行官网与同主机乘客、企业和司机介绍，不代表完整 App 流量。",
+    "policyLabel": "公开入口：默认直连，可选代理",
+    "warning": "仅官网主机的全部路径随组，包括同主机企业用车、司机招募和计价页面。另域隐私政策、素材和其他出行平台不随组。未下载安装，未实测定位、叫车、登录、付款或原生 App 流量。 规则按主机匹配，不按 URL 路径或进程匹配；跨主机请求独立匹配，可能使用不同出口。[官方依据与范围](../research/T3Go-routing.md)。"
+  },
+  {
+    "id": "lofter",
+    "provider": "LOFTER",
+    "name": "网易 LOFTER / NetEase LOFTER",
+    "category": "社交",
+    "description": "仅 www.lofter.com：网易 LOFTER 官网、同主机登录入口和公开政策，不代表完整 App 流量。",
+    "policyLabel": "公开入口：默认直连，可选代理",
+    "warning": "仅官网主机的全部路径随组，包括同主机登录页面和隐私政策请求。个人博客子域、另域素材、统一账号及其他网易服务保持原路由。未登录、发布、上传、订阅、付款或实测原生 App 流量。 规则按主机匹配，不按 URL 路径或进程匹配；跨主机请求独立匹配，可能使用不同出口。[官方依据与范围](../research/LOFTER-routing.md)。"
+  },
+  {
+    "id": "baidu-wenku",
+    "provider": "BaiduWenku",
+    "name": "百度文库 / Baidu Wenku",
+    "category": "工具",
+    "description": "仅 wenku.baidu.com：百度文库官网和同主机文档、AI 等公开入口，不代表完整 App 流量。",
+    "policyLabel": "公开入口：默认直连，可选代理",
+    "warning": "仅文库官网主机的全部路径随组，不能按路径区分同主机的文档、AI 或其他请求。另域登录、隐私、素材、地图、网盘及其他百度服务不随组。未实测登录、文档读取或下载、AI 生成、会员付款或原生 App 流量。 规则按主机匹配，不按 URL 路径或进程匹配；跨主机请求独立匹配，可能使用不同出口。[官方依据与范围](../research/BaiduWenku-routing.md)。"
+  },
+  {
+    "id": "qq-browser",
+    "provider": "QQBrowser",
+    "name": "QQ 浏览器 / QQ Browser",
+    "category": "工具",
+    "description": "仅 browser.qq.com：QQ 浏览器官网及手机版、桌面版公开介绍，不代表完整 App 流量。",
+    "policyLabel": "公开入口：默认直连，可选代理",
+    "warning": "仅官网主机的全部路径随组。另域隐私、素材、辅助服务及浏览器访问的第三方网站不随组；不按浏览器进程匹配。未下载安装、调用搜索、登录、上传文件或实测原生客户端流量。 规则按主机匹配，不按 URL 路径或进程匹配；跨主机请求独立匹配，可能使用不同出口。[官方依据与范围](../research/QQBrowser-routing.md)。"
+  },
+  {
+    "id": "maimai",
+    "provider": "Maimai",
+    "name": "脉脉 / Maimai",
+    "category": "社交",
+    "description": "仅 maimai.cn：脉脉官网及其同主机公开入口，不代表完整 App 流量。",
+    "policyLabel": "公开入口：默认直连，可选代理",
+    "warning": "官网主机的全部路径随组，包括同主机的隐私政策页面及同主机上的求职、招聘、社区或商业服务请求。另域素材、飞书招聘入口、脉脉子域和其他招聘平台不随组。未登录、提交简历、发布岗位、购买会员或实测原生 App 流量。 规则按主机匹配，不按 URL 路径或进程匹配；跨主机请求独立匹配，可能使用不同出口。[官方依据与范围](../research/Maimai-routing.md)。"
+  },
+  {
+    "id": "soul",
+    "provider": "Soul",
+    "name": "Soul / Soul App",
+    "category": "社交",
+    "description": "仅 www.soulapp.cn：Soul 官网及其同主机公开介绍，不代表完整 App 流量。",
+    "policyLabel": "公开入口：默认直连，可选代理",
+    "warning": "官网主机的全部路径随组，包括同主机的公司、招聘及产品介绍。另域 PC 介绍、隐私政策、订阅协议、图片和脚本不随组；未核实客户端的聊天、登录或接口主机。未下载安装、登录、聊天、付款或实测原生 App 流量。 规则按主机匹配，不按 URL 路径或进程匹配；跨主机请求独立匹配，可能使用不同出口。[官方依据与范围](../research/Soul-routing.md)。"
+  },
+  {
+    "id": "kuaidi100",
+    "provider": "Kuaidi100",
+    "name": "快递100 / Kuaidi100",
+    "category": "生活服务",
+    "description": "仅 www.kuaidi100.com：快递100消费者 App 对应的电脑官网，不代表完整 App 流量。",
+    "policyLabel": "公开入口：默认直连，可选代理",
+    "warning": "官网主机的全部路径随组，同主机的查询、寄件、开放平台介绍和企业服务页面请求也会匹配。另域 API、商家服务和其他快递公司不随组。未查运单、下单、登录、调用 API、支付或实测原生 App 流量。 规则按主机匹配，不按 URL 路径或进程匹配；跨主机请求独立匹配，可能使用不同出口。[官方依据与范围](../research/Kuaidi100-routing.md)。"
+  },
+  {
+    "id": "zuoyebang",
+    "provider": "Zuoyebang",
+    "name": "作业帮 / Zuoyebang",
+    "category": "教育",
+    "description": "仅 www.zybang.com：作业帮官网的 App 介绍和同主机产品页面，不代表完整 App 流量。",
+    "policyLabel": "公开入口：默认直连，可选代理",
+    "warning": "官网主机的全部路径随组，包括同主机的作业帮 App 介绍、企业信息和其他产品页面。App Store 所列另域开发者网站、隐私政策、会员协议及另域产品和素材不随组。未下载安装、登录、拍照搜题、上课、订阅、支付或实测原生 App 流量。 规则按主机匹配，不按 URL 路径或进程匹配；跨主机请求独立匹配，可能使用不同出口。[官方依据与范围](../research/Zuoyebang-routing.md)。"
+  },
+  {
+    "id": "hellobike",
+    "provider": "HelloBike",
+    "name": "哈啰 / HelloBike",
+    "category": "出行",
+    "description": "仅 hellobike.com：哈啰官网及同主机的 App 和集团业务介绍，不代表完整 App 流量。",
+    "policyLabel": "公开入口：默认直连，可选代理",
+    "warning": "官网裸域上的全部路径随组，包括同主机的 App、集团及其他业务介绍。未确认 `www.hellobike.com` 作为独立入口，该子域与另域隐私、素材、下载和招聘入口均不随组。未下载安装、登录、定位、开锁、叫车、支付或实测原生 App 流量。 规则按主机匹配，不按 URL 路径或进程匹配；跨主机请求独立匹配，可能使用不同出口。[官方依据与范围](../research/HelloBike-routing.md)。"
+  },
+  {
+    "id": "baicizhan",
+    "provider": "Baicizhan",
+    "name": "百词斩 / Baicizhan",
+    "category": "教育",
+    "description": "仅 www.baicizhan.com：百词斩官网和同主机产品介绍，不代表完整 App 流量。",
+    "policyLabel": "公开入口：默认直连，可选代理",
+    "warning": "官网主机全部路径随组，包括同主机的产品介绍和其他公开页面请求。另域用户协议、隐私政策、会员服务、素材、活动和其他产品不随组。未登录、下载、同步学习记录、上课、购买会员或实测原生 App 流量。 规则按主机匹配，不按 URL 路径或进程匹配；跨主机请求独立匹配，可能使用不同出口。[官方依据与范围](../research/Baicizhan-routing.md)。"
+  },
+  {
+    "id": "zhaopin",
+    "provider": "Zhaopin",
+    "name": "智联招聘 / Zhaopin",
+    "category": "生活服务",
+    "description": "仅 www.zhaopin.com：智联招聘官网和同主机 App 介绍，不代表完整 App 流量。",
+    "policyLabel": "公开入口：默认直连，可选代理",
+    "warning": "官网主机全部路径随组，包括同主机的 App 介绍、招聘或其他页面请求。另域隐私、账号、校招、企业介绍和素材，以及脉脉、BOSS 直聘等服务不随组。匿名直连首页和 App 介绍页出现安全验证，未尝试绕过；未实测登录、查阅职位、上传简历、投递、下载或原生 App 流量。 规则按主机匹配，不按 URL 路径或进程匹配；跨主机请求独立匹配，可能使用不同出口。[官方依据与范围](../research/Zhaopin-routing.md)。"
+  },
+  {
+    "id": "eastmoney",
+    "provider": "EastMoney",
+    "name": "东方财富 / East Money",
+    "category": "支付与其他",
+    "description": "仅 www.eastmoney.com：东方财富网门户及同主机公开内容，不代表完整 App 流量。",
+    "policyLabel": "公开入口：默认直连，可选代理",
+    "warning": "门户主机全部路径随组，包括同主机上的公开内容和 App 导航页面请求。App Store 所列另域开发者站和隐私页，以及另域登录、行情、股吧、基金、期货与下载入口不随组。未下载安装、登录、开户、查实时行情、交易或实测原生 App 流量。 规则按主机匹配，不按 URL 路径或进程匹配；跨主机请求独立匹配，可能使用不同出口。[官方依据与范围](../research/EastMoney-routing.md)。"
+  },
+  {
+    "id": "xunlei",
+    "provider": "Xunlei",
+    "name": "迅雷 / Xunlei",
+    "category": "工具",
+    "description": "仅 www.xunlei.com：迅雷官网及同主机的公开产品介绍，不代表完整 App 流量。",
+    "policyLabel": "公开入口：默认直连，可选代理",
+    "warning": "官网主机的全部路径随组，包括同主机的产品、公司和新闻介绍。另域客户端、会员、隐私、网盘、影音、游戏、安装包等入口不随组，已存在的安全拦截保持不变。未下载安装、登录、传输文件、打开分享、播放或实测原生 App 流量。 规则按主机匹配，不按 URL 路径或进程匹配；跨主机请求独立匹配，可能使用不同出口。[官方依据与范围](../research/Xunlei-routing.md)。"
+  },
+  {
+    "id": "iflytek-ime",
+    "provider": "IflytekIME",
+    "name": "讯飞输入法 / iFlytek IME",
+    "category": "工具",
+    "description": "仅 srf.xunfei.cn：讯飞输入法官网及同主机的手机版介绍，不代表完整 App 流量。",
+    "policyLabel": "公开入口：默认直连，可选代理",
+    "warning": "官网主机的全部路径随组，包括手机版介绍和 App Store 所列隐私链接的同主机起始请求；跳转后的另域政策正文、另域统计和备案链接、科大讯飞其他服务不随组。未下载安装、登录、输入、语音识别、云词库同步或实测原生 App 流量。 规则按主机匹配，不按 URL 路径或进程匹配；跨主机请求独立匹配，可能使用不同出口。[官方依据与范围](../research/IflytekIME-routing.md)。"
+  },
+  {
+    "id": "acfun",
+    "provider": "AcFun",
+    "name": "AcFun 弹幕视频网 / AcFun",
+    "category": "影音",
+    "description": "仅 www.acfun.cn：AcFun 官网及同主机的帮助与政策入口，不代表完整 App 流量。",
+    "policyLabel": "公开入口：默认直连，可选代理",
+    "warning": "官网主机的全部路径随组，包括同主机的公开首页、帮助和 App Store 所列隐私入口。另域客户端介绍、移动站、素材和其他视频服务不随组；不能据此推断播放地址或实际视频传输。未下载安装、登录、观看、上传或实测原生 App 流量。 规则按主机匹配，不按 URL 路径或进程匹配；跨主机请求独立匹配，可能使用不同出口。[官方依据与范围](../research/AcFun-routing.md)。"
+  },
+  {
+    "id": "weiyun",
+    "provider": "Weiyun",
+    "name": "腾讯微云 / Tencent Weiyun",
+    "category": "工具",
+    "description": "仅 www.weiyun.com：腾讯微云官网及同主机的公开帮助与协议，不代表完整 App 流量。",
+    "policyLabel": "公开入口：默认直连，可选代理",
+    "warning": "官网主机的全部路径随组，包括同主机的首页、帮助、会员协议和隐私指引。App Store 所列另域隐私链接、首页所列另域隐私链接、另域素材、客服和其他网盘服务不随组。未登录、上传、下载、同步、打开分享链接或实测原生 App 流量。 规则按主机匹配，不按 URL 路径或进程匹配；跨主机请求独立匹配，可能使用不同出口。[官方依据与范围](../research/Weiyun-routing.md)。"
+  },
+  {
+    "id": "dida-chuxing",
+    "provider": "DidaChuxing",
+    "name": "嘀嗒出行 / Dida Chuxing",
+    "category": "出行",
+    "description": "仅 www.didachuxing.com：嘀嗒出行官网和同主机的公开介绍，不代表完整 App 流量。",
+    "policyLabel": "公开入口：默认直连，可选代理",
+    "warning": "官网主机全部路径随组，包括同主机的公司、业务、招聘、投资者关系和隐私入口。裸域及另域政策、素材和其他出行平台不随组。未登录、发布或接单、定位、付款、下载或实测原生 App 流量。投资者关系的公告与财务报告索引在官网；另域文件主机 `manager.wisdomir.com` 保留原路由。 规则按主机匹配，不按 URL 路径或进程匹配；跨主机请求分别匹配，可能使用不同出口。[官方依据与范围](../research/DidaChuxing-routing.md)。"
+  },
+  {
+    "id": "qidian-reading",
+    "provider": "QidianReading",
+    "name": "起点读书 / Qidian Reading",
+    "category": "影音",
+    "description": "仅 www.qidian.com：起点中文网官网公开入口，不代表完整 App 流量。",
+    "policyLabel": "公开入口：默认直连，可选代理",
+    "warning": "官网主机全部路径随组；同主机若有阅读、账号或付费路径，也不能按路径排除。另域隐私、会员协议及其他主机保留原路由。匿名直连首页仅返回 HTTP 202，未获得可读正文；未尝试绕过，未测试登录、阅读、付费、下载或原生 App 流量。客户端协议 `c.qidian.com` 和阅文产品页 `www.yuewen.com` 各自保留原路由，不随起点中文网官网组。 规则按主机匹配，不按 URL 路径或进程匹配；跨主机请求分别匹配，可能使用不同出口。[官方依据与范围](../research/QidianReading-routing.md)。"
+  },
+  {
+    "id": "uc-browser",
+    "provider": "UCBrowser",
+    "name": "UC 浏览器 / UC Browser",
+    "category": "工具",
+    "description": "仅 www.uc.cn：UC 浏览器官网及同主机的产品介绍，不代表完整 App 流量。",
+    "policyLabel": "公开入口：默认直连，可选代理",
+    "warning": "官网主机全部路径随组，包括同主机的浏览器、搜索或网盘等产品介绍。裸域起始请求、另域政策、客服、素材和其他服务不随组；用 UC 浏览器打开的第三方网站也不会因浏览器名称被纳入。未下载安装、登录、搜索、传输文件或实测原生 App 流量。官网的网盘介绍页随组，另域网页版 `drive.uc.cn` 保留原路由。 规则按主机匹配，不按 URL 路径或进程匹配；跨主机请求分别匹配，可能使用不同出口。[官方依据与范围](../research/UCBrowser-routing.md)。"
+  },
+  {
+    "id": "xueqiu",
+    "provider": "Xueqiu",
+    "name": "雪球 / Xueqiu",
+    "category": "支付与其他",
+    "description": "仅 www.xueqiu.com：雪球官网主机上的公开入口，不代表完整 App 流量。",
+    "policyLabel": "公开入口：默认直连，可选代理",
+    "warning": "仅 `www.xueqiu.com` 的全部路径随组，包括商店隐私链接落到该主机上的请求。裸域起始请求、其他子域、另域图片和其他财经服务不随组。同主机与另域请求独立匹配；未验证账号、行情或交易功能，也未实测登录、开户、交易、下载或原生 App 流量。雪球官网不包含另域基金平台；`www.danjuanfunds.com`、`www.danjuanapp.com` 和 `danjuanfunds.com` 保留原路由。 规则按主机匹配，不按 URL 路径或进程匹配；跨主机请求分别匹配，可能使用不同出口。[官方依据与范围](../research/Xueqiu-routing.md)。"
+  },
+  {
+    "id": "china-telecom",
+    "provider": "ChinaTelecom",
+    "name": "中国电信 / China Telecom",
+    "category": "生活服务",
+    "description": "仅 www.189.cn：中国电信网上营业厅的公开入口，不代表完整 App 流量。",
+    "policyLabel": "公开入口：默认直连，可选代理",
+    "warning": "同主机的所有网页路径（含各省放在此主机上的专区和 App 商店列出的隐私页）均随组；另域的省级网厅、国际漫游服务、集团网站、认证、支付和原生接口不另纳入。未验证安装、登录、充值、订单或业务办理链路。 规则按主机匹配，不按 URL 路径或发起进程匹配；跳转到别的主机会按新主机重新匹配，不同主机可能走不同出口。[官方依据与范围](../research/ChinaTelecom-routing.md)。"
+  },
+  {
+    "id": "beike",
+    "provider": "Beike",
+    "name": "贝壳找房 / Beike",
+    "category": "生活服务",
+    "description": "仅 www.ke.com：贝壳官网与 App 下载介绍，不代表完整 App 流量。",
+    "policyLabel": "公开入口：默认直连，可选代理",
+    "warning": "同主机所有路径（含下载介绍和协议页）均随组。本轮官网根路径跳转到北京站；北京、上海等别域城市站、移动站、下载页的二维码或素材域不随组。未验证安装、登录、房源完整浏览、预约或交易链路。 规则按主机匹配，不按 URL 路径或发起进程匹配；跳转到别的主机会按新主机重新匹配，不同主机可能走不同出口。[官方依据与范围](../research/Beike-routing.md)。"
+  },
+  {
+    "id": "smzdm",
+    "provider": "SMZDM",
+    "name": "什么值得买 / SMZDM",
+    "category": "购物",
+    "description": "仅 www.smzdm.com：消费指南、好价和产品内容的官网入口，不代表完整 App 流量。",
+    "policyLabel": "公开入口：默认直连，可选代理",
+    "warning": "同主机所有路径均随组，包括官网的好价、内容及协议入口。独立的社区文章、用户主页、移动协议或隐私页、素材域、商业合作及外部电商不另纳入。未验证安装、登录、下单或支付链路。 规则按主机匹配，不按 URL 路径或发起进程匹配；跳转到别的主机会按新主机重新匹配，不同主机可能走不同出口。[官方依据与范围](../research/SMZDM-routing.md)。"
+  },
+  {
     "id": "autohome",
     "provider": "Autohome",
     "name": "汽车之家 / Autohome",

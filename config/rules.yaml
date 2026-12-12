@@ -4,6 +4,8 @@ rules:
   # Exact mainland override required by the HoYoverse international suffix below.
   - DOMAIN,fastcdn.hoyoverse.com,DIRECT
   - RULE-SET,InternationalGaming,🎮 国际游戏
+  # Keep the fixed fallback adjacent to its proxy rule.
+  - RULE-SET,InternationalGaming,REJECT
   - RULE-SET,ChinaGaming,DIRECT
   # QQ 音乐公开入口和下载主机；安全与游戏规则仍优先。
   - RULE-SET,QQMusic,🎧 QQ 音乐
@@ -139,6 +141,84 @@ rules:
   - RULE-SET,Dongchedi,🚘 懂车帝
   # 央视频仅已核实的精确公开入口；安全与游戏仍优先。
   - RULE-SET,Yangshipin,🎞️ 央视频
+  # 去哪儿旅行：只纳入已核实的精确公开主机；安全与游戏优先。
+  - RULE-SET,Qunar,✈️ 去哪儿旅行
+  # 七猫免费小说：只纳入已核实的精确公开主机；安全与游戏优先。
+  - RULE-SET,Qimao,🐱 七猫免费小说
+  # 虎扑：只纳入已核实的精确公开主机；安全与游戏优先。
+  - RULE-SET,Hupu,🏀 虎扑
+  # 腾讯元宝：只纳入已核实的精确公开主机；安全与游戏优先。
+  - RULE-SET,TencentYuanbao,🤖 腾讯元宝
+  # 豆包：只纳入已核实的精确公开主机；安全与游戏优先。
+  - RULE-SET,Doubao,🤖 豆包
+  # 腾讯新闻：只纳入已核实的精确公开主机；安全与游戏优先。
+  - RULE-SET,TencentNews,📰 腾讯新闻
+  # 航旅纵横：只纳入已核实的精确公开主机；安全与游戏优先。
+  - RULE-SET,Umetrip,🛫 航旅纵横
+  # 星巴克中国：只纳入已核实的精确公开主机；安全与游戏优先。
+  - RULE-SET,StarbucksChina,☕ 星巴克中国
+  # 百度贴吧：只纳入已核实的精确公开主机；安全与游戏优先。
+  - RULE-SET,BaiduTieba,💬 百度贴吧
+  # 得到：只纳入已核实的精确公开主机；安全与游戏优先。
+  - RULE-SET,Dedao,📚 得到
+  # 大麦：只纳入已核实的精确公开主机；安全与游戏优先。
+  - RULE-SET,Damai,🎫 大麦
+  # 爱企查：只纳入已核实的精确公开主机；安全与游戏优先。
+  - RULE-SET,Aiqicha,🏢 爱企查
+  # 下厨房：只纳入已核实的精确公开主机；安全与游戏优先。
+  - RULE-SET,Xiachufang,🍳 下厨房
+  # 墨迹天气：只纳入已核实的精确公开主机；安全与游戏优先。
+  - RULE-SET,MojiWeather,🌦 墨迹天气
+  # 懂球帝：只纳入已核实的精确公开主机；安全与游戏优先。
+  - RULE-SET,Dongqiudi,⚽ 懂球帝
+  # 快看漫画：只纳入已核实的精确公开主机；安全与游戏优先。
+  - RULE-SET,Kuaikan,📖 快看漫画
+  # T3 出行：只纳入已核实的精确公开主机；安全与游戏优先。
+  - RULE-SET,T3Go,🚕 T3 出行
+  # 网易 LOFTER：只纳入已核实的精确公开主机；安全与游戏优先。
+  - RULE-SET,LOFTER,🎨 网易 LOFTER
+  # 百度文库：只纳入已核实的精确公开主机；安全与游戏优先。
+  - RULE-SET,BaiduWenku,📚 百度文库
+  # QQ 浏览器：只纳入已核实的精确公开主机；安全与游戏优先。
+  - RULE-SET,QQBrowser,🌐 QQ 浏览器
+  # 脉脉：只纳入已核实的精确公开主机；安全与游戏优先。
+  - RULE-SET,Maimai,💼 脉脉
+  # Soul：只纳入已核实的精确公开主机；安全与游戏优先。
+  - RULE-SET,Soul,💬 Soul
+  # 快递100：只纳入已核实的精确公开主机；安全与游戏优先。
+  - RULE-SET,Kuaidi100,📦 快递100
+  # 作业帮：只纳入已核实的精确公开主机；安全与游戏优先。
+  - RULE-SET,Zuoyebang,📚 作业帮
+  # 哈啰：只纳入已核实的精确公开主机；安全与游戏优先。
+  - RULE-SET,HelloBike,🚲 哈啰
+  # 百词斩：只纳入已核实的精确公开主机；安全与游戏优先。
+  - RULE-SET,Baicizhan,📖 百词斩
+  # 智联招聘：只纳入已核实的精确公开主机；安全与游戏优先。
+  - RULE-SET,Zhaopin,💼 智联招聘
+  # 东方财富：只纳入已核实的精确公开主机；安全与游戏优先。
+  - RULE-SET,EastMoney,📈 东方财富
+  # 迅雷：只纳入已核实的精确公开主机；安全与游戏优先。
+  - RULE-SET,Xunlei,⚡ 迅雷
+  # 讯飞输入法：只纳入已核实的精确公开主机；安全与游戏优先。
+  - RULE-SET,IflytekIME,⌨️ 讯飞输入法
+  # AcFun：只纳入已核实的精确公开主机；安全与游戏优先。
+  - RULE-SET,AcFun,📺 AcFun
+  # 腾讯微云：只纳入已核实的精确公开主机；安全与游戏优先。
+  - RULE-SET,Weiyun,☁️ 腾讯微云
+  # 嘀嗒出行：只纳入已核实的精确公开主机；安全与游戏优先。
+  - RULE-SET,DidaChuxing,🚗 嘀嗒出行
+  # 起点读书：只纳入已核实的精确公开主机；安全与游戏优先。
+  - RULE-SET,QidianReading,📖 起点读书
+  # UC 浏览器：只纳入已核实的精确公开主机；安全与游戏优先。
+  - RULE-SET,UCBrowser,🔎 UC 浏览器
+  # 雪球：只纳入已核实的精确公开主机；安全与游戏优先。
+  - RULE-SET,Xueqiu,📊 雪球
+  # 中国电信：仅已核实的精确公开入口；安全与游戏仍优先。
+  - RULE-SET,ChinaTelecom,📱 中国电信
+  # 贝壳找房：仅已核实的精确公开入口；安全与游戏仍优先。
+  - RULE-SET,Beike,🏠 贝壳找房
+  # 什么值得买：仅已核实的精确公开入口；安全与游戏仍优先。
+  - RULE-SET,SMZDM,🏷️ 什么值得买
   # 汽车之家：仅已核实的精确公开入口；安全与游戏仍优先。
   - RULE-SET,Autohome,🚗 汽车之家
   # 精确 Siri/PCC/AI 扩展主机必须先于通用 Apple；复用已有 AI 策略。

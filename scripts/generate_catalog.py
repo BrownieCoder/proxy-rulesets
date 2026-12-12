@@ -7,9 +7,14 @@ import hashlib
 import ipaddress
 import json
 import re
+from functools import lru_cache
 from pathlib import Path
 
-from public_rules import read_routing_rules
+from public_rules import (
+    INTERNATIONAL_GAMING_REJECT,
+    read_routing_rules,
+    validate_international_gaming_fallback,
+)
 from siri_ai import canonical as siri_canonical, render as siri_render
 from sync import render_provider_configs
 from yaml_characters import validate_yaml_characters
@@ -57,6 +62,12 @@ def check_rule(rule: str) -> None:
 
 def read_rules(text: str) -> list[str]:
     """Parse the repository's deliberately restricted classical YAML subset."""
+    return list(_read_rules(text))
+
+
+@lru_cache(maxsize=128)
+def _read_rules(text: str) -> tuple[str, ...]:
+    # Validate exact contents, including edits in temporary candidate trees.
     validate_yaml_characters(text)
     rules = []
     payload = False
@@ -93,13 +104,16 @@ def read_rules(text: str) -> list[str]:
         rules.append(rule)
     if not rules or len(rules) != len(set(rules)):
         raise ValueError('Empty or duplicate rules')
-    return rules
+    return tuple(rules)
 
 
 def routing(root: Path) -> tuple[list[str], dict[str, str]]:
     ordered = read_routing_rules(root / 'config/rules.yaml')
+    validate_international_gaming_fallback(ordered)
     targets = {}
     for rule in ordered:
+        if rule == INTERNATIONAL_GAMING_REJECT:
+            continue
         fields = rule.split(',')
         if fields[0] == 'RULE-SET':
             if fields[1] in targets:

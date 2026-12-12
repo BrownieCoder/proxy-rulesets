@@ -13,11 +13,17 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(Path(__file__).parent))
 from sync import validate  # noqa: E402
 from siri_ai import validate as validate_siri_ai  # noqa: E402
-from siri_ai import entries  # noqa: E402
+from siri_ai import entries, read_domain_rules  # noqa: E402
 from public_rules import parse_routing_rules  # noqa: E402
 from public_policy_groups import read_policy_group_model  # noqa: E402
+from public_rules import (  # noqa: E402
+    primary_provider_positions,
+    validate_international_gaming_fallback,
+)
 
 BUILTIN_POLICIES = {"DIRECT", "REJECT", "REJECT-DROP", "PASS"}
+MIHOMO_GROUP_TYPES = {"select", "url-test", "fallback", "load-balance"}
+BUILTIN_FALLBACKS = BUILTIN_POLICIES | {"COMPATIBLE", "PASS-RULE"}
 QQ_MUSIC_CONTROLS = frozenset({
     "qq.com", "gtimg.com", "gtimg.cn", "qqmusic.com", "imgcache.qq.com",
     "dldir1.qq.com", "dldir1v6.qq.com", "dlied6.qq.com", "service.qq.com",
@@ -82,6 +88,18 @@ def parse_rule_targets(text: str) -> set[str]:
     return targets
 
 
+def validate_policy_group_runtime_fields(root: Path) -> None:
+    for group in read_policy_group_model(root / "config/proxy-groups.yaml"):
+        name = group["name"]
+        group_type = group.get("type")
+        if group_type not in MIHOMO_GROUP_TYPES:
+            raise ValueError(f"proxy-groups.yaml: {name!r} requires a supported Mihomo group type")
+        if "empty-fallback" in group and group["empty-fallback"] not in BUILTIN_FALLBACKS:
+            # This public template defines no concrete proxy nodes; Mihomo
+            # accepts a built-in outbound here but does not accept group names.
+            raise ValueError(f"proxy-groups.yaml: {name!r} empty-fallback must name a built-in outbound")
+
+
 def validate_config_references(provider_names: set[str], root: Path = ROOT) -> None:
     provider_pattern = re.compile(r"^  ([A-Za-z0-9_-]+):$", re.MULTILINE)
     for filename in ("rule-providers.local.yaml", "rule-providers.remote.yaml"):
@@ -111,6 +129,7 @@ def validate_config_references(provider_names: set[str], root: Path = ROOT) -> N
             f"rules.yaml references undefined providers: {referenced-provider_names}"
         )
 
+    validate_international_gaming_fallback(ordered_rules)
     ordered_markers = (
         "RULE-SET,InternationalGaming,🎮 国际游戏",
         "RULE-SET,ChinaGaming,DIRECT",
@@ -182,7 +201,7 @@ def validate_xiaohongshu(root: Path = ROOT) -> None:
     manifests = {}
     for filename in ("sources.json", "local-rulesets.json"):
         manifests.update(json.loads((root / filename).read_text()))
-    providers = {name: DomainRules(entries(root / source["path"]))
+    providers = {name: read_domain_rules(root / source["path"])
                  for name, source in manifests.items()}
     ordered = entries(root / "config/rules.yaml")
 
@@ -261,7 +280,7 @@ def validate_amap(root: Path = ROOT) -> None:
     manifests = {}
     for filename in ("sources.json", "local-rulesets.json"):
         manifests.update(json.loads((root / filename).read_text()))
-    providers = {name: DomainRules(entries(root / item["path"]))
+    providers = {name: read_domain_rules(root / item["path"])
                  for name, item in manifests.items()}
 
     def route(domain: str) -> tuple[str, str]:
@@ -334,7 +353,7 @@ def validate_netease_music(root: Path = ROOT) -> None:
     manifests = {}
     for filename in ("sources.json", "local-rulesets.json"):
         manifests.update(json.loads((root / filename).read_text()))
-    providers = {name: DomainRules(entries(root / source["path"]))
+    providers = {name: read_domain_rules(root / source["path"])
                  for name, source in manifests.items()}
 
     def route(domain: str, include_app: bool = True) -> tuple[str, str]:
@@ -409,7 +428,7 @@ def validate_zhihu(root: Path = ROOT) -> None:
     manifests = {}
     for filename in ("sources.json", "local-rulesets.json"):
         manifests.update(json.loads((root / filename).read_text()))
-    providers = {name: DomainRules(entries(root / item["path"]))
+    providers = {name: read_domain_rules(root / item["path"])
                  for name, item in manifests.items()}
 
     def route(domain: str, skip_zhihu: bool = False) -> tuple[str, str]:
@@ -490,7 +509,7 @@ def validate_douban(root: Path = ROOT) -> None:
     manifests = {}
     for filename in ("sources.json", "local-rulesets.json"):
         manifests.update(json.loads((root / filename).read_text()))
-    providers = {name: DomainRules(entries(root / source["path"]))
+    providers = {name: read_domain_rules(root / source["path"])
                  for name, source in manifests.items()}
 
     def route(domain: str, skip_douban: bool = False) -> tuple[str, str]:
@@ -572,7 +591,7 @@ def validate_douyin(root: Path = ROOT) -> None:
     missing = referenced - set(manifests)
     if missing:
         raise ValueError("Douyin routing references missing providers: " + ", ".join(sorted(missing)))
-    providers = {name: DomainRules(entries(root / item["path"]))
+    providers = {name: read_domain_rules(root / item["path"])
                  for name, item in manifests.items()}
 
     def route(domain: str, skip_douyin: bool = False) -> tuple[str, str]:
@@ -664,7 +683,7 @@ def validate_qq_music(root: Path = ROOT) -> None:
     missing = referenced - set(manifests)
     if missing:
         raise ValueError("QQMusic routing references missing providers: " + ", ".join(sorted(missing)))
-    providers = {name: DomainRules(entries(root / item["path"]))
+    providers = {name: read_domain_rules(root / item["path"])
                  for name, item in manifests.items()}
 
     def route(domain: str, skip_qq_music: bool = False) -> tuple[str, str]:
@@ -742,7 +761,7 @@ def validate_baidu_pan(root: Path = ROOT) -> None:
     manifests = {}
     for filename in ("sources.json", "local-rulesets.json"):
         manifests.update(json.loads((root / filename).read_text(encoding="utf-8")))
-    providers = {name: DomainRules(entries(root / source["path"]))
+    providers = {name: read_domain_rules(root / source["path"])
                  for name, source in manifests.items()}
 
     def route(domain: str, skip_baidu_pan: bool = False) -> tuple[str, str]:
@@ -825,7 +844,7 @@ def validate_meituan(root: Path = ROOT) -> None:
     manifests = {}
     for filename in ("sources.json", "local-rulesets.json"):
         manifests.update(json.loads((root / filename).read_text(encoding="utf-8")))
-    providers = {name: DomainRules(entries(root / source["path"]))
+    providers = {name: read_domain_rules(root / source["path"])
                  for name, source in manifests.items()}
     for rule in ordered:
         fields = rule.split(",")
@@ -912,7 +931,7 @@ def validate_jd(root: Path = ROOT) -> None:
     manifests = {}
     for filename in ("sources.json", "local-rulesets.json"):
         manifests.update(json.loads((root / filename).read_text(encoding="utf-8")))
-    providers = {name: DomainRules(entries(root / item["path"]))
+    providers = {name: read_domain_rules(root / item["path"])
                  for name, item in manifests.items()}
     for rule in ordered:
         fields = rule.split(",")
@@ -1022,7 +1041,7 @@ def validate_pinduoduo(root: Path = ROOT) -> None:
                 raise ValueError("Pinduoduo encountered an incomplete RULE-SET reference")
             if fields[1] not in manifests:
                 raise ValueError("Pinduoduo references undefined provider: " + fields[1])
-    providers = {name: DomainRules(entries(root / source["path"]))
+    providers = {name: read_domain_rules(root / source["path"])
                  for name, source in manifests.items()}
 
     def route(domain: str, skip_app: bool = False) -> tuple[str, str]:
@@ -1118,7 +1137,7 @@ def validate_ctrip(root: Path = ROOT) -> None:
     missing = {rule.split(",")[1] for rule in ordered if rule.startswith("RULE-SET,")} - set(manifests)
     if missing:
         raise ValueError("Ctrip routing references missing providers: " + ", ".join(sorted(missing)))
-    providers = {name: DomainRules(entries(root / item["path"])) for name, item in manifests.items()}
+    providers = {name: read_domain_rules(root / item["path"]) for name, item in manifests.items()}
 
     def route(domain: str, skip_ctrip: bool = False) -> tuple[str, str]:
         for rule in ordered:
@@ -1200,7 +1219,7 @@ def validate_taobao(root: Path = ROOT) -> None:
     manifests = {}
     for filename in ("sources.json", "local-rulesets.json"):
         manifests.update(json.loads((root / filename).read_text(encoding="utf-8")))
-    providers = {name: DomainRules(entries(root / item["path"]))
+    providers = {name: read_domain_rules(root / item["path"])
                  for name, item in manifests.items()}
     for rule in ordered:
         fields = rule.split(",")
@@ -1323,7 +1342,7 @@ def validate_baidu_map(root: Path = ROOT) -> None:
             raise ValueError("BaiduMap encountered an unsupported MATCH rule: " + rule)
         elif kind in {"DOMAIN", "DOMAIN-SUFFIX", "DOMAIN-KEYWORD"} and len(fields) != 3:
             raise ValueError("BaiduMap encountered an unsupported domain rule: " + rule)
-    providers = {name: DomainRules(entries(root / item["path"])) for name, item in manifests.items()}
+    providers = {name: read_domain_rules(root / item["path"]) for name, item in manifests.items()}
 
     def route(domain: str, skip_baidu_map: bool = False) -> tuple[str, str]:
         for rule in ordered:
@@ -1443,7 +1462,7 @@ def validate_kuaishou(root: Path = ROOT) -> None:
                 raise ValueError("Kuaishou encountered an incomplete RULE-SET reference")
             if fields[1] not in manifests:
                 raise ValueError("Kuaishou routing references missing provider: " + fields[1])
-    providers = {name: DomainRules(entries(root / item["path"])) for name, item in manifests.items()}
+    providers = {name: read_domain_rules(root / item["path"]) for name, item in manifests.items()}
 
     def route(domain: str, skip_kuaishou: bool = False) -> tuple[str, str]:
         for rule in ordered:
@@ -1560,7 +1579,7 @@ def validate_tencent_video(root: Path = ROOT) -> None:
     missing = referenced - set(manifests)
     if missing:
         raise ValueError("TencentVideo routing references missing providers: " + ", ".join(sorted(missing)))
-    providers = {name: DomainRules(entries(root / item["path"]))
+    providers = {name: read_domain_rules(root / item["path"])
                  for name, item in manifests.items()}
 
     def route(domain: str, skip_tencent_video: bool = False) -> tuple[str, str]:
@@ -1679,7 +1698,7 @@ def validate_alipan(root: Path = ROOT) -> None:
         if kind == "RULE-SET":
             if fields[1] not in manifests:
                 raise ValueError("AliPan routing references missing providers: " + fields[1])
-    providers = {name: DomainRules(entries(root / item["path"])) for name, item in manifests.items()}
+    providers = {name: read_domain_rules(root / item["path"]) for name, item in manifests.items()}
 
     def route(domain: str, skip_alipan: bool = False) -> tuple[str, str]:
         for rule in ordered:
@@ -1802,7 +1821,7 @@ def validate_iqiyi(root: Path = ROOT) -> None:
             raise ValueError("IQIYI domain-only model cannot validate preceding IP conditions: " + rule)
         if kind == "RULE-SET" and fields[1] not in manifests:
             raise ValueError("IQIYI routing references missing provider: " + fields[1])
-    providers = {name: DomainRules(entries(root / item["path"])) for name, item in manifests.items()}
+    providers = {name: read_domain_rules(root / item["path"]) for name, item in manifests.items()}
 
     def route(domain: str, skip_iqiyi: bool = False) -> tuple[str, str]:
         for rule in ordered:
@@ -1922,7 +1941,7 @@ def validate_xianyu(root: Path = ROOT) -> None:
         if kind == "RULE-SET":
             if fields[1] not in manifests:
                 raise ValueError("Xianyu routing references missing providers: " + fields[1])
-    providers = {name: DomainRules(entries(root / item["path"])) for name, item in manifests.items()}
+    providers = {name: read_domain_rules(root / item["path"]) for name, item in manifests.items()}
 
     def route(domain: str, skip_xianyu: bool = False) -> tuple[str, str]:
         for rule in ordered:
@@ -2043,7 +2062,7 @@ def validate_railway_12306(root: Path = ROOT) -> None:
         if kind == "RULE-SET":
             if fields[1] not in manifests:
                 raise ValueError("Railway12306 routing references missing providers: " + fields[1])
-    providers = {name: DomainRules(entries(root / item["path"])) for name, item in manifests.items()}
+    providers = {name: read_domain_rules(root / item["path"]) for name, item in manifests.items()}
 
     def route(domain: str, skip_railway_12306: bool = False) -> tuple[str, str]:
         for rule in ordered:
@@ -2164,7 +2183,7 @@ def validate_youku(root: Path = ROOT) -> None:
         if kind == "RULE-SET":
             if fields[1] not in manifests:
                 raise ValueError("Youku routing references missing providers: " + fields[1])
-    providers = {name: DomainRules(entries(root / item["path"])) for name, item in manifests.items()}
+    providers = {name: read_domain_rules(root / item["path"]) for name, item in manifests.items()}
 
     def route(domain: str, skip_youku: bool = False) -> tuple[str, str]:
         for rule in ordered:
@@ -2290,7 +2309,7 @@ def validate_wps_office(root: Path = ROOT) -> None:
             raise ValueError("WPSOffice domain-only model cannot validate preceding IP conditions: " + rule)
         if kind == "RULE-SET" and fields[1] not in manifests:
             raise ValueError("WPSOffice routing references missing providers: " + fields[1])
-    providers = {name: DomainRules(entries(root / item["path"])) for name, item in manifests.items()}
+    providers = {name: read_domain_rules(root / item["path"]) for name, item in manifests.items()}
 
     def route(domain: str, skip_wps_office: bool = False) -> tuple[str, str]:
         for rule in ordered:
@@ -2418,7 +2437,7 @@ def validate_feishu(root: Path = ROOT) -> None:
         if kind == "RULE-SET":
             if fields[1] not in manifests:
                 raise ValueError("Feishu routing references missing providers: " + fields[1])
-    providers = {name: DomainRules(entries(root / item["path"])) for name, item in manifests.items()}
+    providers = {name: read_domain_rules(root / item["path"]) for name, item in manifests.items()}
 
     def route(domain: str, skip_feishu: bool = False) -> tuple[str, str]:
         for rule in ordered:
@@ -2538,7 +2557,7 @@ def validate_dingtalk(root: Path = ROOT) -> None:
         if kind == "RULE-SET":
             if fields[1] not in manifests:
                 raise ValueError("DingTalk routing references missing providers: " + fields[1])
-    providers = {name: DomainRules(entries(root / item["path"])) for name, item in manifests.items()}
+    providers = {name: read_domain_rules(root / item["path"]) for name, item in manifests.items()}
 
     def route(domain: str, skip_dingtalk: bool = False) -> tuple[str, str]:
         for rule in ordered:
@@ -2662,7 +2681,7 @@ def validate_quark(root: Path = ROOT) -> None:
         if kind == "RULE-SET":
             if fields[1] not in manifests:
                 raise ValueError("Quark routing references missing providers: " + fields[1])
-    providers = {name: DomainRules(entries(root / item["path"])) for name, item in manifests.items()}
+    providers = {name: read_domain_rules(root / item["path"]) for name, item in manifests.items()}
 
     def route(domain: str, skip_quark: bool = False) -> tuple[str, str]:
         for rule in ordered:
@@ -2788,7 +2807,7 @@ def validate_boss_zhipin(root: Path = ROOT) -> None:
         if kind == "RULE-SET":
             if fields[1] not in manifests:
                 raise ValueError("BossZhipin routing references missing providers: " + fields[1])
-    providers = {name: DomainRules(entries(root / item["path"])) for name, item in manifests.items()}
+    providers = {name: read_domain_rules(root / item["path"]) for name, item in manifests.items()}
 
     def route(domain: str, skip_boss_zhipin: bool = False) -> tuple[str, str]:
         for rule in ordered:
@@ -2929,7 +2948,7 @@ def validate_wechat(root: Path = ROOT) -> None:
         if kind == "RULE-SET":
             if fields[1] not in manifests:
                 raise ValueError("WeChat routing references missing providers: " + fields[1])
-    providers = {name: DomainRules(entries(root / item["path"])) for name, item in manifests.items()}
+    providers = {name: read_domain_rules(root / item["path"]) for name, item in manifests.items()}
 
     def route(domain: str, skip_wechat: bool = False) -> tuple[str, str]:
         for rule in ordered:
@@ -3054,7 +3073,7 @@ def validate_sf_express(root: Path = ROOT) -> None:
         if kind == "RULE-SET":
             if fields[1] not in manifests:
                 raise ValueError("SFExpress routing references missing providers: " + fields[1])
-    providers = {name: DomainRules(entries(root / item["path"])) for name, item in manifests.items()}
+    providers = {name: read_domain_rules(root / item["path"]) for name, item in manifests.items()}
 
     def route(domain: str, skip_sf_express: bool = False) -> tuple[str, str]:
         for rule in ordered:
@@ -3185,7 +3204,7 @@ def validate_weibo(root: Path = ROOT) -> None:
         if kind == "RULE-SET":
             if fields[1] not in manifests:
                 raise ValueError("Weibo routing references missing providers: " + fields[1])
-    providers = {name: DomainRules(entries(root / item["path"])) for name, item in manifests.items()}
+    providers = {name: read_domain_rules(root / item["path"]) for name, item in manifests.items()}
 
     def route(domain: str, skip_weibo: bool = False) -> tuple[str, str]:
         for rule in ordered:
@@ -3258,7 +3277,7 @@ def validate_tencent_qq(root: Path = ROOT) -> None:
     )
     for names, before in ((earlier, True), (later, False)):
         for name in names:
-            indices = [i for i, f in enumerate(ordered) if f[:2] == ["RULE-SET", name]]
+            indices = primary_provider_positions(ordered, name)
             if len(indices) != 1 or (indices[0] < current) != before:
                 raise ValueError("TencentQQ rule order relative to " + name + " is unsafe")
 
@@ -3501,8 +3520,7 @@ def validate_didi(root: Path = ROOT) -> None:
     )
 
     def provider_position(provider: str, policy: str | None = None) -> int:
-        found = [idx for idx, fields in enumerate(ordered)
-                 if fields[:2] == ["RULE-SET", provider]]
+        found = primary_provider_positions(ordered, provider)
         if len(found) != 1 or (policy is not None and ordered[found[0]] != ["RULE-SET", provider, policy]):
             raise ValueError(f"Didi requires exactly one valid {provider} policy reference")
         return found[0]
@@ -3748,7 +3766,7 @@ def validate_wecom(root: Path = ROOT) -> None:
     after = ("SiriAI", "Apple", "Bilibili", "Gemini", "Google", "GlobalMedia", "ChinaMax")
     for names, earlier in ((before, True), (after, False)):
         for name in names:
-            positions = [i for i, row in enumerate(ordered) if row[:2] == ["RULE-SET", name]]
+            positions = primary_provider_positions(ordered, name)
             if len(positions) != 1 or (positions[0] < current) != earlier:
                 raise ValueError(f"{provider} has an invalid routing position relative to {name}")
 
@@ -3853,7 +3871,7 @@ def validate_tencent_meeting(root: Path = ROOT) -> None:
     after = ("SiriAI", "Apple", "Bilibili", "Gemini", "Google", "GlobalMedia", "ChinaMax")
     for names, earlier in ((before, True), (after, False)):
         for name in names:
-            positions = [i for i, row in enumerate(ordered) if row[:2] == ["RULE-SET", name]]
+            positions = primary_provider_positions(ordered, name)
             if len(positions) != 1 or (positions[0] < current) != earlier:
                 raise ValueError(f"{provider} has an invalid routing position relative to {name}")
 
@@ -3958,7 +3976,7 @@ def validate_tencent_map(root: Path = ROOT) -> None:
     after = ("SiriAI", "Apple", "Bilibili", "Gemini", "Google", "GlobalMedia", "ChinaMax")
     for names, earlier in ((before, True), (after, False)):
         for name in names:
-            positions = [i for i, row in enumerate(ordered) if row[:2] == ["RULE-SET", name]]
+            positions = primary_provider_positions(ordered, name)
             if len(positions) != 1 or (positions[0] < current) != earlier:
                 raise ValueError(f"{provider} has an invalid routing position relative to {name}")
 
@@ -4063,7 +4081,7 @@ def validate_meitu_xiuxiu(root: Path = ROOT) -> None:
     after = ("SiriAI", "Apple", "Bilibili", "Gemini", "Google", "GlobalMedia", "ChinaMax")
     for names, earlier in ((before, True), (after, False)):
         for name in names:
-            positions = [i for i, row in enumerate(ordered) if row[:2] == ["RULE-SET", name]]
+            positions = primary_provider_positions(ordered, name)
             if len(positions) != 1 or (positions[0] < current) != earlier:
                 raise ValueError(f"{provider} has an invalid routing position relative to {name}")
 
@@ -4167,7 +4185,7 @@ def validate_freshippo(root: Path = ROOT) -> None:
     after = ("SiriAI", "Apple", "Bilibili", "Gemini", "Google", "GlobalMedia", "ChinaMax")
     for names, earlier in ((before, True), (after, False)):
         for name in names:
-            positions = [i for i, row in enumerate(ordered) if row[:2] == ["RULE-SET", name]]
+            positions = primary_provider_positions(ordered, name)
             if len(positions) != 1 or (positions[0] < current) != earlier:
                 raise ValueError(f"{provider} has an invalid routing position relative to {name}")
 
@@ -4272,7 +4290,7 @@ def validate_huolala(root: Path = ROOT) -> None:
     after = ("SiriAI", "Apple", "Bilibili", "Gemini", "Google", "GlobalMedia", "ChinaMax")
     for names, earlier in ((before, True), (after, False)):
         for name in names:
-            positions = [i for i, row in enumerate(ordered) if row[:2] == ["RULE-SET", name]]
+            positions = primary_provider_positions(ordered, name)
             if len(positions) != 1 or (positions[0] < current) != earlier:
                 raise ValueError(f"{provider} has an invalid routing position relative to {name}")
 
@@ -4377,7 +4395,7 @@ def validate_fliggy(root: Path = ROOT) -> None:
     after = ("SiriAI", "Apple", "Bilibili", "Gemini", "Google", "GlobalMedia", "ChinaMax")
     for names, earlier in ((before, True), (after, False)):
         for name in names:
-            positions = [i for i, row in enumerate(ordered) if row[:2] == ["RULE-SET", name]]
+            positions = primary_provider_positions(ordered, name)
             if len(positions) != 1 or (positions[0] < current) != earlier:
                 raise ValueError(f"{provider} has an invalid routing position relative to {name}")
 
@@ -4482,7 +4500,7 @@ def validate_netease_mail_master(root: Path = ROOT) -> None:
     after = ("SiriAI", "Apple", "Bilibili", "Gemini", "Google", "GlobalMedia", "ChinaMax")
     for names, earlier in ((before, True), (after, False)):
         for name in names:
-            positions = [i for i, row in enumerate(ordered) if row[:2] == ["RULE-SET", name]]
+            positions = primary_provider_positions(ordered, name)
             if len(positions) != 1 or (positions[0] < current) != earlier:
                 raise ValueError(f"{provider} has an invalid routing position relative to {name}")
 
@@ -4586,7 +4604,7 @@ def validate_maoyan(root: Path = ROOT) -> None:
     after = ("SiriAI", "Apple", "Bilibili", "Gemini", "Google", "GlobalMedia", "ChinaMax")
     for names, earlier in ((before, True), (after, False)):
         for name in names:
-            positions = [i for i, row in enumerate(ordered) if row[:2] == ["RULE-SET", name]]
+            positions = primary_provider_positions(ordered, name)
             if len(positions) != 1 or (positions[0] < current) != earlier:
                 raise ValueError(f"{provider} has an invalid routing position relative to {name}")
 
@@ -4690,7 +4708,7 @@ def validate_wechat_reading(root: Path = ROOT) -> None:
     after = ("SiriAI", "Apple", "Bilibili", "Gemini", "Google", "GlobalMedia", "ChinaMax")
     for names, earlier in ((before, True), (after, False)):
         for name in names:
-            positions = [i for i, row in enumerate(ordered) if row[:2] == ["RULE-SET", name]]
+            positions = primary_provider_positions(ordered, name)
             if len(positions) != 1 or (positions[0] < current) != earlier:
                 raise ValueError(f"{provider} has an invalid routing position relative to {name}")
 
@@ -5127,6 +5145,658 @@ def validate_yangshipin(root: Path = ROOT) -> None:
     )
 
 
+def validate_qunar(root: Path = ROOT) -> None:
+    from public_app import validate_public_app
+
+    parse_policy_groups(root)
+    validate_public_app(
+        root, provider="Qunar", target="✈️ 去哪儿旅行",
+        host="www.qunar.com",
+        controls=(
+            "qunar.com", "touch.qunar.com", "user.qunar.com",
+            "flight.qunar.com", "hotel.qunar.com", "train.qunar.com",
+            "dujia.qunar.com", "piao.qunar.com", "tuan.qunar.com",
+            "help.qunar.com", "qimgs.qunarzz.com", "source.qunarzz.com",
+            "bus.qunar.com", "travelnews.qunar.com", "travel.qunar.com",
+            "www.ctrip.com", "www.12306.cn",
+        ),
+    )
+
+
+def validate_qimao(root: Path = ROOT) -> None:
+    from public_app import validate_public_app
+
+    parse_policy_groups(root)
+    validate_public_app(
+        root, provider="Qimao", target="🐱 七猫免费小说",
+        host="xiaoshuo.wtzw.com",
+        controls=(
+            "wtzw.com", "www.wtzw.com", "download.wtzw.com",
+            "cdn.wtzw.com", "cdn-front-global.wtzw.com", "www.qimao.com",
+            "zuozhe.qimao.com", "cdn-front.qimao.com", "weread.qq.com",
+            "fanqienovel.com",
+        ),
+    )
+
+
+def validate_hupu(root: Path = ROOT) -> None:
+    from public_app import validate_public_app
+
+    parse_policy_groups(root)
+    validate_public_app(
+        root, provider="Hupu", target="🏀 虎扑",
+        host="www.hupu.com",
+        controls=(
+            "hupu.com", "m.hupu.com", "mobile.hupu.com",
+            "bbs.hupu.com", "nba.hupu.com", "soccer.hupu.com",
+            "i11.hoopchina.com.cn", "activity-static.hoopchina.com.cn", "activity-static.hupu.com",
+            "cba.hupu.com",
+        ),
+    )
+
+
+def validate_tencent_yuanbao(root: Path = ROOT) -> None:
+    from public_app import validate_public_app
+
+    parse_policy_groups(root)
+    validate_public_app(
+        root, provider="TencentYuanbao", target="🤖 腾讯元宝",
+        host="yuanbao.tencent.com",
+        controls=(
+            "tencent.com", "www.tencent.com", "open.yuanbao.tencent.com",
+            "hunyuan.tencent.com", "privacy.qq.com", "sj.qq.com",
+            "pp.myapp.com", "docs.qq.com", "y.qq.com",
+            "static.yuanbao.tencent.com",
+        ),
+    )
+
+
+def validate_doubao(root: Path = ROOT) -> None:
+    from public_app import validate_public_app
+
+    parse_policy_groups(root)
+    validate_public_app(
+        root, provider="Doubao", target="🤖 豆包",
+        host="www.doubao.com",
+        controls=(
+            "doubao.com", "mail.doubao.com", "lf-flow-web-cdn.doubao.com",
+            "www.bytedance.com",
+            "seed.bytedance.com", "www.volcengine.com", "www.douyin.com",
+            "yuanbao.tencent.com", "chat.deepseek.com",
+        ),
+    )
+
+
+def validate_tencent_news(root: Path = ROOT) -> None:
+    from public_app import validate_public_app
+
+    parse_policy_groups(root)
+    validate_public_app(
+        root, provider="TencentNews", target="📰 腾讯新闻",
+        host="news.qq.com",
+        controls=(
+            "qq.com", "i.news.qq.com", "mat1.gtimg.com", "inews.gtimg.com",
+            "r.inews.qq.com", "new.qq.com", "privacy.qq.com",
+            "film.qq.com", "video.qq.com", "v.qq.com",
+            "yuanbao.tencent.com",
+        ),
+    )
+
+
+def validate_umetrip(root: Path = ROOT) -> None:
+    from public_app import validate_public_app
+
+    parse_policy_groups(root)
+    validate_public_app(
+        root, provider="Umetrip", target="🛫 航旅纵横",
+        host="www.umetrip.com",
+        controls=(
+            "umetrip.com", "www.umetrip.com.cn", "umetrip.com.cn",
+            "static.umetrip.com", "www.travelsky.com", "www.travelsky.com.cn",
+            "www.variflight.com", "www.ctrip.com", "www.qunar.com",
+            "www.12306.cn",
+        ),
+    )
+
+
+def validate_starbucks_china(root: Path = ROOT) -> None:
+    from public_app import validate_public_app
+
+    parse_policy_groups(root)
+    validate_public_app(
+        root, provider="StarbucksChina", target="☕ 星巴克中国",
+        host="www.starbucks.com.cn",
+        controls=(
+            "starbucks.com.cn", "www.starbucks.com", "roastery.starbucks.com.cn",
+            "artwork.starbucks.com.cn", "www-static.chinacdn.starbucks.com.cn", "active.starbucks.com.cn",
+            "bff.starbucks.com.cn", "res.wx.qq.com", "starbucks.tmall.com",
+            "starbucks.m.tmall.com", "m.app.so.com", "itunes.apple.com",
+            "tb.cn", "www.nestle.com.cn",
+            "www.kfc.com.cn", "www.mcdonalds.com.cn",
+        ),
+    )
+
+
+def validate_baidu_tieba(root: Path = ROOT) -> None:
+    from public_app import validate_public_app
+
+    parse_policy_groups(root)
+    validate_public_app(
+        root, provider="BaiduTieba", target="💬 百度贴吧",
+        host="tieba.baidu.com",
+        controls=(
+            "baidu.com", "www.baidu.com", "tb1.bdstatic.com",
+            "passport.baidu.com", "wappass.baidu.com", "tiebapic.baidu.com",
+            "map.baidu.com", "pan.baidu.com", "aiqicha.baidu.com",
+        ),
+    )
+
+
+def validate_dedao(root: Path = ROOT) -> None:
+    from public_app import validate_public_app
+
+    parse_policy_groups(root)
+    validate_public_app(
+        root, provider="Dedao", target="📚 得到",
+        host="www.dedao.cn",
+        controls=(
+            "dedao.cn", "m.igetget.com", "imgcdn-1.umiwi.com",
+            "piccdn2.umiwi.com",
+            "zt.igetget.com", "imgcdn.umiwi.com", "staticcdn.igetget.com",
+            "piccdn.igetget.com", "cdn2.luojilab.com", "www.icourse163.org",
+            "weread.qq.com",
+        ),
+    )
+
+
+def validate_damai(root: Path = ROOT) -> None:
+    from public_app import validate_public_app
+
+    parse_policy_groups(root)
+    validate_public_app(
+        root, provider="Damai", target="🎫 大麦",
+        host="www.damai.cn",
+        controls=(
+            "damai.cn", "m.damai.cn", "help.damai.cn",
+            "passport.damai.cn", "orders.damai.cn", "search.damai.cn",
+            "detail.damai.cn", "item.damai.cn",
+            "t.damai.cn", "g.alicdn.com", "gw.alicdn.com",
+            "img.alicdn.com", "terms.alicdn.com",
+        ),
+    )
+
+
+def validate_aiqicha(root: Path = ROOT) -> None:
+    from public_app import validate_public_app
+
+    parse_policy_groups(root)
+    validate_public_app(
+        root, provider="Aiqicha", target="🏢 爱企查",
+        host="aiqicha.baidu.com",
+        controls=(
+            "www.baidu.com", "passport.baidu.com", "wappass.baidu.com",
+            "api.baidu.com", "xinpub.cdn.bcebos.com", "dlswbr.baidu.com",
+            "sofire.bdstatic.com", "hm.baidu.com", "map.baidu.com",
+            "pan.baidu.com", "tieba.baidu.com",
+        ),
+    )
+
+
+def validate_xiachufang(root: Path = ROOT) -> None:
+    from public_app import validate_public_app
+
+    parse_policy_groups(root)
+    validate_public_app(
+        root, provider="Xiachufang", target="🍳 下厨房",
+        host="www.xiachufang.com",
+        controls=(
+            "xiachufang.com", "m.xiachufang.com", "blog.xiachufang.com",
+            "i2.chuimg.com", "s.chuimg.com", "sv2.chuimg.com",
+            "dup.baidustatic.com", "site.douban.com", "www.douban.com",
+            "xiachufang.jobs.feishu.cn",
+        ),
+    )
+
+
+def validate_moji_weather(root: Path = ROOT) -> None:
+    from public_app import validate_public_app
+
+    parse_policy_groups(root)
+    validate_public_app(
+        root, provider="MojiWeather", target="🌦 墨迹天气",
+        host="www.moji.com",
+        controls=(
+            "moji.com", "html5.moji.com", "tianqi.moji.com",
+            "w3-cdn-files.moji.com", "oss4bpc.moji.com", "www.mojicb.com",
+            "h5tq.moji.com", "download.moji001.com", "designer.moji.com",
+            "miniweb.cntv.cn",
+        ),
+    )
+
+
+def validate_dongqiudi(root: Path = ROOT) -> None:
+    from public_app import validate_public_app
+
+    parse_policy_groups(root)
+    validate_public_app(
+        root, provider="Dongqiudi", target="⚽ 懂球帝",
+        host="pc.dongqiudi.com",
+        controls=(
+            "www.dongqiudi.com", "dongqiudi.com", "m.dongqiudi.com",
+            "hao.dongqiudi.com", "sd.qunliao.info", "bdimg7.qunliao.info",
+            "img1.qunliao.info", "topic.dongdianqiu.com", "static1.dongdianqiu.com",
+            "n.dongdianqiu.com",
+            "www.hupu.com",
+        ),
+    )
+
+
+def validate_kuaikan(root: Path = ROOT) -> None:
+    from public_app import validate_public_app
+
+    parse_policy_groups(root)
+    validate_public_app(
+        root, provider="Kuaikan", target="📖 快看漫画",
+        host="www.kuaikanmanhua.com",
+        controls=(
+            "kuaikanmanhua.com", "static3w.kuaikanmanhua.com", "h5.kuaikanmanhua.com",
+            "kkmh.com", "m.kuaikanmanhua.com",
+            "houyi.kkmh.com", "f2.kkmh.com", "tn1-f2.kkmh.com",
+            "hs1-f2.v3mh.com", "www.bilibili.com", "www.qidian.com",
+            "ac.qq.com",
+        ),
+    )
+
+
+def validate_t3_go(root: Path = ROOT) -> None:
+    from public_app import validate_public_app
+
+    parse_policy_groups(root)
+    validate_public_app(
+        root, provider="T3Go", target="🚕 T3 出行",
+        host="www.t3go.cn",
+        controls=(
+            "t3go.cn", "static.t3go.cn", "tx-t3propublic.t3go.cn",
+            "shanghu.t3go.cn",
+            "www.didiglobal.com", "map.baidu.com", "www.amap.com",
+            "www.meituan.com", "www.ctrip.com", "m.ly.com",
+        ),
+    )
+
+
+def validate_lofter(root: Path = ROOT) -> None:
+    from public_app import validate_public_app
+
+    parse_policy_groups(root)
+    validate_public_app(
+        root, provider="LOFTER", target="🎨 网易 LOFTER",
+        host="www.lofter.com",
+        controls=(
+            "lofter.com", "lofter.lf127.net", "urswebzj.nosdn.127.net",
+            "easyreadfs.nosdn.127.net", "s6.music.126.net", "l.bst.126.net",
+            "gb.corp.163.com", "login.163.com", "mail.163.com",
+            "music.163.com",
+            "i.lofter.com", "imglf.lf127.net", "imglf1.lf127.net",
+        ),
+    )
+
+
+def validate_baidu_wenku(root: Path = ROOT) -> None:
+    from public_app import validate_public_app
+
+    parse_policy_groups(root)
+    validate_public_app(
+        root, provider="BaiduWenku", target="📚 百度文库",
+        host="wenku.baidu.com",
+        controls=(
+            "wkstatic.bdimg.com", "edu-wenku.bdimg.com", "hm.baidu.com",
+            "tanbi.baidu.com", "wk.baidu.com", "passport.baidu.com",
+            "wappass.baidu.com", "www.baidu.com", "map.baidu.com",
+            "pan.baidu.com",
+            "converter.baidu.com", "box.baidu.com",
+        ),
+    )
+
+
+def validate_qq_browser(root: Path = ROOT) -> None:
+    from public_app import validate_public_app
+
+    parse_policy_groups(root)
+    validate_public_app(
+        root, provider="QQBrowser", target="🌐 QQ 浏览器",
+        host="browser.qq.com",
+        controls=(
+            "qq.com", "www.qq.com", "m.browser.qq.com",
+            "m4.publicimg.browser.qq.com", "kandian-1258344701.file.myqcloud.com", "bak.res.qq.com",
+            "rule.tencent.com", "privacy.tencent.com", "privacy.qq.com",
+            "shurufa.sogou.com", "v.qq.com",
+            "mb.qq.com", "res.imtt.qq.com",
+        ),
+    )
+
+
+def validate_maimai(root: Path = ROOT) -> None:
+    from public_app import validate_public_app
+
+    parse_policy_groups(root)
+    validate_public_app(
+        root, provider="Maimai", target="💼 脉脉",
+        host="maimai.cn",
+        controls=(
+            "www.maimai.cn", "m.maimai.cn", "h3.maimai.cn",
+            "i9.taou.com", "s.taou.com", "maimai.jobs.feishu.cn",
+            "www.zhipin.com", "www.zhaopin.com", "www.liepin.com",
+            "mp.weixin.qq.com",
+        ),
+    )
+
+
+def validate_soul(root: Path = ROOT) -> None:
+    from public_app import validate_public_app
+
+    parse_policy_groups(root)
+    validate_public_app(
+        root, provider="Soul", target="💬 Soul",
+        host="www.soulapp.cn",
+        controls=(
+            "soulapp.cn", "app.soulapp.cn", "home.soulapp.cn",
+            "china-img.soulapp.cn", "s1-cdn.soulapp.cn", "official-cdn.soulapp.cn",
+            "themis.soulapp.cn", "www.lofter.com", "weibo.com",
+            "weixin.qq.com",
+            "soulapp.jobs.feishu.cn",
+        ),
+    )
+
+
+def validate_kuaidi100(root: Path = ROOT) -> None:
+    from public_app import validate_public_app
+
+    parse_policy_groups(root)
+    validate_public_app(
+        root, provider="Kuaidi100", target="📦 快递100",
+        host="www.kuaidi100.com",
+        controls=(
+            "kuaidi100.com", "m.kuaidi100.com", "api.kuaidi100.com",
+            "poll.kuaidi100.com", "b.kuaidi100.com", "www.sf-express.com",
+            "www.yto.net.cn", "www.zto.com", "www.sto.cn",
+            "www.jd.com",
+            "sso.kuaidi100.com", "buyer.kuaidi100.com",
+            "cdn.kuaidi100.com", "wx.kuaidi100.com",
+        ),
+    )
+
+
+def validate_zuoyebang(root: Path = ROOT) -> None:
+    from public_app import validate_public_app
+
+    parse_policy_groups(root)
+    validate_public_app(
+        root, provider="Zuoyebang", target="📚 作业帮",
+        host="www.zybang.com",
+        controls=(
+            "zybang.com", "m.zybang.com", "www.zuoyebang.com.cn",
+            "base-vue.zuoyebang.com", "gth5.zuoyebang.com", "qb.zuoyebang.com",
+            "xfe.cdnjtzy.com", "app-version.cdnjtzy.com", "plat-h5.cdnjtzy.com",
+            "www.icourse163.org", "www.dedao.cn",
+        ),
+    )
+
+
+def validate_hellobike(root: Path = ROOT) -> None:
+    from public_app import validate_public_app
+
+    parse_policy_groups(root)
+    validate_public_app(
+        root, provider="HelloBike", target="🚲 哈啰",
+        host="hellobike.com",
+        controls=(
+            "www.hellobike.com", "m.hellobike.com", "www.hello-inc.com",
+            "m1.hllinks.com", "hellobike.zhiye.com", "www.didiglobal.com",
+            "www.t3go.cn", "www.meituan.com", "www.ctrip.com",
+            "www.wjx.top",
+        ),
+    )
+
+
+def validate_baicizhan(root: Path = ROOT) -> None:
+    from public_app import validate_public_app
+
+    parse_policy_groups(root)
+    validate_public_app(
+        root, provider="Baicizhan", target="📖 百词斩",
+        host="www.baicizhan.com",
+        controls=(
+            "baicizhan.com", "passport.baicizhan.com", "learn.baicizhan.com",
+            "7n.bczcdn.com", "vol-v6.bczcdn.com", "activity.baicizhan.com",
+            "company.baicizhan.com", "danciji.baicizhan.com", "reading.baicizhan.com",
+            "pie.baicizhan.com", "www.zybang.com", "www.icourse163.org",
+            "jinshuju.com", "weibo.com",
+        ),
+    )
+
+
+def validate_zhaopin(root: Path = ROOT) -> None:
+    from public_app import validate_public_app
+
+    parse_policy_groups(root)
+    validate_public_app(
+        root, provider="Zhaopin", target="💼 智联招聘",
+        host="www.zhaopin.com",
+        controls=(
+            "zhaopin.com", "m.zhaopin.com", "rd6.zhaopin.com",
+            "webapp.zhaopin.com", "passport.zhaopin.com", "ai.zhaopin.com",
+            "xiaoyuan.zhaopin.com", "fecdn4.zhaopin.cn", "fecdn5.zhaopin.cn",
+            "maimai.cn", "www.zhipin.com",
+            "dianping.zhaopin.com", "zq.zhaopin.com",
+        ),
+    )
+
+
+def validate_eastmoney(root: Path = ROOT) -> None:
+    from public_app import validate_public_app
+
+    parse_policy_groups(root)
+    validate_public_app(
+        root, provider="EastMoney", target="📈 东方财富",
+        host="www.eastmoney.com",
+        controls=(
+            "eastmoney.com", "www.18.com.cn", "emuserh5.eastmoney.com",
+            "about.eastmoney.com", "quote.eastmoney.com", "guba.eastmoney.com",
+            "i.eastmoney.com", "fund.eastmoney.com", "acttg.eastmoney.com",
+            "qs.dfcfw.com", "marketing.dfcfs.com",
+            "jywg.18.cn", "zqhd.18.cn", "trade.1234567.com.cn",
+        ),
+    )
+
+
+def validate_xunlei(root: Path = ROOT) -> None:
+    from public_app import validate_public_app
+
+    parse_policy_groups(root)
+    validate_public_app(
+        root, provider="Xunlei", target="⚡ 迅雷",
+        host="www.xunlei.com",
+        controls=(
+            "xunlei.com", "mobile.xunlei.com", "pc.xunlei.com",
+            "vip.xunlei.com", "i.xunlei.com", "xlpan.xunlei.com",
+            "video.xunlei.com", "youxi.xunlei.com", "open.xunlei.com",
+            "open.thunderurl.com", "down.sandai.net", "hm.baidu.com",
+            "mac.xunlei.com", "nas.xunlei.com",
+            "tv.xunlei.com", "xmp.down.sandai.net",
+        ),
+    )
+
+
+def validate_iflytek_ime(root: Path = ROOT) -> None:
+    from public_app import validate_public_app
+
+    parse_policy_groups(root)
+    validate_public_app(
+        root, provider="IflytekIME", target="⌨️ 讯飞输入法",
+        host="srf.xunfei.cn",
+        controls=(
+            "xunfei.cn", "www.xunfei.cn", "x.xunfei.cn",
+            "www.iflytek.com", "s1.voicecloud.cn", "hm.baidu.com",
+            "beian.miit.gov.cn", "www.beian.gov.cn", "apps.apple.com",
+            "ime.sogou.com",
+            "www.iflyrec.com",
+        ),
+    )
+
+
+def validate_acfun(root: Path = ROOT) -> None:
+    from public_app import validate_public_app
+
+    parse_policy_groups(root)
+    validate_public_app(
+        root, provider="AcFun", target="📺 AcFun",
+        host="www.acfun.cn",
+        controls=(
+            "acfun.cn", "m.acfun.cn", "open.app.acfun.cn",
+            "ali-imgs.acfun.cn", "h1.static.yximgs.com", "cdnfile.aixifan.com",
+            "cdn.aixifan.com", "www.kuaishou.com", "www.bilibili.com",
+            "www.douyu.com", "www.huya.com",
+            "live.acfun.cn", "member.acfun.cn",
+            "imgs.aixifan.com",
+        ),
+    )
+
+
+def validate_weiyun(root: Path = ROOT) -> None:
+    from public_app import validate_public_app
+
+    parse_policy_groups(root)
+    validate_public_app(
+        root, provider="Weiyun", target="☁️ 腾讯微云",
+        host="www.weiyun.com",
+        controls=(
+            "weiyun.com", "img.weiyun.com", "www.tencent.com",
+            "docs.qq.com", "imgcache.qq.com", "qzonestyle.gtimg.cn",
+            "kf.qq.com", "cloud.tencent.com", "www.qq.com",
+            "pan.baidu.com", "www.alipan.com",
+            "ui.ptlogin2.weiyun.com",
+        ),
+    )
+
+
+def validate_dida_chuxing(root: Path = ROOT) -> None:
+    from public_app import validate_public_app
+
+    parse_policy_groups(root)
+    validate_public_app(
+        root, provider="DidaChuxing", target="🚗 嘀嗒出行",
+        host="www.didachuxing.com",
+        controls=(
+            "didachuxing.com", "web.didachuxing.com", "web-static.didachuxing.com",
+            "static.didapinche.com", "www.didapinche.com", "www.didiglobal.com",
+            "www.t3go.cn", "hellobike.com", "www.amap.com",
+            "www.meituan.com",
+            "manager.wisdomir.com",
+        ),
+    )
+
+
+def validate_qidian_reading(root: Path = ROOT) -> None:
+    from public_app import validate_public_app
+
+    parse_policy_groups(root)
+    validate_public_app(
+        root, provider="QidianReading", target="📖 起点读书",
+        host="www.qidian.com",
+        controls=(
+            "qidian.com", "m.qidian.com", "acts.qidian.com",
+            "ataru.qidian.com", "passport.qidian.com", "pay.qidian.com",
+            "img1.qidian.com", "bookcover.yuewen.com", "qdfepccdn.yuewen.com",
+            "www.qdmm.com", "www.yuewen.com", "hm.baidu.com",
+            "c.qidian.com",
+        ),
+    )
+
+
+def validate_uc_browser(root: Path = ROOT) -> None:
+    from public_app import validate_public_app
+
+    parse_policy_groups(root)
+    validate_public_app(
+        root, provider="UCBrowser", target="🔎 UC 浏览器",
+        host="www.uc.cn",
+        controls=(
+            "uc.cn", "terms.alicdn.com", "cs-center.uc.cn",
+            "peco-img.uc.cn", "image.uc.cn", "images.uc.cn",
+            "g.alicdn.com", "www.ucweb.com", "weibo.com",
+            "track.uc.cn", "px-intl.ucweb.com", "browser.qq.com",
+            "drive.uc.cn",
+        ),
+    )
+
+
+def validate_xueqiu(root: Path = ROOT) -> None:
+    from public_app import validate_public_app
+
+    parse_policy_groups(root)
+    validate_public_app(
+        root, provider="Xueqiu", target="📊 雪球",
+        host="www.xueqiu.com",
+        controls=(
+            "xueqiu.com", "xqimg.imedao.com", "api.xueqiu.com",
+            "stock.xueqiu.com", "fd.xueqiu.com", "danjuanapp.com",
+            "www.eastmoney.com", "quote.eastmoney.com", "apps.apple.com",
+            "www.10jqka.com.cn",
+            "www.danjuanfunds.com", "www.danjuanapp.com", "danjuanfunds.com",
+        ),
+    )
+
+
+def validate_china_telecom(root: Path = ROOT) -> None:
+    from public_app import validate_public_app
+
+    parse_policy_groups(root)
+    validate_public_app(
+        root, provider="ChinaTelecom", target="📱 中国电信",
+        host="www.189.cn",
+        controls=(
+            "189.cn", "gd.189.cn", "m.gd.189.cn",
+            "sh.189.cn", "manyou.189.cn", "www.chinatelecom.com.cn",
+            "www.10086.cn", "www.10010.com", "www.95598.cn",
+            "chinatelecomtsdj.bestpay.com.cn",
+        ),
+    )
+
+
+def validate_beike(root: Path = ROOT) -> None:
+    from public_app import validate_public_app
+
+    parse_policy_groups(root)
+    validate_public_app(
+        root, provider="Beike", target="🏠 贝壳找房",
+        host="www.ke.com",
+        controls=(
+            "ke.com", "bj.ke.com", "sh.ke.com",
+            "m.ke.com", "wap.ke.com", "map.ke.com",
+            "ajax.api.ke.com", "file.ljcdn.com", "img.ljcdn.com",
+            "bkzhibo.com", "www.lianjia.com", "www.anjuke.com",
+            "www.fang.com",
+            "landingpage.ke.com", "marketing.ke.com",
+        ),
+    )
+
+
+def validate_smzdm(root: Path = ROOT) -> None:
+    from public_app import validate_public_app
+
+    parse_policy_groups(root)
+    validate_public_app(
+        root, provider="SMZDM", target="🏷️ 什么值得买",
+        host="www.smzdm.com",
+        controls=(
+            "smzdm.com", "post.smzdm.com", "zhiyou.smzdm.com",
+            "zhiyou.m.smzdm.com", "res.smzdm.com", "static.smzdm.com",
+            "qny.smzdm.com", "y.zdmimg.com", "e.smzdm.com",
+            "a.zdmimg.com", "shangjia.smzdm.com",
+        ),
+    )
+
+
 def validate_autohome(root: Path = ROOT) -> None:
     from public_app import validate_public_app
 
@@ -5148,6 +5818,9 @@ def validate_tree(root: Path = ROOT) -> int:
     sources = json.loads((root / "sources.json").read_text(encoding="utf-8"))
     local_sources = json.loads((root / "local-rulesets.json").read_text(encoding="utf-8"))
     lock = json.loads((root / "sources.lock.json").read_text(encoding="utf-8"))
+    lock_records = lock.get("rulesets") if isinstance(lock, dict) else None
+    if not isinstance(lock_records, dict) or lock_records.keys() != sources.keys():
+        raise ValueError("sources.lock.json providers do not match sources.json")
     expected_paths = {
         entry["path"] for entry in list(sources.values()) + list(local_sources.values())
     }
@@ -5157,8 +5830,19 @@ def validate_tree(root: Path = ROOT) -> int:
     for name, source in sources.items():
         data = (root / source["path"]).read_bytes()
         validate(name, data)
+        record = lock_records[name]
+        if not isinstance(record, dict):
+            raise ValueError(f"{name}: expected a record in sources.lock.json")
+        expected_metadata = {
+            "path": source["path"],
+            "source_url": source["url"],
+            "bytes": len(data),
+        }
+        for field, expected in expected_metadata.items():
+            if record.get(field) != expected:
+                raise ValueError(f"{name}: sources.lock.json {field} does not match the mirror")
         digest = hashlib.sha256(data).hexdigest()
-        if digest != lock["rulesets"][name]["sha256"]:
+        if digest != record.get("sha256"):
             raise ValueError(f"{name}: SHA-256 does not match sources.lock.json")
     for name, source in local_sources.items():
         data = (root / source["path"]).read_bytes()
@@ -5238,7 +5922,47 @@ def validate_tree(root: Path = ROOT) -> int:
     validate_china_university_mooc(root)
     validate_dongchedi(root)
     validate_yangshipin(root)
+    validate_qunar(root)
+    validate_qimao(root)
+    validate_hupu(root)
+    validate_tencent_yuanbao(root)
+    validate_doubao(root)
+    validate_tencent_news(root)
+    validate_umetrip(root)
+    validate_starbucks_china(root)
+    validate_baidu_tieba(root)
+    validate_dedao(root)
+    validate_damai(root)
+    validate_aiqicha(root)
+    validate_xiachufang(root)
+    validate_moji_weather(root)
+    validate_dongqiudi(root)
+    validate_kuaikan(root)
+    validate_t3_go(root)
+    validate_lofter(root)
+    validate_baidu_wenku(root)
+    validate_qq_browser(root)
+    validate_maimai(root)
+    validate_soul(root)
+    validate_kuaidi100(root)
+    validate_zuoyebang(root)
+    validate_hellobike(root)
+    validate_baicizhan(root)
+    validate_zhaopin(root)
+    validate_eastmoney(root)
+    validate_xunlei(root)
+    validate_iflytek_ime(root)
+    validate_acfun(root)
+    validate_weiyun(root)
+    validate_dida_chuxing(root)
+    validate_qidian_reading(root)
+    validate_uc_browser(root)
+    validate_xueqiu(root)
+    validate_china_telecom(root)
+    validate_beike(root)
+    validate_smzdm(root)
     validate_autohome(root)
+    validate_policy_group_runtime_fields(root)
     from generate_catalog import generate
     generate(root)
     validate_siri_ai(root)
