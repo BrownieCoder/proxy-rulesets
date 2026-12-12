@@ -434,5 +434,9 @@
   "Beike": {
     "path": "ruleset/Beike.yaml",
     "behavior": "classical"
+  },
+  "SMZDM": {
+    "path": "ruleset/SMZDM.yaml",
+    "behavior": "classical"
   }
 }

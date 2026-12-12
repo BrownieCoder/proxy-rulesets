@@ -532,3 +532,7 @@ rule-providers:
     type: file
     behavior: classical
     path: ./ruleset/Beike.yaml
+  SMZDM:
+    type: file
+    behavior: classical
+    path: ./ruleset/SMZDM.yaml
