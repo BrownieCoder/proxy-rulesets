@@ -430,5 +430,9 @@
   "ChinaTelecom": {
     "path": "ruleset/ChinaTelecom.yaml",
     "behavior": "classical"
+  },
+  "Beike": {
+    "path": "ruleset/Beike.yaml",
+    "behavior": "classical"
   }
 }
