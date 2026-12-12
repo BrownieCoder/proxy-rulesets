@@ -148,6 +148,7 @@
 | [懂球帝 / Dongqiudi](services/dongqiudi.md) | 仅 pc.dongqiudi.com：懂球帝 PC 体育内容网页和客户端介绍，不代表完整 App 流量。 | [获取地址](services/dongqiudi.md#规则地址) · [查看规则](ruleset/Dongqiudi.yaml) |
 | [快递100 / Kuaidi100](services/kuaidi100.md) | 仅 www.kuaidi100.com：快递100消费者 App 对应的电脑官网，不代表完整 App 流量。 | [获取地址](services/kuaidi100.md#规则地址) · [查看规则](ruleset/Kuaidi100.yaml) |
 | [智联招聘 / Zhaopin](services/zhaopin.md) | 仅 www.zhaopin.com：智联招聘官网和同主机 App 介绍，不代表完整 App 流量。 | [获取地址](services/zhaopin.md#规则地址) · [查看规则](ruleset/Zhaopin.yaml) |
+| [喜茶GO / HEYTEA GO](services/heytea-go.md) | 仅 www.heytea.com：喜茶品牌官网公开入口，不是喜茶GO点单接口；不代表完整 App 流量。 | [获取地址](services/heytea-go.md#规则地址) · [查看规则](ruleset/HeyteaGo.yaml) |
 
 ### 支付与其他
 

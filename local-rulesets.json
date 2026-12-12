@@ -426,5 +426,9 @@
   "Xueqiu": {
     "path": "ruleset/Xueqiu.yaml",
     "behavior": "classical"
+  },
+  "HeyteaGo": {
+    "path": "ruleset/HeyteaGo.yaml",
+    "behavior": "classical"
   }
 }

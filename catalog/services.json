@@ -1143,6 +1143,15 @@
     "warning": "仅 `www.xueqiu.com` 的全部路径随组，包括商店隐私链接落到该主机上的请求。裸域起始请求、其他子域、另域图片和其他财经服务不随组。同主机与另域请求独立匹配；未验证账号、行情或交易功能，也未实测登录、开户、交易、下载或原生 App 流量。雪球官网不包含另域基金平台；`www.danjuanfunds.com`、`www.danjuanapp.com` 和 `danjuanfunds.com` 保留原路由。 规则按主机匹配，不按 URL 路径或进程匹配；跨主机请求分别匹配，可能使用不同出口。[官方依据与范围](../research/Xueqiu-routing.md)。"
   },
   {
+    "id": "heytea-go",
+    "provider": "HeyteaGo",
+    "name": "喜茶GO / HEYTEA GO",
+    "category": "生活服务",
+    "description": "仅 www.heytea.com：喜茶品牌官网公开入口，不是喜茶GO点单接口；不代表完整 App 流量。",
+    "policyLabel": "公开入口：默认直连，可选代理",
+    "warning": "仅喜茶品牌官网主机全部路径随组；同主机的品牌和海外门店页面也随组，并非中国区专属。裸域、另域素材、隐私政策、账号请求不随组。匿名访问仅核实官网静态 HTML 壳和资源引用，未渲染页面，未定位、点单、支付、登录、下载或实测原生 App 流量。 规则按主机匹配，不按 URL 路径或进程匹配；跨主机请求独立匹配，可能使用不同出口。[官方依据与范围](../research/HeyteaGo-routing.md)。"
+  },
+  {
     "id": "privacy",
     "provider": "Privacy",
     "name": "隐私拦截",

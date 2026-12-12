@@ -5747,6 +5747,21 @@ def validate_xueqiu(root: Path = ROOT) -> None:
     )
 
 
+def validate_heytea_go(root: Path = ROOT) -> None:
+    from public_app import validate_public_app
+
+    parse_policy_groups(root)
+    validate_public_app(
+        root, provider="HeyteaGo", target="🍵 喜茶GO",
+        host="www.heytea.com",
+        controls=(
+            "heytea.com", "go.cdn.heytea.com", "www-cos-cdn.heytea.com",
+            "static.heytea.com", "static-cos-cashier.heytea.com", "account.heytea.com",
+            "apps.apple.com", "www.starbucks.com.cn", "www.luckincoffee.com",
+        ),
+    )
+
+
 def validate_tree(root: Path = ROOT) -> int:
     sources = json.loads((root / "sources.json").read_text(encoding="utf-8"))
     local_sources = json.loads((root / "local-rulesets.json").read_text(encoding="utf-8"))
@@ -5891,6 +5906,7 @@ def validate_tree(root: Path = ROOT) -> int:
     validate_qidian_reading(root)
     validate_uc_browser(root)
     validate_xueqiu(root)
+    validate_heytea_go(root)
     validate_policy_group_runtime_fields(root)
     from generate_catalog import generate
     generate(root)
