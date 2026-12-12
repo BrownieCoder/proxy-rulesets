@@ -1908,6 +1908,21 @@
       "ruleCount": 1
     },
     {
+      "id": "anjuke",
+      "provider": "Anjuke",
+      "name": "安居客 / Anjuke",
+      "category": "生活服务",
+      "description": "仅 www.anjuke.com：安居客官网起始请求和同主机帮助中心；不代表完整 App 流量。",
+      "policyLabel": "公开入口：默认直连，可选代理",
+      "warning": "仅 `www.anjuke.com` 的全部路径随组，包括官网起始请求与同主机帮助中心。匿名请求首页实测跳至上海城市站，跳转后另域请求、其他城市房源、移动站、商店开发者链接和静态资源不随组。未验证隐私正文、登录、定位、看房预约、交易、下载或原生 App 流量。 规则按主机匹配，不按 URL 路径或进程匹配；跨主机请求独立匹配，可能使用不同出口。[官方依据与范围](../research/Anjuke-routing.md)。",
+      "path": "ruleset/Anjuke.yaml",
+      "policy": "🏠 安居客",
+      "rawUrl": "https://raw.githubusercontent.com/BrownieCoder/proxy-rulesets/main/ruleset/Anjuke.yaml",
+      "sourceUrl": "https://github.com/BrownieCoder/proxy-rulesets/blob/main/ruleset/Anjuke.yaml",
+      "page": "services/anjuke.md",
+      "ruleCount": 1
+    },
+    {
       "id": "privacy",
       "provider": "Privacy",
       "name": "隐私拦截",

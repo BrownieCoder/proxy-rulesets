@@ -426,5 +426,9 @@
   "Xueqiu": {
     "path": "ruleset/Xueqiu.yaml",
     "behavior": "classical"
+  },
+  "Anjuke": {
+    "path": "ruleset/Anjuke.yaml",
+    "behavior": "classical"
   }
 }
