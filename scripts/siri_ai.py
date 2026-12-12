@@ -7,6 +7,7 @@ import hashlib
 import ipaddress
 import json
 import re
+from functools import lru_cache
 from pathlib import Path
 
 from public_rules import read_routing_rules
@@ -68,10 +69,13 @@ def render(domains: list[str], digest: str) -> str:
 def entries(path: Path) -> list[str]:
     if path.name == "rules.yaml" and path.parent.name == "config":
         return read_routing_rules(path)
-    text = path.read_text(encoding="utf-8")
+    return list(_payload_entries(path.read_text(encoding="utf-8")))
+
+
+def _payload_entries(text: str) -> tuple[str, ...]:
     validate_yaml_characters(text)
-    return [line.strip()[2:].strip("\"'") for line in text.splitlines()
-            if line.strip().startswith("- ")]
+    return tuple(line.strip()[2:].strip("\"'") for line in text.splitlines()
+                 if line.strip().startswith("- "))
 
 
 def _lower_domain_operand(value: str) -> str:
@@ -84,21 +88,25 @@ def _lower_domain_operand(value: str) -> str:
 
 class DomainRules:
     """只模拟有域名、无进程/IP元数据的请求；不伪造 DNS/GeoIP/UDP 实测。"""
-    def __init__(self, rules: list[str]):
-        self.exact: set[str] = set()
-        self.suffix: set[str] = set()
-        self.keywords: list[str] = []
+    def __init__(self, rules: list[str] | tuple[str, ...]):
+        exact: set[str] = set()
+        suffix: set[str] = set()
+        keywords: list[str] = []
         for rule in rules:
             fields = rule.split(",")
             kind = fields[0]
             if kind == "DOMAIN":
-                self.exact.add(_lower_domain_operand(fields[1]))
+                exact.add(_lower_domain_operand(fields[1]))
             elif kind == "DOMAIN-SUFFIX":
-                self.suffix.add(_lower_domain_operand(fields[1]))
+                suffix.add(_lower_domain_operand(fields[1]))
             elif kind == "DOMAIN-KEYWORD":
-                self.keywords.append(_lower_domain_operand(fields[1]))
+                keywords.append(_lower_domain_operand(fields[1]))
             elif kind not in {"IP-CIDR", "IP-CIDR6", "IP-ASN", "PROCESS-NAME"}:
                 raise ValueError(f"离线域名模型不支持规则类型：{kind}")
+
+        self.exact = frozenset(exact)
+        self.suffix = frozenset(suffix)
+        self.keywords = tuple(keywords)
 
     def matches(self, domain: str) -> bool:
         labels = domain.split(".")
@@ -107,11 +115,20 @@ class DomainRules:
                 or any(keyword in domain for keyword in self.keywords))
 
 
+@lru_cache(maxsize=128)
+def _domain_rules(text: str) -> DomainRules:
+    return DomainRules(_payload_entries(text))
+
+
+def read_domain_rules(path: Path) -> DomainRules:
+    return _domain_rules(path.read_text(encoding="utf-8"))
+
+
 def routing_check(domains: list[str], root: Path = ROOT) -> tuple[list[str], int]:
     manifests = {}
     for filename in ("sources.json", "local-rulesets.json"):
         manifests.update(json.loads((root / filename).read_text()))
-    providers = {name: DomainRules(entries(root / record["path"])) for name, record in manifests.items()}
+    providers = {name: read_domain_rules(root / record["path"]) for name, record in manifests.items()}
     rules = entries(root / "config/rules.yaml")
     siri = f"RULE-SET,SiriAI,{TARGET}"
     if rules.count(siri) != 1:

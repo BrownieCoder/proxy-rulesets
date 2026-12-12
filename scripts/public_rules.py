@@ -11,6 +11,25 @@ import unicodedata
 from pathlib import Path
 
 
+INTERNATIONAL_GAMING_REJECT = "RULE-SET,InternationalGaming,REJECT"
+_INTERNATIONAL_GAMING_PRIMARY = "RULE-SET,InternationalGaming,🎮 国际游戏"
+_INTERNATIONAL_GAMING_REJECT_FIELDS = INTERNATIONAL_GAMING_REJECT.split(",")
+
+
+def validate_international_gaming_fallback(rules: list[str]) -> None:
+    references = [(index, rule) for index, rule in enumerate(rules)
+                  if rule.split(",", 2)[:2] == _INTERNATIONAL_GAMING_REJECT_FIELDS[:2]]
+    if ([rule for _, rule in references] != [_INTERNATIONAL_GAMING_PRIMARY, INTERNATIONAL_GAMING_REJECT]
+            or references[1][0] != references[0][0] + 1):
+        raise ValueError("InternationalGaming requires its proxy rule immediately followed by a single REJECT")
+
+
+def primary_provider_positions(rules: list[list[str]], name: str) -> list[int]:
+    """Find primary provider references while preserving their real positions."""
+    return [index for index, rule in enumerate(rules)
+            if rule[:2] == ["RULE-SET", name] and rule != _INTERNATIONAL_GAMING_REJECT_FIELDS]
+
+
 def parse_routing_rules(text: str) -> list[str]:
     """Require one literal top-level rules key and a nonempty block string list."""
     text = text.replace("\r\n", "\n")

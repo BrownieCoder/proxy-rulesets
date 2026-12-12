@@ -7,7 +7,7 @@
 - [x] Prepare a clean `public-main` root branch without removed private hostnames or unlicensed material.
 - [x] Review the current upstream license and README notices.
 - [ ] Run `python3 scripts/validate.py`.
-- [ ] Run `python3 scripts/public_check.py --release`.
+- [ ] Stage new public files and run `python3 scripts/public_check.py --release`.
 - [ ] Run `git diff --check`.
 - [ ] Test the merged Mihomo configuration with `mihomo -t -f`.
 - [ ] Enable GitHub Actions read/write workflow permission.
@@ -22,7 +22,7 @@
 - [x] 准备不含已删除私人主机名或无许可证材料的 `public-main` 干净根分支。
 - [x] 复核上游当前许可证与 README 声明。
 - [ ] 运行 `python3 scripts/validate.py`。
-- [ ] 运行 `python3 scripts/public_check.py --release`。
+- [ ] 先暂存拟发布的新增文件，再运行 `python3 scripts/public_check.py --release`。
 - [ ] 运行 `git diff --check`。
 - [ ] 使用 `mihomo -t -f` 检查合并后的配置。
 - [ ] 启用 GitHub Actions 的读写权限。

@@ -9,6 +9,8 @@ from pathlib import Path
 
 import yaml
 
+SAFE_LOADER = getattr(yaml, "CSafeLoader", yaml.SafeLoader)
+
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
 import validate
@@ -56,7 +58,7 @@ class PublicAppContract(unittest.TestCase):
 
     def _current_model(self):
         manifests = json.loads(self.read("sources.json")) | json.loads(self.read("local-rulesets.json"))
-        models = {key: _domain_model(yaml.safe_load(self.read(record["path"]))["payload"])
+        models = {key: _domain_model(yaml.load(self.read(record["path"]), Loader=SAFE_LOADER)["payload"])
                   for key, record in manifests.items()}
         return yaml.safe_load(self.read(ROUTES))["rules"], models
 
