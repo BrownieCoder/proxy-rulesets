@@ -5747,6 +5747,22 @@ def validate_xueqiu(root: Path = ROOT) -> None:
     )
 
 
+def validate_kugou_music(root: Path = ROOT) -> None:
+    from public_app import validate_public_app
+
+    parse_policy_groups(root)
+    validate_public_app(
+        root, provider="KugouMusic", target="🎵 酷狗音乐",
+        host="www.kugou.com",
+        controls=(
+            "kugou.com", "download.kugou.com", "m.kugou.com",
+            "activity.kugou.com", "vip.kugou.com", "fanxing.kugou.com",
+            "5sing.kugou.com", "tui.kugou.com", "pulu.kugou.com",
+            "mp.tencentmusic.com", "y.qq.com", "www.kuwo.cn",
+        ),
+    )
+
+
 def validate_tree(root: Path = ROOT) -> int:
     sources = json.loads((root / "sources.json").read_text(encoding="utf-8"))
     local_sources = json.loads((root / "local-rulesets.json").read_text(encoding="utf-8"))
@@ -5891,6 +5907,7 @@ def validate_tree(root: Path = ROOT) -> int:
     validate_qidian_reading(root)
     validate_uc_browser(root)
     validate_xueqiu(root)
+    validate_kugou_music(root)
     validate_policy_group_runtime_fields(root)
     from generate_catalog import generate
     generate(root)

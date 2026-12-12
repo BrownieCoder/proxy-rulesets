@@ -426,5 +426,9 @@
   "Xueqiu": {
     "path": "ruleset/Xueqiu.yaml",
     "behavior": "classical"
+  },
+  "KugouMusic": {
+    "path": "ruleset/KugouMusic.yaml",
+    "behavior": "classical"
   }
 }
