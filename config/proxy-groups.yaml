@@ -793,7 +793,7 @@ proxy-groups:
       - DIRECT
       - "🚀 节点选择"
       - "🧭 Final"
-  - name: "🍵 喜茶GO"
+  - name: "🍵 喜茶官网"
     type: select
     proxies:
       - DIRECT

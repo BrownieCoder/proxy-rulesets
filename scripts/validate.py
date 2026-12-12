@@ -5752,7 +5752,7 @@ def validate_heytea_go(root: Path = ROOT) -> None:
 
     parse_policy_groups(root)
     validate_public_app(
-        root, provider="HeyteaGo", target="🍵 喜茶GO",
+        root, provider="HeyteaGo", target="🍵 喜茶官网",
         host="www.heytea.com",
         controls=(
             "heytea.com", "go.cdn.heytea.com", "www-cos-cdn.heytea.com",
