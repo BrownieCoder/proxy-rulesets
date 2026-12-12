@@ -5759,6 +5759,7 @@ def validate_kugou_music(root: Path = ROOT) -> None:
             "activity.kugou.com", "vip.kugou.com", "fanxing.kugou.com",
             "5sing.kugou.com", "tui.kugou.com", "pulu.kugou.com",
             "mp.tencentmusic.com", "y.qq.com", "www.kuwo.cn",
+            "imgessl.kugou.com", "staticssl.kugou.com", "login-user.kugou.com",
         ),
     )
 
