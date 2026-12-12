@@ -816,3 +816,9 @@ rule-providers:
     url: https://raw.githubusercontent.com/BrownieCoder/proxy-rulesets/main/ruleset/LizhiFM.yaml
     interval: 86400
     path: ./ruleset-cache/LizhiFM.yaml
+  HeyteaGo:
+    type: http
+    behavior: classical
+    url: https://raw.githubusercontent.com/BrownieCoder/proxy-rulesets/main/ruleset/HeyteaGo.yaml
+    interval: 86400
+    path: ./ruleset-cache/HeyteaGo.yaml

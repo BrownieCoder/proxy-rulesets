@@ -544,3 +544,7 @@ rule-providers:
     type: file
     behavior: classical
     path: ./ruleset/LizhiFM.yaml
+  HeyteaGo:
+    type: file
+    behavior: classical
+    path: ./ruleset/HeyteaGo.yaml
