@@ -14,5 +14,6 @@ class LizhiFMContract(contract.PublicAppContract):
         "lizhi2021.jobs.feishu.cn", "nj.lizhi.fm", "www.lzpipi.com",
         "m.lizhifm.com", "www.xiaoyuzhoufm.com", "www.ximalaya.com",
         "apps.apple.com",
+        "m.lzpipi.com",
     )
     gate = staticmethod(validate_lizhi_fm)
