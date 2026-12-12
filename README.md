@@ -151,6 +151,7 @@
 | [智联招聘 / Zhaopin](services/zhaopin.md) | 仅 www.zhaopin.com：智联招聘官网和同主机 App 介绍，不代表完整 App 流量。 | [获取地址](services/zhaopin.md#规则地址) · [查看规则](ruleset/Zhaopin.yaml) |
 | [中国电信 / China Telecom](services/china-telecom.md) | 仅 www.189.cn：中国电信网上营业厅的公开入口，不代表完整 App 流量。 | [获取地址](services/china-telecom.md#规则地址) · [查看规则](ruleset/ChinaTelecom.yaml) |
 | [贝壳找房 / Beike](services/beike.md) | 仅 www.ke.com：贝壳官网与 App 下载介绍，不代表完整 App 流量。 | [获取地址](services/beike.md#规则地址) · [查看规则](ruleset/Beike.yaml) |
+| [汽车之家 / Autohome](services/autohome.md) | 仅 www.autohome.com.cn：汽车之家官网、汽车资讯和选车页面的公开入口，不代表完整 App 流量。 | [获取地址](services/autohome.md#规则地址) · [查看规则](ruleset/Autohome.yaml) |
 
 ### 支付与其他
 

@@ -438,5 +438,9 @@
   "SMZDM": {
     "path": "ruleset/SMZDM.yaml",
     "behavior": "classical"
+  },
+  "Autohome": {
+    "path": "ruleset/Autohome.yaml",
+    "behavior": "classical"
   }
 }
