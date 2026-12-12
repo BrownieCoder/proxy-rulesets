@@ -32,6 +32,9 @@ Notes:
 
 ### Validation
 
+Stage any new public files you intend to include before running the public check.
+It checks tracked and staged files, including distinct staged and working versions.
+
 ```bash
 python3 scripts/validate.py
 python3 scripts/public_check.py
@@ -75,6 +78,8 @@ If a mirrored source changes, run `python3 scripts/sync.py` first. Do not manual
 ```
 
 ### 校验
+
+在运行公开检查前，先暂存本次准备发布的新增文件。检查覆盖已跟踪和已暂存的文件，并分别检查内容不同的暂存版本和工作树版本。
 
 ```bash
 python3 scripts/validate.py

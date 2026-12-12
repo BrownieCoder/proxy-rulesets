@@ -3,11 +3,12 @@
 from __future__ import annotations
 
 import json
+from functools import lru_cache
 from pathlib import Path
 
 from generate_catalog import read_rules
 from public_policy_groups import read_policy_group_model
-from public_rules import read_routing_rules
+from public_rules import primary_provider_positions, read_routing_rules
 from siri_ai import DomainRules
 
 _DOMAIN = {"DOMAIN", "DOMAIN-SUFFIX", "DOMAIN-KEYWORD"}
@@ -20,6 +21,11 @@ def _normalize(rule: str) -> str:
     kind, sep, operand = rule.partition(",")
     # Mihomo's Go lowercase maps capital dotted I to a single lowercase i.
     return kind + sep + operand.replace("\u0130", "i").lower() if kind in _DOMAIN else rule
+
+
+@lru_cache(maxsize=128)
+def _provider_domain_rules(text: str) -> DomainRules:
+    return DomainRules([_normalize(rule) for rule in read_rules(text)])
 
 
 def validate_public_app(
@@ -48,7 +54,7 @@ def validate_public_app(
     current = ordered.index(marker)
     for names, earlier in ((_EARLIER, True), (_LATER, False)):
         for name in names:
-            positions = [i for i, row in enumerate(ordered) if row[:2] == ["RULE-SET", name]]
+            positions = primary_provider_positions(ordered, name)
             if len(positions) != 1 or (positions[0] < current) != earlier:
                 raise ValueError(f"{provider} has an invalid routing position relative to {name}")
     if ordered[-1] != ["MATCH", "🧭 Final"] or sum(row[0] == "MATCH" for row in ordered) != 1:
@@ -76,10 +82,10 @@ def validate_public_app(
                 raise ValueError(f"{provider} routing references missing provider: {name}")
             if name not in providers:
                 try:
-                    rules = read_rules((root / manifests[name]["path"]).read_text(encoding="utf-8"))
+                    provider_text = (root / manifests[name]["path"]).read_text(encoding="utf-8")
+                    providers[name] = _provider_domain_rules(provider_text)
                 except ValueError as exc:
                     raise ValueError(f"{provider}: invalid rules in {name}: {exc}") from exc
-                providers[name] = DomainRules([_normalize(rule) for rule in rules])
             model.append((name, row[2], providers[name]))
         elif kind == "MATCH":
             model.append((kind, row[1], None))

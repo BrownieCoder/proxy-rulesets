@@ -21,6 +21,8 @@
 | [ChatGPT / OpenAI](services/openai.md) | ChatGPT、OpenAI 与相关连接服务。 | [获取地址](services/openai.md#规则地址) · [查看规则](ruleset/OpenAI_No_Resolve.yaml) |
 | [Claude](services/claude.md) | Claude 的上游基础规则。 | [获取地址](services/claude.md#规则地址) · [查看规则](ruleset/Claude_No_Resolve.yaml) |
 | [Gemini](services/gemini.md) | Gemini 与相关 Google AI 服务。 | [获取地址](services/gemini.md#规则地址) · [查看规则](ruleset/Gemini_No_Resolve.yaml) |
+| [腾讯元宝 / Tencent Yuanbao](services/tencent-yuanbao.md) | 仅 yuanbao.tencent.com：元宝网页版和下载中心导航，不代表完整 App 流量。 | [获取地址](services/tencent-yuanbao.md#规则地址) · [查看规则](ruleset/TencentYuanbao.yaml) |
+| [豆包 / Doubao](services/doubao.md) | 仅 www.doubao.com：豆包网页版、桌面版下载介绍和同主机协议，不代表完整 App 流量。 | [获取地址](services/doubao.md#规则地址) · [查看规则](ruleset/Doubao.yaml) |
 
 ### 游戏
 
@@ -65,6 +67,9 @@
 | [小宇宙 / Xiaoyuzhou](services/xiaoyuzhou.md) | 仅 www.xiaoyuzhoufm.com 的小宇宙官网、节目与单集网页，不代表完整 App 流量。 | [获取地址](services/xiaoyuzhou.md#规则地址) · [查看规则](ruleset/XiaoYuZhou.yaml) |
 | [好看视频 / Haokan Video](services/haokan-video.md) | 仅 haokan.baidu.com：好看视频公开网页、下载介绍与条款，不代表完整 App 流量。 | [获取地址](services/haokan-video.md#规则地址) · [查看规则](ruleset/HaokanVideo.yaml) |
 | [央视频 / Yangshipin](services/yangshipin.md) | 仅 www.yangshipin.cn：央视频官网、节目入口与 App 下载展示，不代表完整 App 流量。 | [获取地址](services/yangshipin.md#规则地址) · [查看规则](ruleset/Yangshipin.yaml) |
+| [快看漫画 / Kuaikan Comics](services/kuaikan.md) | 仅 www.kuaikanmanhua.com：快看漫画官网、公开漫画栏目和同主机用户协议，不代表完整 App 流量。 | [获取地址](services/kuaikan.md#规则地址) · [查看规则](ruleset/Kuaikan.yaml) |
+| [AcFun 弹幕视频网 / AcFun](services/acfun.md) | 仅 www.acfun.cn：AcFun 官网及同主机的帮助与政策入口，不代表完整 App 流量。 | [获取地址](services/acfun.md#规则地址) · [查看规则](ruleset/AcFun.yaml) |
+| [起点读书 / Qidian Reading](services/qidian-reading.md) | 仅 www.qidian.com：起点中文网官网公开入口，不代表完整 App 流量。 | [获取地址](services/qidian-reading.md#规则地址) · [查看规则](ruleset/QidianReading.yaml) |
 
 ### 购物
 
@@ -92,6 +97,11 @@
 | [腾讯地图 / Tencent Map](services/tencent-map.md) | 仅 map.qq.com 的精确公开入口，不是完整 App 分流。 | [获取地址](services/tencent-map.md#规则地址) · [查看规则](ruleset/TencentMap.yaml) |
 | [飞猪 / Fliggy](services/fliggy.md) | 仅 www.fliggy.com 的精确公开入口，不是完整 App 分流。 | [获取地址](services/fliggy.md#规则地址) · [查看规则](ruleset/Fliggy.yaml) |
 | [同程旅行 / Tongcheng Travel](services/tongcheng-travel.md) | 仅 m.ly.com 的移动旅行网页及 App 导流入口，不代表完整 App 流量。 | [获取地址](services/tongcheng-travel.md#规则地址) · [查看规则](ruleset/TongchengTravel.yaml) |
+| [去哪儿旅行 / Qunar](services/qunar.md) | 仅 www.qunar.com：去哪儿公开门户和同主机平台说明，不代表完整 App 流量。 | [获取地址](services/qunar.md#规则地址) · [查看规则](ruleset/Qunar.yaml) |
+| [航旅纵横 / Umetrip](services/umetrip.md) | 仅 www.umetrip.com：航旅纵横 App Store 所列隐私声明及同主机导航入口，不代表完整 App 流量。 | [获取地址](services/umetrip.md#规则地址) · [查看规则](ruleset/Umetrip.yaml) |
+| [T3 出行 / T3 Go](services/t3-go.md) | 仅 www.t3go.cn：T3 出行官网与同主机乘客、企业和司机介绍，不代表完整 App 流量。 | [获取地址](services/t3-go.md#规则地址) · [查看规则](ruleset/T3Go.yaml) |
+| [哈啰 / HelloBike](services/hellobike.md) | 仅 hellobike.com：哈啰官网及同主机的 App 和集团业务介绍，不代表完整 App 流量。 | [获取地址](services/hellobike.md#规则地址) · [查看规则](ruleset/HelloBike.yaml) |
+| [嘀嗒出行 / Dida Chuxing](services/dida-chuxing.md) | 仅 www.didachuxing.com：嘀嗒出行官网和同主机的公开介绍，不代表完整 App 流量。 | [获取地址](services/dida-chuxing.md#规则地址) · [查看规则](ruleset/DidaChuxing.yaml) |
 
 ### 社交
 
@@ -106,6 +116,11 @@
 | [微信 / WeChat](services/wechat.md) | 仅 weixin.qq.com 一个已核实的官方公开入口。 | [获取地址](services/wechat.md#规则地址) · [查看规则](ruleset/WeChat.yaml) |
 | [微博 / Weibo](services/weibo.md) | 仅 weibo.com 与 www.weibo.com 两个精确公开入口主机。 | [获取地址](services/weibo.md#规则地址) · [查看规则](ruleset/Weibo.yaml) |
 | [腾讯 QQ / Tencent QQ](services/tencent-qq.md) | 仅 im.qq.com 一个精确公开入口主机，不是完整 QQ 客户端分流。 | [获取地址](services/tencent-qq.md#规则地址) · [查看规则](ruleset/TencentQQ.yaml) |
+| [虎扑 / Hupu](services/hupu.md) | 仅 www.hupu.com：虎扑公开门户和同主机协议，不代表完整 App 流量。 | [获取地址](services/hupu.md#规则地址) · [查看规则](ruleset/Hupu.yaml) |
+| [百度贴吧 / Baidu Tieba](services/baidu-tieba.md) | 仅 tieba.baidu.com：百度贴吧的开发者网站和同主机客户端协议入口，不代表完整 App 流量。 | [获取地址](services/baidu-tieba.md#规则地址) · [查看规则](ruleset/BaiduTieba.yaml) |
+| [网易 LOFTER / NetEase LOFTER](services/lofter.md) | 仅 www.lofter.com：网易 LOFTER 官网、同主机登录入口和公开政策，不代表完整 App 流量。 | [获取地址](services/lofter.md#规则地址) · [查看规则](ruleset/LOFTER.yaml) |
+| [脉脉 / Maimai](services/maimai.md) | 仅 maimai.cn：脉脉官网及其同主机公开入口，不代表完整 App 流量。 | [获取地址](services/maimai.md#规则地址) · [查看规则](ruleset/Maimai.yaml) |
+| [Soul / Soul App](services/soul.md) | 仅 www.soulapp.cn：Soul 官网及其同主机公开介绍，不代表完整 App 流量。 | [获取地址](services/soul.md#规则地址) · [查看规则](ruleset/Soul.yaml) |
 
 ### 生活服务
 
@@ -125,6 +140,15 @@
 | [中国联通 / China Unicom](services/china-unicom.md) | 仅 wap.10010.com：中国联通移动营业厅及客户端入口，不代表完整 App 流量。 | [获取地址](services/china-unicom.md#规则地址) · [查看规则](ruleset/ChinaUnicom.yaml) |
 | [网上国网 / State Grid Online](services/state-grid-online.md) | 仅 www.95598.cn：网上国网关联的 95598 公开门户，不代表完整 App 流量。 | [获取地址](services/state-grid-online.md#规则地址) · [查看规则](ruleset/StateGridOnline.yaml) |
 | [懂车帝 / Dongchedi](services/dongchedi.md) | 仅 www.dongchedi.com：懂车帝官网、汽车资讯和 App 下载介绍，不代表完整 App 流量。 | [获取地址](services/dongchedi.md#规则地址) · [查看规则](ruleset/Dongchedi.yaml) |
+| [七猫免费小说 / Qimao](services/qimao.md) | 仅 xiaoshuo.wtzw.com：七猫免费小说的官方 App 介绍及同主机协议入口，不代表完整 App 流量。 | [获取地址](services/qimao.md#规则地址) · [查看规则](ruleset/Qimao.yaml) |
+| [腾讯新闻 / Tencent News](services/tencent-news.md) | 仅 news.qq.com：腾讯新闻公开门户和同主机客户端下载入口，不代表完整 App 流量。 | [获取地址](services/tencent-news.md#规则地址) · [查看规则](ruleset/TencentNews.yaml) |
+| [星巴克中国 / Starbucks China](services/starbucks-china.md) | 仅 www.starbucks.com.cn：星巴克中国官网、移动应用入口和同主机页面，不代表完整 App 流量。 | [获取地址](services/starbucks-china.md#规则地址) · [查看规则](ruleset/StarbucksChina.yaml) |
+| [大麦 / Damai](services/damai.md) | 仅 www.damai.cn：大麦官网和同主机公开页面，不代表完整 App 流量。 | [获取地址](services/damai.md#规则地址) · [查看规则](ruleset/Damai.yaml) |
+| [下厨房 / Xiachufang](services/xiachufang.md) | 仅 www.xiachufang.com：下厨房官网、菜谱网页和同主机隐私政策入口，不代表完整 App 流量。 | [获取地址](services/xiachufang.md#规则地址) · [查看规则](ruleset/Xiachufang.yaml) |
+| [懂球帝 / Dongqiudi](services/dongqiudi.md) | 仅 pc.dongqiudi.com：懂球帝 PC 体育内容网页和客户端介绍，不代表完整 App 流量。 | [获取地址](services/dongqiudi.md#规则地址) · [查看规则](ruleset/Dongqiudi.yaml) |
+| [快递100 / Kuaidi100](services/kuaidi100.md) | 仅 www.kuaidi100.com：快递100消费者 App 对应的电脑官网，不代表完整 App 流量。 | [获取地址](services/kuaidi100.md#规则地址) · [查看规则](ruleset/Kuaidi100.yaml) |
+| [智联招聘 / Zhaopin](services/zhaopin.md) | 仅 www.zhaopin.com：智联招聘官网和同主机 App 介绍，不代表完整 App 流量。 | [获取地址](services/zhaopin.md#规则地址) · [查看规则](ruleset/Zhaopin.yaml) |
+| [中国电信 / China Telecom](services/china-telecom.md) | 仅 www.189.cn：中国电信网上营业厅的公开入口，不代表完整 App 流量。 | [获取地址](services/china-telecom.md#规则地址) · [查看规则](ruleset/ChinaTelecom.yaml) |
 | [贝壳找房 / Beike](services/beike.md) | 仅 www.ke.com：贝壳官网与 App 下载介绍，不代表完整 App 流量。 | [获取地址](services/beike.md#规则地址) · [查看规则](ruleset/Beike.yaml) |
 
 ### 支付与其他
@@ -137,6 +161,8 @@
 | [Stripe](services/stripe.md) | 含 stripe 关键词的网络请求。 | [获取地址](services/stripe.md#规则地址) · [查看规则](ruleset/Stripe_No_Resolve.yaml) |
 | [加密资产服务](services/crypto.md) | 上游加密资产服务集合。 | [获取地址](services/crypto.md#规则地址) · [查看规则](ruleset/Crypto_No_Resolve.yaml) |
 | [加密资产网页补充](services/crypto-web.md) | 本地维护的加密资产网页补充。 | [获取地址](services/crypto-web.md#规则地址) · [查看规则](ruleset/Crypto.yaml) |
+| [东方财富 / East Money](services/eastmoney.md) | 仅 www.eastmoney.com：东方财富网门户及同主机公开内容，不代表完整 App 流量。 | [获取地址](services/eastmoney.md#规则地址) · [查看规则](ruleset/EastMoney.yaml) |
+| [雪球 / Xueqiu](services/xueqiu.md) | 仅 www.xueqiu.com：雪球官网主机上的公开入口，不代表完整 App 流量。 | [获取地址](services/xueqiu.md#规则地址) · [查看规则](ruleset/Xueqiu.yaml) |
 
 ### 办公
 
@@ -158,12 +184,23 @@
 | [美图秀秀 / Meitu Xiuxiu](services/meitu-xiuxiu.md) | 仅 xiuxiu.meitu.com、www.meituxiuxiu.com 的精确公开入口，不是完整 App 分流。 | [获取地址](services/meitu-xiuxiu.md#规则地址) · [查看规则](ruleset/MeituXiuXiu.yaml) |
 | [搜狗输入法手机版 / Sogou Mobile IME](services/sogou-mobile-ime.md) | 仅 shouji.sogou.com 的手机产品官网、下载介绍与帮助入口，不代表完整 App 流量。 | [获取地址](services/sogou-mobile-ime.md#规则地址) · [查看规则](ruleset/SogouMobileIME.yaml) |
 | [网易有道词典 / Youdao Dictionary](services/youdao-dictionary.md) | 仅 dict.youdao.com 的网易有道同主机的公开词典、查词与网页翻译入口，不代表完整 App 流量。 | [获取地址](services/youdao-dictionary.md#规则地址) · [查看规则](ruleset/YoudaoDictionary.yaml) |
+| [爱企查 / Aiqicha](services/aiqicha.md) | 仅 aiqicha.baidu.com：爱企查官网、同主机交易和公开政策入口，不代表完整 App 流量。 | [获取地址](services/aiqicha.md#规则地址) · [查看规则](ruleset/Aiqicha.yaml) |
+| [墨迹天气 / Moji Weather](services/moji-weather.md) | 仅 www.moji.com：墨迹官网和同主机 App 介绍页，不代表完整 App 流量。 | [获取地址](services/moji-weather.md#规则地址) · [查看规则](ruleset/MojiWeather.yaml) |
+| [百度文库 / Baidu Wenku](services/baidu-wenku.md) | 仅 wenku.baidu.com：百度文库官网和同主机文档、AI 等公开入口，不代表完整 App 流量。 | [获取地址](services/baidu-wenku.md#规则地址) · [查看规则](ruleset/BaiduWenku.yaml) |
+| [QQ 浏览器 / QQ Browser](services/qq-browser.md) | 仅 browser.qq.com：QQ 浏览器官网及手机版、桌面版公开介绍，不代表完整 App 流量。 | [获取地址](services/qq-browser.md#规则地址) · [查看规则](ruleset/QQBrowser.yaml) |
+| [迅雷 / Xunlei](services/xunlei.md) | 仅 www.xunlei.com：迅雷官网及同主机的公开产品介绍，不代表完整 App 流量。 | [获取地址](services/xunlei.md#规则地址) · [查看规则](ruleset/Xunlei.yaml) |
+| [讯飞输入法 / iFlytek IME](services/iflytek-ime.md) | 仅 srf.xunfei.cn：讯飞输入法官网及同主机的手机版介绍，不代表完整 App 流量。 | [获取地址](services/iflytek-ime.md#规则地址) · [查看规则](ruleset/IflytekIME.yaml) |
+| [腾讯微云 / Tencent Weiyun](services/weiyun.md) | 仅 www.weiyun.com：腾讯微云官网及同主机的公开帮助与协议，不代表完整 App 流量。 | [获取地址](services/weiyun.md#规则地址) · [查看规则](ruleset/Weiyun.yaml) |
+| [UC 浏览器 / UC Browser](services/uc-browser.md) | 仅 www.uc.cn：UC 浏览器官网及同主机的产品介绍，不代表完整 App 流量。 | [获取地址](services/uc-browser.md#规则地址) · [查看规则](ruleset/UCBrowser.yaml) |
 
 ### 教育
 
 | 服务 | 作用 | 获取 |
 | --- | --- | --- |
 | [中国大学 MOOC / China University MOOC](services/china-university-mooc.md) | 仅 www.icourse163.org：中国大学 MOOC 官网，不代表完整 App 流量。 | [获取地址](services/china-university-mooc.md#规则地址) · [查看规则](ruleset/ChinaUniversityMOOC.yaml) |
+| [得到 / Dedao](services/dedao.md) | 仅 www.dedao.cn：得到官网和同主机学习圈协议入口，不代表完整 App 流量。 | [获取地址](services/dedao.md#规则地址) · [查看规则](ruleset/Dedao.yaml) |
+| [作业帮 / Zuoyebang](services/zuoyebang.md) | 仅 www.zybang.com：作业帮官网的 App 介绍和同主机产品页面，不代表完整 App 流量。 | [获取地址](services/zuoyebang.md#规则地址) · [查看规则](ruleset/Zuoyebang.yaml) |
+| [百词斩 / Baicizhan](services/baicizhan.md) | 仅 www.baicizhan.com：百词斩官网和同主机产品介绍，不代表完整 App 流量。 | [获取地址](services/baicizhan.md#规则地址) · [查看规则](ruleset/Baicizhan.yaml) |
 
 ### 安全与基础
 

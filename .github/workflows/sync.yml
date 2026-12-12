@@ -40,5 +40,6 @@ jobs:
             config/rule-providers.local.yaml \
             config/rule-providers.remote.yaml \
             services catalog/index.json catalog/assets.lock.json README.md
+          python3 scripts/public_check.py
           git commit -m "chore: sync upstream rulesets"
           git push
