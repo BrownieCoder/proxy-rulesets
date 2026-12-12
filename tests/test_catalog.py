@@ -89,6 +89,12 @@ class ServiceCatalog(unittest.TestCase):
                 with self.subTest(indent=indent, quote=quote):
                     self.assertEqual(gen.read_rules(text), yaml.safe_load(text)['payload'])
 
+    def test_caller_cannot_mutate_cached_provider_rules(self):
+        source = 'payload:\n  - DOMAIN,example.org\n'
+        parsed = gen.read_rules(source)
+        parsed.append('DOMAIN,example.net')
+        self.assertEqual(gen.read_rules(source), ['DOMAIN,example.org'])
+
     def test_plain_trailing_colon_is_mapping_but_quoted_colon_is_a_string(self):
         for kind in ('DOMAIN-KEYWORD', 'PROCESS-NAME'):
             rule = kind + ',example:'

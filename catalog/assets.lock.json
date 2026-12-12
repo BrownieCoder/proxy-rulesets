@@ -455,6 +455,186 @@
       "rulesSha256": "fc0c9e979a1c0dffe368db42192e054607bb40cc01e368ca5b01724cc366a386",
       "ruleCount": 1
     },
+    "ruleset/Qunar.yaml": {
+      "sha256": "1ed85ff2e49cd951a0749ae7a0b94c89a7d88abd2bd6319cbbc6dc08440b325c",
+      "rulesSha256": "82afb49c4339ff9b771fe696617dc7498324c0bbd74968caf83231d2e30b9e1b",
+      "ruleCount": 1
+    },
+    "ruleset/Qimao.yaml": {
+      "sha256": "9dbc4cf7101d09be13a0f122e80252be3747d71512dd31d1299cba9ce125c53e",
+      "rulesSha256": "6c9968e6f2d28fc5290bbde4105d3bc758af7d752dc1fd4972a6c2951b5009bb",
+      "ruleCount": 1
+    },
+    "ruleset/Hupu.yaml": {
+      "sha256": "b52fe1936f491028a69de4f2c7a442ceba9f06b6d2c4304c2c251dfa10c0527b",
+      "rulesSha256": "ecb264d301c96c44a480c51345d4d53492957805c427cc01d79a9138866e5027",
+      "ruleCount": 1
+    },
+    "ruleset/TencentYuanbao.yaml": {
+      "sha256": "09015c9f54e7a12fc9152ed07d8fe2c47900f60632865623f9eb9fddbed6ae18",
+      "rulesSha256": "ac5e2bfd21f2970c6a9bb8a36b470d3d01dd7a0a983cf442d91f16192eeb9d41",
+      "ruleCount": 1
+    },
+    "ruleset/Doubao.yaml": {
+      "sha256": "35725447ca3cb3a15f1c62d8403e89cfe2ed463116ea64255d25e3ec9d625958",
+      "rulesSha256": "1aebbce08d6023ac4f09b221072a2187bfba37d5baf38c775d27d5e46ba8ce51",
+      "ruleCount": 1
+    },
+    "ruleset/TencentNews.yaml": {
+      "sha256": "f9bcec37926a4e3dbfb2a7cc33f6b86c2e05d466217d442658a476e61ae65cfe",
+      "rulesSha256": "47ada828fd91577fa7400700769f1fc61958155abcf818b9b8ba922d5504fed7",
+      "ruleCount": 1
+    },
+    "ruleset/Umetrip.yaml": {
+      "sha256": "596a985cdc9b666d493e125de6a8e41bd0f39cde189cda61f67db5bc7895dd04",
+      "rulesSha256": "79a2e46147d289162e0c26748803f0542482e77a67e8499d9a2492e1e45f89a2",
+      "ruleCount": 1
+    },
+    "ruleset/StarbucksChina.yaml": {
+      "sha256": "dad938d583153b60e16b6a937218e9b7be69ca2724e1c69cc67b428d7672a347",
+      "rulesSha256": "926ee91b689f8468b8d97b5c1ed82e4dfe37c5815d7be6255c7bab9ba226b189",
+      "ruleCount": 1
+    },
+    "ruleset/BaiduTieba.yaml": {
+      "sha256": "87e02e0a6dcfa76e92d742b993aded47fdf6931ddb5a1b12886705a766ebf007",
+      "rulesSha256": "36e42e55eb51d04bc12cdfe0fb2e82675c2f556300f4c57407a5ae66133e9d96",
+      "ruleCount": 1
+    },
+    "ruleset/Dedao.yaml": {
+      "sha256": "2d9b44acb86319b08e5146dfb22e6305c6ac999a9649d574f8bb0303c77c47bc",
+      "rulesSha256": "370c803d9b9a8b4038f1f0319ffac1b9c2094ac3d88faadec0032bbec6392415",
+      "ruleCount": 1
+    },
+    "ruleset/Damai.yaml": {
+      "sha256": "c014ab40b628aa2b7957121c593d8e52c5e6d45f05308a4f03ae9ad6fced9c48",
+      "rulesSha256": "ccfa8f13bf578ee8ef7821a9be05d221ed0c6b2807d463077ff7c612a39362ca",
+      "ruleCount": 1
+    },
+    "ruleset/Aiqicha.yaml": {
+      "sha256": "79caa5b2560cc34573b4f6cb48403ce68d5589d75c2ce4e465b1cb6a06af3183",
+      "rulesSha256": "77687a57f81b77acd94c76e6d1aca4c42a0e09123771f4e08c935fb75b743ae3",
+      "ruleCount": 1
+    },
+    "ruleset/Xiachufang.yaml": {
+      "sha256": "1ee6e0e9cf5471f2ffac14da4602faa72eff6d136866e448412cd9a52d340d5b",
+      "rulesSha256": "fa696dc95f35e6b610e2b4a55457e7eef91572883bc06f14c4f2dddef0d44612",
+      "ruleCount": 1
+    },
+    "ruleset/MojiWeather.yaml": {
+      "sha256": "b7e251c00f7beea50ef12ab02201004b12e28e8ad197d76daba2c05a2b2b698a",
+      "rulesSha256": "0035ff824ee58e0b78a24d9b2cea10a29dc1dd0cf5ce5e4bbe44ae787b01d222",
+      "ruleCount": 1
+    },
+    "ruleset/Dongqiudi.yaml": {
+      "sha256": "8c701a4384e7191a773c7a88329b789dd61e0c0836fa19ad178fa034b80ad8d1",
+      "rulesSha256": "fe0510e99154940aaa18a06e6fb46dbf741ceedee9412951335e60ab965c9016",
+      "ruleCount": 1
+    },
+    "ruleset/Kuaikan.yaml": {
+      "sha256": "912b48c2e2943d59e455c48e7ea5538158575eaa9e5f94cfcd910bcf99c19db3",
+      "rulesSha256": "1921c792cc219ddced681e16fea676f816b66588a8567034cb29931ed190ec6a",
+      "ruleCount": 1
+    },
+    "ruleset/T3Go.yaml": {
+      "sha256": "b7c709119890b520cce6cb1e064df04c049a09319f2e17e606cdf0615d7d5dc8",
+      "rulesSha256": "6da0321a397badc93e49f82417fcf68bb69e7bcaec68f3820bf74ceb18aa5714",
+      "ruleCount": 1
+    },
+    "ruleset/LOFTER.yaml": {
+      "sha256": "7dcb27d4b48345f209198953a3c17443ca5b9f97ee0578aa5fe2742b30eb642e",
+      "rulesSha256": "050744236430029a3fe570563a35865d0e7bd89bdd44d1ed1bb1675592002c3b",
+      "ruleCount": 1
+    },
+    "ruleset/BaiduWenku.yaml": {
+      "sha256": "f5fc121b4e83c00968e189aa90ee169ae09bfbdf0aae8cbefc2380818b187ef2",
+      "rulesSha256": "2a62eaccd7dd18b9be4e99f0afc472edf14ef86b79492974e132ebfb898a78de",
+      "ruleCount": 1
+    },
+    "ruleset/QQBrowser.yaml": {
+      "sha256": "b10a987a71506596e4ba6ce496c52d29205c84cc7ef8005e343c9cc328ca0889",
+      "rulesSha256": "92ddbb575dcf4104975be28a4ebb98ad6e81a0d0ed0e0eb9ab5efb545789eee6",
+      "ruleCount": 1
+    },
+    "ruleset/Maimai.yaml": {
+      "sha256": "76fd414030777ad9cec2b5c45fc4e5aaad33e1af44d3b647222daa286a7bc502",
+      "rulesSha256": "836018586ced216571ff9455be1dc058dc42fc46d8fa17364b8ee214220003eb",
+      "ruleCount": 1
+    },
+    "ruleset/Soul.yaml": {
+      "sha256": "f102858a742b7fc82399be8c9efa54ce09db765a10f19c0e46cc38d632a1850b",
+      "rulesSha256": "d502ddb2fabe13a1fe116427202392798491d6213a59763af288e8e25e78bb18",
+      "ruleCount": 1
+    },
+    "ruleset/Kuaidi100.yaml": {
+      "sha256": "801003c78c4195a46cd157b2539eb7390f7b2b7f98f8ba04ab936493d36cbc4d",
+      "rulesSha256": "f7627f7f3c5ae246fb5df1ea5242ef580219a0e7c02fa7f5707f31e582700a7b",
+      "ruleCount": 1
+    },
+    "ruleset/Zuoyebang.yaml": {
+      "sha256": "0f9740ccaea636ca0fa541ffaf05fcdf0e90fb3eb9656744a91e3a78346932d5",
+      "rulesSha256": "bfe269952fc31d1753b9575cfab79b2e5e5ca490e14824d5614dac6e8d77ddd3",
+      "ruleCount": 1
+    },
+    "ruleset/HelloBike.yaml": {
+      "sha256": "ce83f18b0f37f17b5663604599f4fbb955a8abdddad3bf7ff7952a5e6ca31ac8",
+      "rulesSha256": "837e1c2a761b1e5b6250430a02c04f204483cb3137ca84fceb5f54b15727ead1",
+      "ruleCount": 1
+    },
+    "ruleset/Baicizhan.yaml": {
+      "sha256": "f2f4205bf3215f4e1f91d50cedaddaa893a7b399801f40e4297737f70c57ca87",
+      "rulesSha256": "4ee2e26fd70dad18e2300ce30d8b0d45b57b736d224deada754737d62fa9bfc1",
+      "ruleCount": 1
+    },
+    "ruleset/Zhaopin.yaml": {
+      "sha256": "ee00282ca32f472d588af6f235fe319fde7591a65af9a8126f070c071cc6d15a",
+      "rulesSha256": "6a5a536af2f0063dda48bd54e9bd3e81de1e77a07b872bd97154cd88e062de83",
+      "ruleCount": 1
+    },
+    "ruleset/EastMoney.yaml": {
+      "sha256": "e19091bda08ba39a86c0b7e7bb0cd83e4013162c847c3fc35b6042acb6206b97",
+      "rulesSha256": "a82e8796ecfd8464ab97105550b598caba858717522b071077bde6a278c0ed8c",
+      "ruleCount": 1
+    },
+    "ruleset/Xunlei.yaml": {
+      "sha256": "54cde3b0651a96edc384483f0a75fdc909a9593217d9827263e9cbaebea762a7",
+      "rulesSha256": "6936688dd0c29e10a4baddc6751107fe101ad211379bad990307f0c1fdc9b381",
+      "ruleCount": 1
+    },
+    "ruleset/IflytekIME.yaml": {
+      "sha256": "6fc8703db9c64248e79c8352bafb953e49c570014e859600ed1c0a084ccf7a90",
+      "rulesSha256": "97eb9af515323307c90d89fa0ec8e8c848c751b6706177df93910f7081c44bf1",
+      "ruleCount": 1
+    },
+    "ruleset/AcFun.yaml": {
+      "sha256": "8b201bec509bf1e8192e95c15f27610c7f43a3fa3c4d5adc41d98033d3de3bd3",
+      "rulesSha256": "ce05f48673b424fab26bb193887385f3c4c87f21f2b08481967ff1bced584b55",
+      "ruleCount": 1
+    },
+    "ruleset/Weiyun.yaml": {
+      "sha256": "2900a4b6637febbfaf0136f74ea01961c81b2b4c8a9711604f983db5acc2e275",
+      "rulesSha256": "279ca3c4e2726d17e5d1c3db3849c1a05729af5b85c7843ea891981336ecb42e",
+      "ruleCount": 1
+    },
+    "ruleset/DidaChuxing.yaml": {
+      "sha256": "67d1ecaae7cc53b086c449ed8e87aa614c403f6403c5ace5cc40aecec02c6e18",
+      "rulesSha256": "fcc38aa4e75b970bf874cd9bf577d1b23aa6deea40e9580ce1e2defa9d75c1b4",
+      "ruleCount": 1
+    },
+    "ruleset/QidianReading.yaml": {
+      "sha256": "5e46e2f0623fc04f0e350d178a93767312d2afde23888825b62aa7a048dbe2db",
+      "rulesSha256": "23d663a41a45e979602236bd01dc587ad07373c4926d85d56d937a0a6ec9fb50",
+      "ruleCount": 1
+    },
+    "ruleset/UCBrowser.yaml": {
+      "sha256": "0ac7a4de98151c5fd66eb4a5534c9cf5128aba34569d412c16b42a50b2f925ac",
+      "rulesSha256": "121acd72d7ae372c5bf677210860df5e29584d445948366f11c1c50bcbc1faf2",
+      "ruleCount": 1
+    },
+    "ruleset/Xueqiu.yaml": {
+      "sha256": "a0b61ded9246831be6fd53476231ee1bfc3c3741c7e5f6f4a4b646b955cd99c0",
+      "rulesSha256": "c56da83f5e7b904f4884cfbf4871a388e7bc574db810292297c9bb2d29759f38",
+      "ruleCount": 1
+    },
     "ruleset/ChinaTelecom.yaml": {
       "sha256": "ef0e50971126993b694de8fcf7472caa70ba0595c145d3b4f0804228168ace61",
       "rulesSha256": "cad2ff304126d9e226038c2cb9f002ca2ff7a06d1d3f0dd65f18006c5b0f6b5f",
@@ -481,10 +661,10 @@
       "ruleCount": 142
     }
   },
-  "readmeCatalogSha256": "d807f5a239dfef816072152bb33a3bb04920b96429c483819632e3d39f87fd43",
+  "readmeCatalogSha256": "b5a7fbd137e207046b1aaa07650f969e622e38f2dfabf731be938365d8afd01b",
   "artifacts": {
-    "config/rule-providers.local.yaml": "94efee50812a6b99ca89f67c4f79b027df191f41b15408b3408427bcbfada09c",
-    "config/rule-providers.remote.yaml": "4ff74961a61b882c3c681279989f3353b24e2e01f0779a7c9f3fd93097df1a46",
+    "config/rule-providers.local.yaml": "9e624c78144d06254dbce716377f147425a1e140c02720a34eea9e28ebce5990",
+    "config/rule-providers.remote.yaml": "e488f6f4db5ff7cdb749b4394e2b6bff95b695f303b902979237aa8e94c1d4c9",
     "services/siri-ai.md": "ce89c6c56fc80f0be2fbc42f4958f4350878118d2bd776178472411296e03f51",
     "services/openai.md": "8fdd689c9dd39faa2b2c666c2323c81ab711a8186b4441417d8a424f3e52f59f",
     "services/claude.md": "a09a8ef15d9028416b219c549bce86557eed0eaa2edf1d4e8679766306a46867",
@@ -576,11 +756,47 @@
     "services/china-university-mooc.md": "4f78b126e4af22d231bfa4877e45a32296b3eb7bd2f4f744c4e12c83db01769a",
     "services/dongchedi.md": "c43777882791bed40417834c37b2f0ee0f0a63f9d12a8064d7fba97b484acfc7",
     "services/yangshipin.md": "58543b65c83b05d2dd52f99da770a12971d781c459f42b1a347b6f66eeab8c9c",
+    "services/qunar.md": "b6a2a23617dcdbadb32dc236938a9bc7a82f75514a2ad52f3a2142ce15a97f4e",
+    "services/qimao.md": "2807c66a4de84b67bf701811e5f1e8089f04af998486e49e3e4391b46766b9ba",
+    "services/hupu.md": "c4741a960eac893fbbdcecdbd8d888422e985b65c13f7dc12db0f18fe51cb047",
+    "services/tencent-yuanbao.md": "7058787f37e5bde175c21bd9b5fccaedb9617401e9c865234d1b41730d6226d8",
+    "services/doubao.md": "581f050a7bdc3317b742010dc692fbab1ea95a8be96ee7cc118cdbac66540d94",
+    "services/tencent-news.md": "25b8071145a56843d2c8077c8bb147191331abefd7b1d6291710366a5ad39e3f",
+    "services/umetrip.md": "6bb2564ef37b61785a7c188803bacf1544b425c99d9081b2824ecffd5fab46e8",
+    "services/starbucks-china.md": "b0755a4b764c5fa539d2b727ac5bac80e29cb83b6562beb1fec503f23d919539",
+    "services/baidu-tieba.md": "b24a67abc21e3b0dffd6ed094da65da2f20cd1bc9850b0cfeb5076f709fecf10",
+    "services/dedao.md": "8ddc1d301c68682b4d18e9ad1b6ac3cee3af5d72e9d34d8a78489673c6a927c4",
+    "services/damai.md": "f509f100c56aa85b16c60e2918552731f5fc7864846c28dbfc3e13b6239f479b",
+    "services/aiqicha.md": "432f0677a64b456f62b537403f19f672e4cee4c9c53395a26dc8fa90c6016ddb",
+    "services/xiachufang.md": "fd9e4b442b848bb3bae01423a8a7f1e867a90d1c8d456ec031c134e7db0adadf",
+    "services/moji-weather.md": "555ae97c4efbe7ab35925bb5d6d9860ad0f41ff8d9eb4052bcb8cc2a52957024",
+    "services/dongqiudi.md": "581fc7a43a1bca19956e60aba975842328ac3088f8f0b34c3e527cbd314a2ac1",
+    "services/kuaikan.md": "451a9fb100d1402a6fc8cab26bc156c0b53e56bfcc0621d1001a271492634f96",
+    "services/t3-go.md": "788364fe987903a9df44dfde2ef047a53e9a7c3b670684c15529556627d4a3ff",
+    "services/lofter.md": "df1f045b9092fa76d78da4b2972e8f8e423d051fd4e5b187ed73660381801588",
+    "services/baidu-wenku.md": "5fa7d99f5a910aa2aa75734dcbedf72c730f03e5d1c3569d82e28ffcd046ddf5",
+    "services/qq-browser.md": "f89ffd83c0459b0c60b4921f566dc5a6b9d827e3edf8f36240ca6daa369cc4b6",
+    "services/maimai.md": "29ef8ed2fe584dfc297fd236170acaacd05ac6fdd055b1fa36bf598ab0de4f9f",
+    "services/soul.md": "085abd3dcdd20bbd1eda7a7c8672c5a3679e6bb7e2f79c1cc442f78a34627269",
+    "services/kuaidi100.md": "bb6daaef80c9acec5744df238f527697b2ca5d2536e7d1aa1a862113bf8b6d5d",
+    "services/zuoyebang.md": "9370dcdb8c7780ec13fba7519343a9e62db1f90efeacec34cf322e101a0bb812",
+    "services/hellobike.md": "46052da5ece204d0370edaee501f87af9feb8e87b47fd0b42a04914d4163a041",
+    "services/baicizhan.md": "6c201bd636f54da191e24ad419724c64374b64294b923161ca4ccc254934e6bc",
+    "services/zhaopin.md": "328f9856f6d11e53eea293aa1c5add298ffef1da81dafe5e49a0bf7eb12831e9",
+    "services/eastmoney.md": "65e86d5daba021dcdc8c24af921bc0a43c3fe44e0e8456fc0b1ec3feb5b73c3b",
+    "services/xunlei.md": "6f8ec3a52e77e450d79f194ac09ece6a36d6c09bdbbdaaad82f04eaa5fc431e1",
+    "services/iflytek-ime.md": "7dea9fcc84594bfb85124cd8c32878ba2d750beaafe5d81139e64977977c0295",
+    "services/acfun.md": "9efd3462cb0b1519ff01d8c97ce9e20148c2bc9b07a441119e76383f0af13149",
+    "services/weiyun.md": "f0ade680ac02cd930e1115166d5501cbaefa1f00fb5ad589a771eee91343fb90",
+    "services/dida-chuxing.md": "5bd4ec4593c6b1f3797f946381cfa37ef290effb600102e383913c049179418c",
+    "services/qidian-reading.md": "411045eb9fcb3b6db3daadac74431ca721f5e25f7a4e097b32ed1226337ce2b0",
+    "services/uc-browser.md": "a46065c199f29bf7d9610eea9116fd1989d72e45c92e334867053f77045f6c11",
+    "services/xueqiu.md": "91fd85203556040e34e3b8b03152b947d5612c4da9f0ddee6d5156958f60e858",
     "services/china-telecom.md": "4550b59e2bd18367e233a639f41821ea4474903d0cfb010288d78c7e51d44c72",
     "services/privacy.md": "677ec7910c10d5cb900992d78ba004f672d8f9479589da491ac8f8c7ad266d39",
     "services/hijacking.md": "294b35a9c87f5cc35f823b0e27f7a9d6b630ce89de2dd700c87f06fdc94a2c6b",
     "services/china-max.md": "6643add76f147982fc7eeb99de07c76ed94db354f765715c02ad8f8e099ecf9d",
     "services/lan.md": "d1f6618a4aff08dcbe661249968b8cc0468049a6dd378868570632dbcbb73653",
-    "catalog/index.json": "19fa147084a657ad838b64e323f99326300a47c16a17c71c206f7cff9ef37cfb"
+    "catalog/index.json": "670f00183f354b5552a2b7cf2b7a1a2263bd4dbdc979007944605625ff424cf4"
   }
 }

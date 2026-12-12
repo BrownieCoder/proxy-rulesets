@@ -234,6 +234,32 @@ class PolicyGroupConsumers(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, 'undefined groups'):
             validate.parse_policy_groups(self.root)
 
+    def test_mihomo_runtime_fields_reject_missing_unknown_and_removed_group_types(self):
+        for declaration in ('', '    type: selcet\n', '    type: relay\n'):
+            with self.subTest(declaration=declaration):
+                text = SIMPLE.replace('    type: select\n', declaration)
+                self.path.write_text(text, encoding='utf-8')
+                with self.assertRaisesRegex(ValueError, 'first.*supported Mihomo group type'):
+                    validate.validate_policy_group_runtime_fields(self.root)
+
+    def test_mihomo_runtime_fields_require_a_builtin_fallback(self):
+        for fallback in ('missing', 'first'):
+            with self.subTest(fallback=fallback):
+                self.path.write_text(SIMPLE + f'    empty-fallback: {fallback}\n', encoding='utf-8')
+                with self.assertRaisesRegex(ValueError, 'first.*empty-fallback.*built-in outbound'):
+                    validate.validate_policy_group_runtime_fields(self.root)
+        for fallback in ('REJECT', 'COMPATIBLE'):
+            with self.subTest(fallback=fallback):
+                self.path.write_text(SIMPLE + f'    empty-fallback: {fallback}\n', encoding='utf-8')
+                validate.validate_policy_group_runtime_fields(self.root)
+
+    def test_complete_tree_rejects_an_invalid_final_group_type(self):
+        valid = '  - name: "🧭 Final"\n    type: select\n'
+        invalid = valid.replace('type: select', 'type: selcet')
+        self.path.write_text(self.original.replace(valid, invalid), encoding='utf-8')
+        with self.assertRaisesRegex(ValueError, 'Final.*supported Mihomo group type'):
+            validate.validate_tree(self.root)
+
 
 if __name__ == '__main__':
     unittest.main()
