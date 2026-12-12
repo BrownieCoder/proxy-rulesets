@@ -5747,6 +5747,73 @@ def validate_xueqiu(root: Path = ROOT) -> None:
     )
 
 
+def validate_china_telecom(root: Path = ROOT) -> None:
+    from public_app import validate_public_app
+
+    parse_policy_groups(root)
+    validate_public_app(
+        root, provider="ChinaTelecom", target="📱 中国电信",
+        host="www.189.cn",
+        controls=(
+            "189.cn", "gd.189.cn", "m.gd.189.cn",
+            "sh.189.cn", "manyou.189.cn", "www.chinatelecom.com.cn",
+            "www.10086.cn", "www.10010.com", "www.95598.cn",
+            "chinatelecomtsdj.bestpay.com.cn",
+        ),
+    )
+
+
+def validate_beike(root: Path = ROOT) -> None:
+    from public_app import validate_public_app
+
+    parse_policy_groups(root)
+    validate_public_app(
+        root, provider="Beike", target="🏠 贝壳找房",
+        host="www.ke.com",
+        controls=(
+            "ke.com", "bj.ke.com", "sh.ke.com",
+            "m.ke.com", "wap.ke.com", "map.ke.com",
+            "ajax.api.ke.com", "file.ljcdn.com", "img.ljcdn.com",
+            "bkzhibo.com", "www.lianjia.com", "www.anjuke.com",
+            "www.fang.com",
+            "landingpage.ke.com", "marketing.ke.com",
+        ),
+    )
+
+
+def validate_smzdm(root: Path = ROOT) -> None:
+    from public_app import validate_public_app
+
+    parse_policy_groups(root)
+    validate_public_app(
+        root, provider="SMZDM", target="🏷️ 什么值得买",
+        host="www.smzdm.com",
+        controls=(
+            "smzdm.com", "post.smzdm.com", "zhiyou.smzdm.com",
+            "zhiyou.m.smzdm.com", "res.smzdm.com", "static.smzdm.com",
+            "qny.smzdm.com", "y.zdmimg.com", "e.smzdm.com",
+            "a.zdmimg.com", "shangjia.smzdm.com",
+        ),
+    )
+
+
+def validate_autohome(root: Path = ROOT) -> None:
+    from public_app import validate_public_app
+
+    parse_policy_groups(root)
+    validate_public_app(
+        root, provider="Autohome", target="🚗 汽车之家",
+        host="www.autohome.com.cn",
+        controls=(
+            "autohome.com.cn", "m.autohome.com.cn", "www.athmapp.com",
+            "account.autohome.com.cn", "comm.app.autohome.com.cn", "sou.api.autohome.com.cn",
+            "z.autoimg.cn", "al.autohome.com.cn", "live.autohome.com.cn",
+            "www.dongchedi.com", "www.yiche.com", "www.che168.com",
+            "club.autohome.com.cn", "v.autohome.com.cn",
+        ),
+    )
+
+
 def validate_lizhi_fm(root: Path = ROOT) -> None:
     from public_app import validate_public_app
 
@@ -5908,6 +5975,10 @@ def validate_tree(root: Path = ROOT) -> int:
     validate_qidian_reading(root)
     validate_uc_browser(root)
     validate_xueqiu(root)
+    validate_china_telecom(root)
+    validate_beike(root)
+    validate_smzdm(root)
+    validate_autohome(root)
     validate_lizhi_fm(root)
     validate_policy_group_runtime_fields(root)
     from generate_catalog import generate

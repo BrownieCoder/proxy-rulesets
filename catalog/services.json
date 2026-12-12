@@ -1143,6 +1143,42 @@
     "warning": "仅 `www.xueqiu.com` 的全部路径随组，包括商店隐私链接落到该主机上的请求。裸域起始请求、其他子域、另域图片和其他财经服务不随组。同主机与另域请求独立匹配；未验证账号、行情或交易功能，也未实测登录、开户、交易、下载或原生 App 流量。雪球官网不包含另域基金平台；`www.danjuanfunds.com`、`www.danjuanapp.com` 和 `danjuanfunds.com` 保留原路由。 规则按主机匹配，不按 URL 路径或进程匹配；跨主机请求分别匹配，可能使用不同出口。[官方依据与范围](../research/Xueqiu-routing.md)。"
   },
   {
+    "id": "china-telecom",
+    "provider": "ChinaTelecom",
+    "name": "中国电信 / China Telecom",
+    "category": "生活服务",
+    "description": "仅 www.189.cn：中国电信网上营业厅的公开入口，不代表完整 App 流量。",
+    "policyLabel": "公开入口：默认直连，可选代理",
+    "warning": "同主机的所有网页路径（含各省放在此主机上的专区和 App 商店列出的隐私页）均随组；另域的省级网厅、国际漫游服务、集团网站、认证、支付和原生接口不另纳入。未验证安装、登录、充值、订单或业务办理链路。 规则按主机匹配，不按 URL 路径或发起进程匹配；跳转到别的主机会按新主机重新匹配，不同主机可能走不同出口。[官方依据与范围](../research/ChinaTelecom-routing.md)。"
+  },
+  {
+    "id": "beike",
+    "provider": "Beike",
+    "name": "贝壳找房 / Beike",
+    "category": "生活服务",
+    "description": "仅 www.ke.com：贝壳官网与 App 下载介绍，不代表完整 App 流量。",
+    "policyLabel": "公开入口：默认直连，可选代理",
+    "warning": "同主机所有路径（含下载介绍和协议页）均随组。本轮官网根路径跳转到北京站；北京、上海等别域城市站、移动站、下载页的二维码或素材域不随组。未验证安装、登录、房源完整浏览、预约或交易链路。 规则按主机匹配，不按 URL 路径或发起进程匹配；跳转到别的主机会按新主机重新匹配，不同主机可能走不同出口。[官方依据与范围](../research/Beike-routing.md)。"
+  },
+  {
+    "id": "smzdm",
+    "provider": "SMZDM",
+    "name": "什么值得买 / SMZDM",
+    "category": "购物",
+    "description": "仅 www.smzdm.com：消费指南、好价和产品内容的官网入口，不代表完整 App 流量。",
+    "policyLabel": "公开入口：默认直连，可选代理",
+    "warning": "同主机所有路径均随组，包括官网的好价、内容及协议入口。独立的社区文章、用户主页、移动协议或隐私页、素材域、商业合作及外部电商不另纳入。未验证安装、登录、下单或支付链路。 规则按主机匹配，不按 URL 路径或发起进程匹配；跳转到别的主机会按新主机重新匹配，不同主机可能走不同出口。[官方依据与范围](../research/SMZDM-routing.md)。"
+  },
+  {
+    "id": "autohome",
+    "provider": "Autohome",
+    "name": "汽车之家 / Autohome",
+    "category": "生活服务",
+    "description": "仅 www.autohome.com.cn：汽车之家官网、汽车资讯和选车页面的公开入口，不代表完整 App 流量。",
+    "policyLabel": "公开入口：默认直连，可选代理",
+    "warning": "同主机所有路径（含选车、资讯、图库和 App 介绍入口）均随组。跳转后的 App 下载站、独立账号与隐私页、报价接口、论坛或直播的另域以及共享图片域不另纳入。未验证安装、登录、询价、经销商或交易链路。 规则按主机匹配，不按 URL 路径或发起进程匹配；跳转到别的主机会按新主机重新匹配，不同主机可能走不同出口。[官方依据与范围](../research/Autohome-routing.md)。"
+  },
+  {
     "id": "lizhi-fm",
     "provider": "LizhiFM",
     "name": "荔枝 / Lizhi FM",
