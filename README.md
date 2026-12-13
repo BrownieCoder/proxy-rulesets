@@ -72,6 +72,7 @@
 | [起点读书 / Qidian Reading](services/qidian-reading.md) | 仅 www.qidian.com：起点中文网官网公开入口，不代表完整 App 流量。 | [获取地址](services/qidian-reading.md#规则地址) · [查看规则](ruleset/QidianReading.yaml) |
 | [荔枝 / Lizhi FM](services/lizhi-fm.md) | 仅 www.lizhi.fm：荔枝官网及同主机的公开节目与平台页面；不代表完整 App 流量。 | [获取地址](services/lizhi-fm.md#规则地址) · [查看规则](ruleset/LizhiFM.yaml) |
 | [酷狗音乐 / KuGou Music](services/kugou-music.md) | 仅 www.kugou.com：酷狗音乐官网和同主机的公开入口；不代表完整 App 流量。 | [获取地址](services/kugou-music.md#规则地址) · [查看规则](ruleset/KugouMusic.yaml) |
+| [酷我音乐 / Kuwo Music](services/kuwo-music.md) | 仅 www.kuwo.cn：酷我音乐官网及同主机的公开产品页面，不代表完整 App 流量。 | [获取地址](services/kuwo-music.md#规则地址) · [查看规则](ruleset/KuwoMusic.yaml) |
 
 ### 购物
 
