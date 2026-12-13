@@ -556,3 +556,7 @@ rule-providers:
     type: file
     behavior: classical
     path: ./ruleset/KugouMusic.yaml
+  MiguMusic:
+    type: file
+    behavior: classical
+    path: ./ruleset/MiguMusic.yaml
