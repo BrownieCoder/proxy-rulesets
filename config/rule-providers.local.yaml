@@ -556,3 +556,7 @@ rule-providers:
     type: file
     behavior: classical
     path: ./ruleset/KugouMusic.yaml
+  WeSing:
+    type: file
+    behavior: classical
+    path: ./ruleset/WeSing.yaml

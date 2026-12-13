@@ -5880,6 +5880,20 @@ def validate_kugou_music(root: Path = ROOT) -> None:
     )
 
 
+def validate_wesing(root: Path = ROOT) -> None:
+    from public_app import validate_public_app
+
+    parse_policy_groups(root)
+    validate_public_app(
+        root, provider="WeSing", target="🎤 全民K歌",
+        host="kg.qq.com",
+        controls=(
+            "y.qq.com", "c.y.qq.com", "www.qq.com",
+            "zc.qq.com", "weixin.qq.com", "www.kugou.com",
+        ),
+    )
+
+
 def validate_tree(root: Path = ROOT) -> int:
     sources = json.loads((root / "sources.json").read_text(encoding="utf-8"))
     local_sources = json.loads((root / "local-rulesets.json").read_text(encoding="utf-8"))
@@ -6032,6 +6046,7 @@ def validate_tree(root: Path = ROOT) -> int:
     validate_heytea_go(root)
     validate_anjuke(root)
     validate_kugou_music(root)
+    validate_wesing(root)
     validate_policy_group_runtime_fields(root)
     from generate_catalog import generate
     generate(root)
