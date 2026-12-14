@@ -556,3 +556,7 @@ rule-providers:
     type: file
     behavior: classical
     path: ./ruleset/KugouMusic.yaml
+  Toutiao:
+    type: file
+    behavior: classical
+    path: ./ruleset/Toutiao.yaml
