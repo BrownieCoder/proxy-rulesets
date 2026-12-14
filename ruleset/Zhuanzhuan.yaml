@@ -1,0 +1,3 @@
+# 转转：仅公开入口的精确主机。
+payload:
+  - DOMAIN,www.zhuanzhuan.com

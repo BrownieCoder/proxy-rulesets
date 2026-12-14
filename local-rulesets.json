@@ -458,5 +458,9 @@
   "KugouMusic": {
     "path": "ruleset/KugouMusic.yaml",
     "behavior": "classical"
+  },
+  "Zhuanzhuan": {
+    "path": "ruleset/Zhuanzhuan.yaml",
+    "behavior": "classical"
   }
 }
