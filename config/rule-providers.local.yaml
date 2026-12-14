@@ -556,3 +556,7 @@ rule-providers:
     type: file
     behavior: classical
     path: ./ruleset/KugouMusic.yaml
+  Tongcheng58:
+    type: file
+    behavior: classical
+    path: ./ruleset/Tongcheng58.yaml

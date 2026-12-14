@@ -458,5 +458,9 @@
   "KugouMusic": {
     "path": "ruleset/KugouMusic.yaml",
     "behavior": "classical"
+  },
+  "Tongcheng58": {
+    "path": "ruleset/Tongcheng58.yaml",
+    "behavior": "classical"
   }
 }

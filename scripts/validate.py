@@ -5880,6 +5880,21 @@ def validate_kugou_music(root: Path = ROOT) -> None:
     )
 
 
+def validate_tongcheng_58(root: Path = ROOT) -> None:
+    from public_app import validate_public_app
+
+    parse_policy_groups(root)
+    validate_public_app(
+        root, provider="Tongcheng58", target="🏙️ 58同城",
+        host="www.58.com",
+        controls=(
+            "58.com", "hk.58.com", "bj.58.com",
+            "helps.58.com", "c.58cdn.com.cn", "down.58.com",
+            "tracklog.58.com", "passport.58.com", "www.anjuke.com",
+        ),
+    )
+
+
 def validate_tree(root: Path = ROOT) -> int:
     sources = json.loads((root / "sources.json").read_text(encoding="utf-8"))
     local_sources = json.loads((root / "local-rulesets.json").read_text(encoding="utf-8"))
@@ -6032,6 +6047,7 @@ def validate_tree(root: Path = ROOT) -> int:
     validate_heytea_go(root)
     validate_anjuke(root)
     validate_kugou_music(root)
+    validate_tongcheng_58(root)
     validate_policy_group_runtime_fields(root)
     from generate_catalog import generate
     generate(root)

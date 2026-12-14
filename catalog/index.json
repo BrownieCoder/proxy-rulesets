@@ -2028,6 +2028,21 @@
       "ruleCount": 1
     },
     {
+      "id": "58-tongcheng",
+      "provider": "Tongcheng58",
+      "name": "58同城 / 58 Tongcheng",
+      "category": "生活服务",
+      "description": "仅 www.58.com：58同城官网初始请求和同主机城市目录，不代表完整 App 流量。",
+      "policyLabel": "公开入口：默认直连，可选代理",
+      "warning": "仅 `www.58.com` 本身的全部路径随组，包括城市选择；匿名首页本次重定向至港站，另有公开索引呈北京站。各城市、隐私、认证和素材另域不随组；未发帖、求职、交易、登录、下载或测量原生流量。 规则按主机匹配，不按 URL 路径或进程匹配；跨主机请求独立匹配，可能使用不同出口。[官方依据与范围](../research/Tongcheng58-routing.md)。",
+      "path": "ruleset/Tongcheng58.yaml",
+      "policy": "🏙️ 58同城",
+      "rawUrl": "https://raw.githubusercontent.com/BrownieCoder/proxy-rulesets/main/ruleset/Tongcheng58.yaml",
+      "sourceUrl": "https://github.com/BrownieCoder/proxy-rulesets/blob/main/ruleset/Tongcheng58.yaml",
+      "page": "services/58-tongcheng.md",
+      "ruleCount": 1
+    },
+    {
       "id": "privacy",
       "provider": "Privacy",
       "name": "隐私拦截",
