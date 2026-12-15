@@ -5880,6 +5880,146 @@ def validate_kugou_music(root: Path = ROOT) -> None:
     )
 
 
+def validate_toutiao(root: Path = ROOT) -> None:
+    from public_app import validate_public_app
+
+    parse_policy_groups(root)
+    validate_public_app(
+        root, provider="Toutiao", target="📰 今日头条",
+        host="www.toutiao.com",
+        controls=(
+            "toutiao.com", "mp.toutiao.com", "unpkg.byted-static.com",
+            "sf3-cdn-tos.douyinstatic.com", "ttwid.bytedance.com", "lf9-cdn-tos.draftstatic.com",
+            "lf3-cdn-tos.draftstatic.com", "news.qq.com",
+            "m.toutiao.com",
+        ),
+    )
+
+
+def validate_job_51job(root: Path = ROOT) -> None:
+    from public_app import validate_public_app
+
+    parse_policy_groups(root)
+    validate_public_app(
+        root, provider="Job51", target="💼 前程无忧",
+        host="www.51job.com",
+        controls=(
+            "51job.com", "login.51job.com", "we.51job.com",
+            "jobs.51job.com", "ehire.51job.com", "js.51jobcdn.com",
+            "fecdn.51jobcdn.com", "imgjl.51jobcdn.com", "www.zhaopin.com",
+            "m.51job.com", "xy.51job.com",
+        ),
+    )
+
+
+def validate_kuwo_music(root: Path = ROOT) -> None:
+    from public_app import validate_public_app
+
+    parse_policy_groups(root)
+    validate_public_app(
+        root, provider="KuwoMusic", target="🎵 酷我音乐",
+        host="www.kuwo.cn",
+        controls=(
+            "kuwo.cn", "m.kuwo.cn", "vip1.kuwo.cn",
+            "y.qq.com", "www.kugou.com", "music.163.com",
+            "i.kuwo.cn",
+        ),
+    )
+
+
+def validate_migu_music(root: Path = ROOT) -> None:
+    from public_app import validate_public_app
+
+    parse_policy_groups(root)
+    validate_public_app(
+        root, provider="MiguMusic", target="🎧 咪咕音乐",
+        host="music.migu.cn",
+        controls=(
+            "migu.cn", "www.migu.cn", "passport.migu.cn",
+            "www.miguvideo.com", "y.qq.com", "www.kugou.com",
+            "y.migu.cn",
+        ),
+    )
+
+
+def validate_wesing(root: Path = ROOT) -> None:
+    from public_app import validate_public_app
+
+    parse_policy_groups(root)
+    validate_public_app(
+        root, provider="WeSing", target="🎤 全民K歌",
+        host="kg.qq.com",
+        controls=(
+            "y.qq.com", "c.y.qq.com", "www.qq.com",
+            "zc.qq.com", "weixin.qq.com", "www.kugou.com",
+            "gdc.kg.qq.com",
+        ),
+    )
+
+
+def validate_migu_video(root: Path = ROOT) -> None:
+    from public_app import validate_public_app
+
+    parse_policy_groups(root)
+    validate_public_app(
+        root, provider="MiguVideo", target="📺 咪咕视频",
+        host="www.miguvideo.com",
+        controls=(
+            "miguvideo.com", "m.miguvideo.com", "pcdown.miguvideo.com",
+            "passport.migu.cn", "kf.migu.cn", "img.cmvideo.cn",
+            "www.migu.cn", "music.migu.cn",
+            "wapx.cmvideo.cn",
+        ),
+    )
+
+
+def validate_tongcheng_58(root: Path = ROOT) -> None:
+    from public_app import validate_public_app
+
+    parse_policy_groups(root)
+    validate_public_app(
+        root, provider="Tongcheng58", target="🏙️ 58同城",
+        host="www.58.com",
+        controls=(
+            "58.com", "hk.58.com", "bj.58.com",
+            "helps.58.com", "c.58cdn.com.cn", "down.58.com",
+            "tracklog.58.com", "passport.58.com", "www.anjuke.com",
+            "post.58.com", "jianli.58.com",
+        ),
+    )
+
+
+def validate_zhuanzhuan(root: Path = ROOT) -> None:
+    from public_app import validate_public_app
+
+    parse_policy_groups(root)
+    validate_public_app(
+        root, provider="Zhuanzhuan", target="♻️ 转转",
+        host="www.zhuanzhuan.com",
+        controls=(
+            "zhuanzhuan.com", "m.zhuanzhuan.com", "app.zhuanzhuan.com",
+            "s1.zhuanstatic.com", "www.goofish.com", "www.jd.com",
+            "img.58cdn.com.cn",
+        ),
+    )
+
+
+def validate_zhishixingqiu(root: Path = ROOT) -> None:
+    from public_app import validate_public_app
+
+    parse_policy_groups(root)
+    validate_public_app(
+        root, provider="ZhishiXingqiu", target="🌟 知识星球",
+        host="www.zsxq.com",
+        controls=(
+            "zsxq.com", "wx.zsxq.com", "garden.zsxq.com",
+            "doc.zsxq.com", "cs.zsxq.com", "security.zsxq.com",
+            "support.zsxq.com", "wj.qq.com", "a.app.qq.com",
+            "apps.apple.com", "appgallery.huawei.com",
+        ),
+    )
+
+
 def validate_caocao_chuxing(root: Path = ROOT) -> None:
     from public_app import validate_public_app
 
@@ -6048,6 +6188,15 @@ def validate_tree(root: Path = ROOT) -> int:
     validate_heytea_go(root)
     validate_anjuke(root)
     validate_kugou_music(root)
+    validate_toutiao(root)
+    validate_job_51job(root)
+    validate_kuwo_music(root)
+    validate_migu_music(root)
+    validate_wesing(root)
+    validate_migu_video(root)
+    validate_tongcheng_58(root)
+    validate_zhuanzhuan(root)
+    validate_zhishixingqiu(root)
     validate_caocao_chuxing(root)
     validate_policy_group_runtime_fields(root)
     from generate_catalog import generate

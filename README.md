@@ -72,6 +72,10 @@
 | [起点读书 / Qidian Reading](services/qidian-reading.md) | 仅 www.qidian.com：起点中文网官网公开入口，不代表完整 App 流量。 | [获取地址](services/qidian-reading.md#规则地址) · [查看规则](ruleset/QidianReading.yaml) |
 | [荔枝 / Lizhi FM](services/lizhi-fm.md) | 仅 www.lizhi.fm：荔枝官网及同主机的公开节目与平台页面；不代表完整 App 流量。 | [获取地址](services/lizhi-fm.md#规则地址) · [查看规则](ruleset/LizhiFM.yaml) |
 | [酷狗音乐 / KuGou Music](services/kugou-music.md) | 仅 www.kugou.com：酷狗音乐官网和同主机的公开入口；不代表完整 App 流量。 | [获取地址](services/kugou-music.md#规则地址) · [查看规则](ruleset/KugouMusic.yaml) |
+| [酷我音乐 / Kuwo Music](services/kuwo-music.md) | 仅 www.kuwo.cn：酷我音乐官网及同主机的公开产品页面，不代表完整 App 流量。 | [获取地址](services/kuwo-music.md#规则地址) · [查看规则](ruleset/KuwoMusic.yaml) |
+| [咪咕音乐 / Migu Music](services/migu-music.md) | 仅 music.migu.cn：咪咕音乐公开网站与同主机的入口页面，不代表完整 App 流量。 | [获取地址](services/migu-music.md#规则地址) · [查看规则](ruleset/MiguMusic.yaml) |
+| [全民K歌 / WeSing](services/wesing.md) | 仅 kg.qq.com：全民K歌产品官网与同主机公开协议入口，不代表完整 App 流量。 | [获取地址](services/wesing.md#规则地址) · [查看规则](ruleset/WeSing.yaml) |
+| [咪咕视频 / Migu Video](services/migu-video.md) | 仅 www.miguvideo.com：咪咕视频官网和同主机的体育、节目入口，不代表完整 App 流量。 | [获取地址](services/migu-video.md#规则地址) · [查看规则](ruleset/MiguVideo.yaml) |
 
 ### 购物
 
@@ -87,6 +91,7 @@
 | [唯品会 / Vipshop](services/vipshop.md) | 仅 www.vip.com 的中国消费者公开主站，不代表完整 App 流量。 | [获取地址](services/vipshop.md#规则地址) · [查看规则](ruleset/Vipshop.yaml) |
 | [朴朴超市 / Pupu Mall](services/pupu-mall.md) | 仅 www.pupumall.com：朴朴超市公开官网、业务介绍及 App 下载展示，不代表完整 App 流量。 | [获取地址](services/pupu-mall.md#规则地址) · [查看规则](ruleset/PupuMall.yaml) |
 | [什么值得买 / SMZDM](services/smzdm.md) | 仅 www.smzdm.com：消费指南、好价和产品内容的官网入口，不代表完整 App 流量。 | [获取地址](services/smzdm.md#规则地址) · [查看规则](ruleset/SMZDM.yaml) |
+| [转转 / Zhuanzhuan](services/zhuanzhuan.md) | 仅 www.zhuanzhuan.com：转转品牌官网和同主机的公开服务介绍，不代表完整 App 流量。 | [获取地址](services/zhuanzhuan.md#规则地址) · [查看规则](ruleset/Zhuanzhuan.yaml) |
 
 ### 出行
 
@@ -125,6 +130,8 @@
 | [网易 LOFTER / NetEase LOFTER](services/lofter.md) | 仅 www.lofter.com：网易 LOFTER 官网、同主机登录入口和公开政策，不代表完整 App 流量。 | [获取地址](services/lofter.md#规则地址) · [查看规则](ruleset/LOFTER.yaml) |
 | [脉脉 / Maimai](services/maimai.md) | 仅 maimai.cn：脉脉官网及其同主机公开入口，不代表完整 App 流量。 | [获取地址](services/maimai.md#规则地址) · [查看规则](ruleset/Maimai.yaml) |
 | [Soul / Soul App](services/soul.md) | 仅 www.soulapp.cn：Soul 官网及其同主机公开介绍，不代表完整 App 流量。 | [获取地址](services/soul.md#规则地址) · [查看规则](ruleset/Soul.yaml) |
+| [今日头条 / Toutiao](services/toutiao.md) | 仅 www.toutiao.com：今日头条公开网站及同主机协议入口，不代表完整 App 流量。 | [获取地址](services/toutiao.md#规则地址) · [查看规则](ruleset/Toutiao.yaml) |
+| [知识星球 / Zhishi Xingqiu](services/zhishixingqiu.md) | 仅 www.zsxq.com：知识星球产品官网和同主机公开介绍，不代表完整 App 流量。 | [获取地址](services/zhishixingqiu.md#规则地址) · [查看规则](ruleset/ZhishiXingqiu.yaml) |
 
 ### 生活服务
 
@@ -157,6 +164,8 @@
 | [汽车之家 / Autohome](services/autohome.md) | 仅 www.autohome.com.cn：汽车之家官网、汽车资讯和选车页面的公开入口，不代表完整 App 流量。 | [获取地址](services/autohome.md#规则地址) · [查看规则](ruleset/Autohome.yaml) |
 | [喜茶官网 / HEYTEA Official Website](services/heytea-go.md) | 仅 www.heytea.com：喜茶品牌官网公开入口，不是喜茶GO点单接口；不代表完整 App 流量。 | [获取地址](services/heytea-go.md#规则地址) · [查看规则](ruleset/HeyteaGo.yaml) |
 | [安居客 / Anjuke](services/anjuke.md) | 仅 www.anjuke.com：安居客官网起始请求和同主机帮助中心；不代表完整 App 流量。 | [获取地址](services/anjuke.md#规则地址) · [查看规则](ruleset/Anjuke.yaml) |
+| [前程无忧 / 51job](services/51job.md) | 仅 www.51job.com：前程无忧公开招聘门户的官网主机，不代表完整 App 流量。 | [获取地址](services/51job.md#规则地址) · [查看规则](ruleset/Job51.yaml) |
+| [58同城 / 58 Tongcheng](services/58-tongcheng.md) | 仅 www.58.com：58同城官网初始请求和同主机城市目录，不代表完整 App 流量。 | [获取地址](services/58-tongcheng.md#规则地址) · [查看规则](ruleset/Tongcheng58.yaml) |
 
 ### 支付与其他
 

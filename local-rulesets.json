@@ -459,6 +459,42 @@
     "path": "ruleset/KugouMusic.yaml",
     "behavior": "classical"
   },
+  "Toutiao": {
+    "path": "ruleset/Toutiao.yaml",
+    "behavior": "classical"
+  },
+  "Job51": {
+    "path": "ruleset/Job51.yaml",
+    "behavior": "classical"
+  },
+  "KuwoMusic": {
+    "path": "ruleset/KuwoMusic.yaml",
+    "behavior": "classical"
+  },
+  "MiguMusic": {
+    "path": "ruleset/MiguMusic.yaml",
+    "behavior": "classical"
+  },
+  "WeSing": {
+    "path": "ruleset/WeSing.yaml",
+    "behavior": "classical"
+  },
+  "MiguVideo": {
+    "path": "ruleset/MiguVideo.yaml",
+    "behavior": "classical"
+  },
+  "Tongcheng58": {
+    "path": "ruleset/Tongcheng58.yaml",
+    "behavior": "classical"
+  },
+  "Zhuanzhuan": {
+    "path": "ruleset/Zhuanzhuan.yaml",
+    "behavior": "classical"
+  },
+  "ZhishiXingqiu": {
+    "path": "ruleset/ZhishiXingqiu.yaml",
+    "behavior": "classical"
+  },
   "CaocaoChuxing": {
     "path": "ruleset/CaocaoChuxing.yaml",
     "behavior": "classical"
