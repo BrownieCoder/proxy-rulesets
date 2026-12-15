@@ -870,3 +870,9 @@ rule-providers:
     url: https://raw.githubusercontent.com/BrownieCoder/proxy-rulesets/main/ruleset/MiguVideo.yaml
     interval: 86400
     path: ./ruleset-cache/MiguVideo.yaml
+  Tongcheng58:
+    type: http
+    behavior: classical
+    url: https://raw.githubusercontent.com/BrownieCoder/proxy-rulesets/main/ruleset/Tongcheng58.yaml
+    interval: 86400
+    path: ./ruleset-cache/Tongcheng58.yaml

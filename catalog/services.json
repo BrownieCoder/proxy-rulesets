@@ -1269,6 +1269,15 @@
     "warning": "官网的全部路径随组，另域政策、客服、素材、移动站及咪咕音乐不会随组。仅检查匿名静态页面及其公开链接声明，未加载媒体、播放、登录、开通会员、下载或测量原生流量。官网公开页面数据声明的 `wapx.cmvideo.cn` 图片保留原路由，与 `img.cmvideo.cn` 分开匹配。 规则按主机匹配，不按 URL 路径或进程匹配；跨主机请求独立匹配，可能使用不同出口。[官方依据与范围](../research/MiguVideo-routing.md)。"
   },
   {
+    "id": "58-tongcheng",
+    "provider": "Tongcheng58",
+    "name": "58同城 / 58 Tongcheng",
+    "category": "生活服务",
+    "description": "仅 www.58.com：58同城官网初始请求和同主机城市目录，不代表完整 App 流量。",
+    "policyLabel": "公开入口：默认直连，可选代理",
+    "warning": "仅 `www.58.com` 本身的全部路径随组，包括城市选择；匿名首页本次重定向至港站，另有公开索引呈北京站。各城市、隐私、认证和素材另域不随组；未发帖、求职、交易、登录、下载或测量原生流量。同主机的招聘目录随组；另域发布招聘 `post.58.com` 和登记简历 `jianli.58.com` 保留原路由。 规则按主机匹配，不按 URL 路径或进程匹配；跨主机请求独立匹配，可能使用不同出口。[官方依据与范围](../research/Tongcheng58-routing.md)。"
+  },
+  {
     "id": "privacy",
     "provider": "Privacy",
     "name": "隐私拦截",

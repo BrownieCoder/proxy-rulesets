@@ -482,5 +482,9 @@
   "MiguVideo": {
     "path": "ruleset/MiguVideo.yaml",
     "behavior": "classical"
+  },
+  "Tongcheng58": {
+    "path": "ruleset/Tongcheng58.yaml",
+    "behavior": "classical"
   }
 }
