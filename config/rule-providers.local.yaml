@@ -572,3 +572,7 @@ rule-providers:
     type: file
     behavior: classical
     path: ./ruleset/MiguMusic.yaml
+  WeSing:
+    type: file
+    behavior: classical
+    path: ./ruleset/WeSing.yaml

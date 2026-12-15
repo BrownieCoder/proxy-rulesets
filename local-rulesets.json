@@ -474,5 +474,9 @@
   "MiguMusic": {
     "path": "ruleset/MiguMusic.yaml",
     "behavior": "classical"
+  },
+  "WeSing": {
+    "path": "ruleset/WeSing.yaml",
+    "behavior": "classical"
   }
 }

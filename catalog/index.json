@@ -2088,6 +2088,21 @@
       "ruleCount": 1
     },
     {
+      "id": "wesing",
+      "provider": "WeSing",
+      "name": "全民K歌 / WeSing",
+      "category": "影音",
+      "description": "仅 kg.qq.com：全民K歌产品官网与同主机公开协议入口，不代表完整 App 流量。",
+      "policyLabel": "公开入口：默认直连，可选代理",
+      "warning": "仅 `kg.qq.com` 的全路径随组，包括产品和同主机协议页面。另域的 QQ、微信、音乐相关站点不随组。未加载音频、录唱、登录、付费、下载或验证原生 App 流量。官网 HTML 声明的另域图片 `gdc.kg.qq.com` 保留原路由。 规则按主机匹配，不按 URL 路径或进程匹配；跨主机请求独立匹配，可能使用不同出口。[官方依据与范围](../research/WeSing-routing.md)。",
+      "path": "ruleset/WeSing.yaml",
+      "policy": "🎤 全民K歌",
+      "rawUrl": "https://raw.githubusercontent.com/BrownieCoder/proxy-rulesets/main/ruleset/WeSing.yaml",
+      "sourceUrl": "https://github.com/BrownieCoder/proxy-rulesets/blob/main/ruleset/WeSing.yaml",
+      "page": "services/wesing.md",
+      "ruleCount": 1
+    },
+    {
       "id": "privacy",
       "provider": "Privacy",
       "name": "隐私拦截",
