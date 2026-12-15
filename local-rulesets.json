@@ -478,5 +478,9 @@
   "WeSing": {
     "path": "ruleset/WeSing.yaml",
     "behavior": "classical"
+  },
+  "MiguVideo": {
+    "path": "ruleset/MiguVideo.yaml",
+    "behavior": "classical"
   }
 }

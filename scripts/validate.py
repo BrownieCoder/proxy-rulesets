@@ -5957,6 +5957,22 @@ def validate_wesing(root: Path = ROOT) -> None:
     )
 
 
+def validate_migu_video(root: Path = ROOT) -> None:
+    from public_app import validate_public_app
+
+    parse_policy_groups(root)
+    validate_public_app(
+        root, provider="MiguVideo", target="📺 咪咕视频",
+        host="www.miguvideo.com",
+        controls=(
+            "miguvideo.com", "m.miguvideo.com", "pcdown.miguvideo.com",
+            "passport.migu.cn", "kf.migu.cn", "img.cmvideo.cn",
+            "www.migu.cn", "music.migu.cn",
+            "wapx.cmvideo.cn",
+        ),
+    )
+
+
 def validate_tree(root: Path = ROOT) -> int:
     sources = json.loads((root / "sources.json").read_text(encoding="utf-8"))
     local_sources = json.loads((root / "local-rulesets.json").read_text(encoding="utf-8"))
@@ -6114,6 +6130,7 @@ def validate_tree(root: Path = ROOT) -> int:
     validate_kuwo_music(root)
     validate_migu_music(root)
     validate_wesing(root)
+    validate_migu_video(root)
     validate_policy_group_runtime_fields(root)
     from generate_catalog import generate
     generate(root)

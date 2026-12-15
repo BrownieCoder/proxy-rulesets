@@ -864,3 +864,9 @@ rule-providers:
     url: https://raw.githubusercontent.com/BrownieCoder/proxy-rulesets/main/ruleset/WeSing.yaml
     interval: 86400
     path: ./ruleset-cache/WeSing.yaml
+  MiguVideo:
+    type: http
+    behavior: classical
+    url: https://raw.githubusercontent.com/BrownieCoder/proxy-rulesets/main/ruleset/MiguVideo.yaml
+    interval: 86400
+    path: ./ruleset-cache/MiguVideo.yaml

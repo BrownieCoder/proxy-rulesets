@@ -576,3 +576,7 @@ rule-providers:
     type: file
     behavior: classical
     path: ./ruleset/WeSing.yaml
+  MiguVideo:
+    type: file
+    behavior: classical
+    path: ./ruleset/MiguVideo.yaml
