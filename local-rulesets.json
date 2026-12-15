@@ -458,5 +458,9 @@
   "KugouMusic": {
     "path": "ruleset/KugouMusic.yaml",
     "behavior": "classical"
+  },
+  "Suning": {
+    "path": "ruleset/Suning.yaml",
+    "behavior": "classical"
   }
 }
