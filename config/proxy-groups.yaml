@@ -841,6 +841,42 @@ proxy-groups:
       - DIRECT
       - "🚀 节点选择"
       - "🧭 Final"
+  - name: "📰 今日头条"
+    type: select
+    proxies:
+      - DIRECT
+      - "🚀 节点选择"
+      - "🧭 Final"
+  - name: "💼 前程无忧"
+    type: select
+    proxies:
+      - DIRECT
+      - "🚀 节点选择"
+      - "🧭 Final"
+  - name: "🎵 酷我音乐"
+    type: select
+    proxies:
+      - DIRECT
+      - "🚀 节点选择"
+      - "🧭 Final"
+  - name: "🎧 咪咕音乐"
+    type: select
+    proxies:
+      - DIRECT
+      - "🚀 节点选择"
+      - "🧭 Final"
+  - name: "🎤 全民K歌"
+    type: select
+    proxies:
+      - DIRECT
+      - "🚀 节点选择"
+      - "🧭 Final"
+  - name: "📺 咪咕视频"
+    type: select
+    proxies:
+      - DIRECT
+      - "🚀 节点选择"
+      - "🧭 Final"
   - name: "🏙️ 58同城"
     type: select
     proxies:
