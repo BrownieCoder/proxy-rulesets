@@ -494,5 +494,9 @@
   "ZhishiXingqiu": {
     "path": "ruleset/ZhishiXingqiu.yaml",
     "behavior": "classical"
+  },
+  "CaocaoChuxing": {
+    "path": "ruleset/CaocaoChuxing.yaml",
+    "behavior": "classical"
   }
 }

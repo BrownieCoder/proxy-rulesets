@@ -592,3 +592,7 @@ rule-providers:
     type: file
     behavior: classical
     path: ./ruleset/ZhishiXingqiu.yaml
+  CaocaoChuxing:
+    type: file
+    behavior: classical
+    path: ./ruleset/CaocaoChuxing.yaml
