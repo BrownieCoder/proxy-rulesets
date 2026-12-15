@@ -1215,6 +1215,24 @@
     "warning": "官网主机的全部路径随组，包括同主机的榜单、内容介绍和隐私链接的起始请求。官网隐私入口跳转到 `activity.kugou.com`，另域政策正文、商店所列另域隐私请求、下载、会员、直播及其他音乐服务保持原路由。裸域请求不随组。仅检查主页、公开链接与重定向，未播放、登录、开通会员、下载或实测原生 App 流量。首页另域封面 `imgessl.kugou.com`、静态脚本 `staticssl.kugou.com` 和登录脚本 `login-user.kugou.com` 保留原路由。 规则按主机匹配，不按 URL 路径或进程匹配；跨主机请求独立匹配，可能使用不同出口。[官方依据与范围](../research/KugouMusic-routing.md)。"
   },
   {
+    "id": "toutiao",
+    "provider": "Toutiao",
+    "name": "今日头条 / Toutiao",
+    "category": "社交",
+    "description": "仅 www.toutiao.com：今日头条公开网站及同主机协议入口，不代表完整 App 流量。",
+    "policyLabel": "公开入口：默认直连，可选代理",
+    "warning": "官网主机的全部路径随组。裸域、另域头条号、共享静态资源与另域会员协议不随组。仅阅读公开页面和链接，未加载脚本、浏览个性化内容、登录、支付、播放或测量原生 App 流量。移动入口 `m.toutiao.com` 的首跳保留原路由；重定向到 `www.toutiao.com` 后，官网请求才随组。 规则按主机匹配，不按 URL 路径或进程匹配；跨主机请求独立匹配，可能使用不同出口。[官方依据与范围](../research/Toutiao-routing.md)。"
+  },
+  {
+    "id": "51job",
+    "provider": "Job51",
+    "name": "前程无忧 / 51job",
+    "category": "生活服务",
+    "description": "仅 www.51job.com：前程无忧公开招聘门户的官网主机，不代表完整 App 流量。",
+    "policyLabel": "公开入口：默认直连，可选代理",
+    "warning": "官网主机的全部路径随组。同品牌的另域求职、岗位、企业招聘、账号与素材请求不随组；未访问简历或职位详情，未登录、投递、招聘、下载或实测原生 App 流量。另域手机站 `m.51job.com` 与校园招聘 `xy.51job.com` 保留原路由。 规则按主机匹配，不按 URL 路径或进程匹配；跨主机请求独立匹配，可能使用不同出口。[官方依据与范围](../research/Job51-routing.md)。"
+  },
+  {
     "id": "kuwo-music",
     "provider": "KuwoMusic",
     "name": "酷我音乐 / Kuwo Music",
