@@ -458,5 +458,9 @@
   "KugouMusic": {
     "path": "ruleset/KugouMusic.yaml",
     "behavior": "classical"
+  },
+  "TencentComics": {
+    "path": "ruleset/TencentComics.yaml",
+    "behavior": "classical"
   }
 }
