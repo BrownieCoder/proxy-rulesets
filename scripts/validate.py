@@ -5891,6 +5891,7 @@ def validate_tencent_comics(root: Path = ROOT) -> None:
             "m.ac.qq.com", "mobile.ac.qq.com", "actencent.qq.com",
             "gtimgcdn.ac.qq.com", "manhua.acimg.cn", "v.qq.com",
             "film.qq.com", "privacy.qq.com", "y.qq.com",
+            "weibo.com",
         ),
     )
 

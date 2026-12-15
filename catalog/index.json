@@ -2034,7 +2034,7 @@
       "category": "影音",
       "description": "仅 ac.qq.com：腾讯动漫官网及同主机公开内容入口，不代表完整 App 流量。",
       "policyLabel": "公开入口：默认直连，可选代理",
-      "warning": "官网主机全部路径随组，包括同主机内容及会员介绍。别域漫画素材、视频、会员入口和隐私声明保持原路由，不覆盖整个腾讯域名体系。未加载图文资源、登录、阅读、付费、下载或测原生 App 流量。 规则按主机匹配，不按 URL 路径或进程匹配；跨主机请求独立匹配，可能使用不同出口。[官方依据与范围](../research/TencentComics-routing.md)。",
+      "warning": "官网主机全部路径随组，包括同主机内容及会员介绍。别域漫画素材、视频、会员入口和隐私声明保持原路由，不覆盖整个腾讯域名体系。未加载图文资源、登录、阅读、付费、下载或测原生 App 流量。官网列出的另域微博 `weibo.com` 保留既有微博策略，不随腾讯动漫组。 规则按主机匹配，不按 URL 路径或进程匹配；跨主机请求独立匹配，可能使用不同出口。[官方依据与范围](../research/TencentComics-routing.md)。",
       "path": "ruleset/TencentComics.yaml",
       "policy": "📚 腾讯动漫",
       "rawUrl": "https://raw.githubusercontent.com/BrownieCoder/proxy-rulesets/main/ruleset/TencentComics.yaml",

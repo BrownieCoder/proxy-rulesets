@@ -13,5 +13,6 @@ class TencentComicsContract(contract.PublicAppContract):
         "m.ac.qq.com", "mobile.ac.qq.com", "actencent.qq.com",
         "gtimgcdn.ac.qq.com", "manhua.acimg.cn", "v.qq.com",
         "film.qq.com", "privacy.qq.com", "y.qq.com",
+        "weibo.com",
     )
     gate = staticmethod(validate_tencent_comics)
