@@ -19,7 +19,7 @@ https://raw.githubusercontent.com/BrownieCoder/proxy-rulesets/main/ruleset/Caoca
 
 推荐：**公开入口：默认直连，可选代理**。现有规则目标：`🚕 曹操出行`。共 **1 条**规则。
 
-仅新官网主机的全部路径随组，包括同主机公司、网约车与 RoboX 等介绍；旧站首跳及另域 App 政策、企业服务、集团和素材独立匹配。没有扫码、登录、定位、叫车、支付、下载或实测原生 App 流量。 规则按主机匹配，不按 URL 路径或进程匹配；跨主机请求独立匹配，可能使用不同出口。[官方依据与范围](../research/CaocaoChuxing-routing.md)。
+仅新官网主机的全部路径随组，包括同主机公司、网约车与 RoboX 等介绍；旧站首跳及另域 App 政策、企业服务、集团和素材独立匹配。没有扫码、登录、定位、叫车、支付、下载或实测原生 App 流量。官网技术介绍随组；另域 ToA 导航目的地 `mcp.caocaokeji.cn` 保留原路由。 规则按主机匹配，不按 URL 路径或进程匹配；跨主机请求独立匹配，可能使用不同出口。[官方依据与范围](../research/CaocaoChuxing-routing.md)。
 
 单个文件不包含完整分流方案中的前置保护和补充规则；组合使用时参考[有序规则](../config/rules.yaml)与[高级说明](../docs/advanced.md)。
 
