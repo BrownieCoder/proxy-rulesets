@@ -14,5 +14,6 @@ class SuningContract(contract.PublicAppContract):
         "passport.suning.com", "my.suning.com", "order.suning.com",
         "shopping.suning.com", "product.suning.com", "search.suning.com",
         "res.suning.cn", "image1.suning.cn",
+        "list.suning.com", "rxf.suning.com",
     )
     gate = staticmethod(validate_suning)
