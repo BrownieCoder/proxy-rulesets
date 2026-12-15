@@ -5890,6 +5890,7 @@ def validate_zhuanzhuan(root: Path = ROOT) -> None:
         controls=(
             "zhuanzhuan.com", "m.zhuanzhuan.com", "app.zhuanzhuan.com",
             "s1.zhuanstatic.com", "www.goofish.com", "www.jd.com",
+            "img.58cdn.com.cn",
         ),
     )
 

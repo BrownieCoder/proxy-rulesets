@@ -2034,7 +2034,7 @@
       "category": "购物",
       "description": "仅 www.zhuanzhuan.com：转转品牌官网和同主机的公开服务介绍，不代表完整 App 流量。",
       "policyLabel": "公开入口：默认直连，可选代理",
-      "warning": "官网主机全部路径随组；另域隐私、独立客户端主机和静态资源不随组。仅核对静态网页与公开协议，未渲染网页、查看商品、登录、交易、使用回收服务或验证原生 App 流量。 规则按主机匹配，不按 URL 路径或进程匹配；跨主机请求独立匹配，可能使用不同出口。[官方依据与范围](../research/Zhuanzhuan-routing.md)。",
+      "warning": "官网主机全部路径随组；另域隐私、独立客户端主机和静态资源不随组。仅核对静态网页与公开协议，未渲染网页、查看商品、登录、交易、使用回收服务或验证原生 App 流量。联系页的图标引用和协议页的样式引用均在另域 `img.58cdn.com.cn`，保留原路由。 规则按主机匹配，不按 URL 路径或进程匹配；跨主机请求独立匹配，可能使用不同出口。[官方依据与范围](../research/Zhuanzhuan-routing.md)。",
       "path": "ruleset/Zhuanzhuan.yaml",
       "policy": "♻️ 转转",
       "rawUrl": "https://raw.githubusercontent.com/BrownieCoder/proxy-rulesets/main/ruleset/Zhuanzhuan.yaml",
