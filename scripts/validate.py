@@ -5891,6 +5891,7 @@ def validate_toutiao(root: Path = ROOT) -> None:
             "toutiao.com", "mp.toutiao.com", "unpkg.byted-static.com",
             "sf3-cdn-tos.douyinstatic.com", "ttwid.bytedance.com", "lf9-cdn-tos.draftstatic.com",
             "lf3-cdn-tos.draftstatic.com", "news.qq.com",
+            "m.toutiao.com",
         ),
     )
 
