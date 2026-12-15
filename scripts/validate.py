@@ -5880,6 +5880,21 @@ def validate_kugou_music(root: Path = ROOT) -> None:
     )
 
 
+def validate_caocao_chuxing(root: Path = ROOT) -> None:
+    from public_app import validate_public_app
+
+    parse_policy_groups(root)
+    validate_public_app(
+        root, provider="CaocaoChuxing", target="🚕 曹操出行",
+        host="www.caocao.com.cn",
+        controls=(
+            "caocao.com.cn", "www.caocaokeji.cn", "mobile.caocaokeji.cn",
+            "cdncc-frontend.caocaokeji.cn", "ccimgs.oss.aliyuncs.com", "web.vipcaocao.com",
+            "www.geelytravel.com", "ir.caocao.com.cn", "www.caocaoglobal.com",
+        ),
+    )
+
+
 def validate_tree(root: Path = ROOT) -> int:
     sources = json.loads((root / "sources.json").read_text(encoding="utf-8"))
     local_sources = json.loads((root / "local-rulesets.json").read_text(encoding="utf-8"))
@@ -6032,6 +6047,7 @@ def validate_tree(root: Path = ROOT) -> int:
     validate_heytea_go(root)
     validate_anjuke(root)
     validate_kugou_music(root)
+    validate_caocao_chuxing(root)
     validate_policy_group_runtime_fields(root)
     from generate_catalog import generate
     generate(root)

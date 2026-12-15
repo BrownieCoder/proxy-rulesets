@@ -556,3 +556,7 @@ rule-providers:
     type: file
     behavior: classical
     path: ./ruleset/KugouMusic.yaml
+  CaocaoChuxing:
+    type: file
+    behavior: classical
+    path: ./ruleset/CaocaoChuxing.yaml
