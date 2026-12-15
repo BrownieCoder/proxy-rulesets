@@ -840,3 +840,9 @@ rule-providers:
     url: https://raw.githubusercontent.com/BrownieCoder/proxy-rulesets/main/ruleset/Toutiao.yaml
     interval: 86400
     path: ./ruleset-cache/Toutiao.yaml
+  Job51:
+    type: http
+    behavior: classical
+    url: https://raw.githubusercontent.com/BrownieCoder/proxy-rulesets/main/ruleset/Job51.yaml
+    interval: 86400
+    path: ./ruleset-cache/Job51.yaml

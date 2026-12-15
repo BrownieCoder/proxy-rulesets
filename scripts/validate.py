@@ -5896,6 +5896,22 @@ def validate_toutiao(root: Path = ROOT) -> None:
     )
 
 
+def validate_job_51job(root: Path = ROOT) -> None:
+    from public_app import validate_public_app
+
+    parse_policy_groups(root)
+    validate_public_app(
+        root, provider="Job51", target="💼 前程无忧",
+        host="www.51job.com",
+        controls=(
+            "51job.com", "login.51job.com", "we.51job.com",
+            "jobs.51job.com", "ehire.51job.com", "js.51jobcdn.com",
+            "fecdn.51jobcdn.com", "imgjl.51jobcdn.com", "www.zhaopin.com",
+            "m.51job.com", "xy.51job.com",
+        ),
+    )
+
+
 def validate_tree(root: Path = ROOT) -> int:
     sources = json.loads((root / "sources.json").read_text(encoding="utf-8"))
     local_sources = json.loads((root / "local-rulesets.json").read_text(encoding="utf-8"))
@@ -6049,6 +6065,7 @@ def validate_tree(root: Path = ROOT) -> int:
     validate_anjuke(root)
     validate_kugou_music(root)
     validate_toutiao(root)
+    validate_job_51job(root)
     validate_policy_group_runtime_fields(root)
     from generate_catalog import generate
     generate(root)
