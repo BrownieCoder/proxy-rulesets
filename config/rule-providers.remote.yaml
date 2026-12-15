@@ -834,6 +834,48 @@ rule-providers:
     url: https://raw.githubusercontent.com/BrownieCoder/proxy-rulesets/main/ruleset/KugouMusic.yaml
     interval: 86400
     path: ./ruleset-cache/KugouMusic.yaml
+  Toutiao:
+    type: http
+    behavior: classical
+    url: https://raw.githubusercontent.com/BrownieCoder/proxy-rulesets/main/ruleset/Toutiao.yaml
+    interval: 86400
+    path: ./ruleset-cache/Toutiao.yaml
+  Job51:
+    type: http
+    behavior: classical
+    url: https://raw.githubusercontent.com/BrownieCoder/proxy-rulesets/main/ruleset/Job51.yaml
+    interval: 86400
+    path: ./ruleset-cache/Job51.yaml
+  KuwoMusic:
+    type: http
+    behavior: classical
+    url: https://raw.githubusercontent.com/BrownieCoder/proxy-rulesets/main/ruleset/KuwoMusic.yaml
+    interval: 86400
+    path: ./ruleset-cache/KuwoMusic.yaml
+  MiguMusic:
+    type: http
+    behavior: classical
+    url: https://raw.githubusercontent.com/BrownieCoder/proxy-rulesets/main/ruleset/MiguMusic.yaml
+    interval: 86400
+    path: ./ruleset-cache/MiguMusic.yaml
+  WeSing:
+    type: http
+    behavior: classical
+    url: https://raw.githubusercontent.com/BrownieCoder/proxy-rulesets/main/ruleset/WeSing.yaml
+    interval: 86400
+    path: ./ruleset-cache/WeSing.yaml
+  MiguVideo:
+    type: http
+    behavior: classical
+    url: https://raw.githubusercontent.com/BrownieCoder/proxy-rulesets/main/ruleset/MiguVideo.yaml
+    interval: 86400
+    path: ./ruleset-cache/MiguVideo.yaml
+  Tongcheng58:
+    type: http
+    behavior: classical
+    url: https://raw.githubusercontent.com/BrownieCoder/proxy-rulesets/main/ruleset/Tongcheng58.yaml
+    interval: 86400
+    path: ./ruleset-cache/Tongcheng58.yaml
   Zhuanzhuan:
     type: http
     behavior: classical
