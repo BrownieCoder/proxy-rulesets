@@ -470,5 +470,9 @@
   "KuwoMusic": {
     "path": "ruleset/KuwoMusic.yaml",
     "behavior": "classical"
+  },
+  "MiguMusic": {
+    "path": "ruleset/MiguMusic.yaml",
+    "behavior": "classical"
   }
 }

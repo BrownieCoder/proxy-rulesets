@@ -1242,6 +1242,15 @@
     "warning": "官网主机全部路径随组；商店的另域隐私、订阅协议及其他音乐平台独立匹配。匿名 HTTPS 请求本轮 TLS 握手超时，归属依据是同主机公开索引与国区商店；未播放、登录、付费、下载或验证原生流量。另域注册协议 `i.kuwo.cn` 保留原路由，不随酷我官网组。 规则按主机匹配，不按 URL 路径或进程匹配；跨主机请求独立匹配，可能使用不同出口。[官方依据与范围](../research/KuwoMusic-routing.md)。"
   },
   {
+    "id": "migu-music",
+    "provider": "MiguMusic",
+    "name": "咪咕音乐 / Migu Music",
+    "category": "影音",
+    "description": "仅 music.migu.cn：咪咕音乐公开网站与同主机的入口页面，不代表完整 App 流量。",
+    "policyLabel": "公开入口：默认直连，可选代理",
+    "warning": "音乐官网全部路径随组，另域隐私、咪咕视频与其他集团站点不随组。仅核对同主机跳转和静态网页壳，未渲染脚本、播放、使用彩铃、登录、付费、下载或测量原生流量。彩铃版产品介绍 `y.migu.cn` 保留原路由，不随音乐官网组。 规则按主机匹配，不按 URL 路径或进程匹配；跨主机请求独立匹配，可能使用不同出口。[官方依据与范围](../research/MiguMusic-routing.md)。"
+  },
+  {
     "id": "privacy",
     "provider": "Privacy",
     "name": "隐私拦截",

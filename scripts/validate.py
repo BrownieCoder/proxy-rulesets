@@ -5927,6 +5927,21 @@ def validate_kuwo_music(root: Path = ROOT) -> None:
     )
 
 
+def validate_migu_music(root: Path = ROOT) -> None:
+    from public_app import validate_public_app
+
+    parse_policy_groups(root)
+    validate_public_app(
+        root, provider="MiguMusic", target="🎧 咪咕音乐",
+        host="music.migu.cn",
+        controls=(
+            "migu.cn", "www.migu.cn", "passport.migu.cn",
+            "www.miguvideo.com", "y.qq.com", "www.kugou.com",
+            "y.migu.cn",
+        ),
+    )
+
+
 def validate_tree(root: Path = ROOT) -> int:
     sources = json.loads((root / "sources.json").read_text(encoding="utf-8"))
     local_sources = json.loads((root / "local-rulesets.json").read_text(encoding="utf-8"))
@@ -6082,6 +6097,7 @@ def validate_tree(root: Path = ROOT) -> int:
     validate_toutiao(root)
     validate_job_51job(root)
     validate_kuwo_music(root)
+    validate_migu_music(root)
     validate_policy_group_runtime_fields(root)
     from generate_catalog import generate
     generate(root)
