@@ -1278,6 +1278,15 @@
     "warning": "仅 `www.58.com` 本身的全部路径随组，包括城市选择；匿名首页本次重定向至港站，另有公开索引呈北京站。各城市、隐私、认证和素材另域不随组；未发帖、求职、交易、登录、下载或测量原生流量。同主机的招聘目录随组；另域发布招聘 `post.58.com` 和登记简历 `jianli.58.com` 保留原路由。 规则按主机匹配，不按 URL 路径或进程匹配；跨主机请求独立匹配，可能使用不同出口。[官方依据与范围](../research/Tongcheng58-routing.md)。"
   },
   {
+    "id": "zhuanzhuan",
+    "provider": "Zhuanzhuan",
+    "name": "转转 / Zhuanzhuan",
+    "category": "购物",
+    "description": "仅 www.zhuanzhuan.com：转转品牌官网和同主机的公开服务介绍，不代表完整 App 流量。",
+    "policyLabel": "公开入口：默认直连，可选代理",
+    "warning": "官网主机全部路径随组；另域隐私、独立客户端主机和静态资源不随组。仅核对静态网页与公开协议，未渲染网页、查看商品、登录、交易、使用回收服务或验证原生 App 流量。联系页的图标引用和协议页的样式引用均在另域 `img.58cdn.com.cn`，保留原路由。 规则按主机匹配，不按 URL 路径或进程匹配；跨主机请求独立匹配，可能使用不同出口。[官方依据与范围](../research/Zhuanzhuan-routing.md)。"
+  },
+  {
     "id": "privacy",
     "provider": "Privacy",
     "name": "隐私拦截",

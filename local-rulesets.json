@@ -486,5 +486,9 @@
   "Tongcheng58": {
     "path": "ruleset/Tongcheng58.yaml",
     "behavior": "classical"
+  },
+  "Zhuanzhuan": {
+    "path": "ruleset/Zhuanzhuan.yaml",
+    "behavior": "classical"
   }
 }

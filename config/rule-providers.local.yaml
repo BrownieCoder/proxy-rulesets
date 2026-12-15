@@ -584,3 +584,7 @@ rule-providers:
     type: file
     behavior: classical
     path: ./ruleset/Tongcheng58.yaml
+  Zhuanzhuan:
+    type: file
+    behavior: classical
+    path: ./ruleset/Zhuanzhuan.yaml
