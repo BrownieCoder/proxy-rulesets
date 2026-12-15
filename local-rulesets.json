@@ -502,5 +502,9 @@
   "TencentComics": {
     "path": "ruleset/TencentComics.yaml",
     "behavior": "classical"
+  },
+  "Suning": {
+    "path": "ruleset/Suning.yaml",
+    "behavior": "classical"
   }
 }
