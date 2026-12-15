@@ -459,6 +459,10 @@
     "path": "ruleset/KugouMusic.yaml",
     "behavior": "classical"
   },
+  "Toutiao": {
+    "path": "ruleset/Toutiao.yaml",
+    "behavior": "classical"
+  },
   "Job51": {
     "path": "ruleset/Job51.yaml",
     "behavior": "classical"

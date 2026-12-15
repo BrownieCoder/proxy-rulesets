@@ -124,6 +124,7 @@
 | [网易 LOFTER / NetEase LOFTER](services/lofter.md) | 仅 www.lofter.com：网易 LOFTER 官网、同主机登录入口和公开政策，不代表完整 App 流量。 | [获取地址](services/lofter.md#规则地址) · [查看规则](ruleset/LOFTER.yaml) |
 | [脉脉 / Maimai](services/maimai.md) | 仅 maimai.cn：脉脉官网及其同主机公开入口，不代表完整 App 流量。 | [获取地址](services/maimai.md#规则地址) · [查看规则](ruleset/Maimai.yaml) |
 | [Soul / Soul App](services/soul.md) | 仅 www.soulapp.cn：Soul 官网及其同主机公开介绍，不代表完整 App 流量。 | [获取地址](services/soul.md#规则地址) · [查看规则](ruleset/Soul.yaml) |
+| [今日头条 / Toutiao](services/toutiao.md) | 仅 www.toutiao.com：今日头条公开网站及同主机协议入口，不代表完整 App 流量。 | [获取地址](services/toutiao.md#规则地址) · [查看规则](ruleset/Toutiao.yaml) |
 
 ### 生活服务
 
