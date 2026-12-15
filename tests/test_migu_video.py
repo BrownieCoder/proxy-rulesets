@@ -13,5 +13,6 @@ class MiguVideoContract(contract.PublicAppContract):
         "miguvideo.com", "m.miguvideo.com", "pcdown.miguvideo.com",
         "passport.migu.cn", "kf.migu.cn", "img.cmvideo.cn",
         "www.migu.cn", "music.migu.cn",
+        "wapx.cmvideo.cn",
     )
     gate = staticmethod(validate_migu_video)
