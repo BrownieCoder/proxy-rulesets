@@ -6004,6 +6004,22 @@ def validate_zhuanzhuan(root: Path = ROOT) -> None:
     )
 
 
+def validate_zhishixingqiu(root: Path = ROOT) -> None:
+    from public_app import validate_public_app
+
+    parse_policy_groups(root)
+    validate_public_app(
+        root, provider="ZhishiXingqiu", target="🌟 知识星球",
+        host="www.zsxq.com",
+        controls=(
+            "zsxq.com", "wx.zsxq.com", "garden.zsxq.com",
+            "doc.zsxq.com", "cs.zsxq.com", "security.zsxq.com",
+            "support.zsxq.com", "wj.qq.com", "a.app.qq.com",
+            "apps.apple.com", "appgallery.huawei.com",
+        ),
+    )
+
+
 def validate_tree(root: Path = ROOT) -> int:
     sources = json.loads((root / "sources.json").read_text(encoding="utf-8"))
     local_sources = json.loads((root / "local-rulesets.json").read_text(encoding="utf-8"))
@@ -6164,6 +6180,7 @@ def validate_tree(root: Path = ROOT) -> int:
     validate_migu_video(root)
     validate_tongcheng_58(root)
     validate_zhuanzhuan(root)
+    validate_zhishixingqiu(root)
     validate_policy_group_runtime_fields(root)
     from generate_catalog import generate
     generate(root)

@@ -130,6 +130,7 @@
 | [脉脉 / Maimai](services/maimai.md) | 仅 maimai.cn：脉脉官网及其同主机公开入口，不代表完整 App 流量。 | [获取地址](services/maimai.md#规则地址) · [查看规则](ruleset/Maimai.yaml) |
 | [Soul / Soul App](services/soul.md) | 仅 www.soulapp.cn：Soul 官网及其同主机公开介绍，不代表完整 App 流量。 | [获取地址](services/soul.md#规则地址) · [查看规则](ruleset/Soul.yaml) |
 | [今日头条 / Toutiao](services/toutiao.md) | 仅 www.toutiao.com：今日头条公开网站及同主机协议入口，不代表完整 App 流量。 | [获取地址](services/toutiao.md#规则地址) · [查看规则](ruleset/Toutiao.yaml) |
+| [知识星球 / Zhishi Xingqiu](services/zhishixingqiu.md) | 仅 www.zsxq.com：知识星球产品官网和同主机公开介绍，不代表完整 App 流量。 | [获取地址](services/zhishixingqiu.md#规则地址) · [查看规则](ruleset/ZhishiXingqiu.yaml) |
 
 ### 生活服务
 

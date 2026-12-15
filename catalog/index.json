@@ -2148,6 +2148,21 @@
       "ruleCount": 1
     },
     {
+      "id": "zhishixingqiu",
+      "provider": "ZhishiXingqiu",
+      "name": "知识星球 / Zhishi Xingqiu",
+      "category": "社交",
+      "description": "仅 www.zsxq.com：知识星球产品官网和同主机公开介绍，不代表完整 App 流量。",
+      "policyLabel": "公开入口：默认直连，可选代理",
+      "warning": "官网主机的全部路径随组；另域网页版社群、账号、文件、客服和政策不随组。仅核对公开介绍和链接，未登录、加入社群、访问付费内容、上传文件、下载或实测原生 App 流量。官网列出的 `apps.apple.com` 仍走 Apple 策略；`appgallery.huawei.com` 保留原 ChinaMax 路由。 规则按主机匹配，不按 URL 路径或进程匹配；跨主机请求独立匹配，可能使用不同出口。[官方依据与范围](../research/ZhishiXingqiu-routing.md)。",
+      "path": "ruleset/ZhishiXingqiu.yaml",
+      "policy": "🌟 知识星球",
+      "rawUrl": "https://raw.githubusercontent.com/BrownieCoder/proxy-rulesets/main/ruleset/ZhishiXingqiu.yaml",
+      "sourceUrl": "https://github.com/BrownieCoder/proxy-rulesets/blob/main/ruleset/ZhishiXingqiu.yaml",
+      "page": "services/zhishixingqiu.md",
+      "ruleCount": 1
+    },
+    {
       "id": "privacy",
       "provider": "Privacy",
       "name": "隐私拦截",

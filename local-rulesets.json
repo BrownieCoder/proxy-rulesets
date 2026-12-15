@@ -490,5 +490,9 @@
   "Zhuanzhuan": {
     "path": "ruleset/Zhuanzhuan.yaml",
     "behavior": "classical"
+  },
+  "ZhishiXingqiu": {
+    "path": "ruleset/ZhishiXingqiu.yaml",
+    "behavior": "classical"
   }
 }

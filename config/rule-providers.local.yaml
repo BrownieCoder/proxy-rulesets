@@ -588,3 +588,7 @@ rule-providers:
     type: file
     behavior: classical
     path: ./ruleset/Zhuanzhuan.yaml
+  ZhishiXingqiu:
+    type: file
+    behavior: classical
+    path: ./ruleset/ZhishiXingqiu.yaml
