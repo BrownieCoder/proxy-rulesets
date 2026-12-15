@@ -5912,6 +5912,21 @@ def validate_job_51job(root: Path = ROOT) -> None:
     )
 
 
+def validate_kuwo_music(root: Path = ROOT) -> None:
+    from public_app import validate_public_app
+
+    parse_policy_groups(root)
+    validate_public_app(
+        root, provider="KuwoMusic", target="🎵 酷我音乐",
+        host="www.kuwo.cn",
+        controls=(
+            "kuwo.cn", "m.kuwo.cn", "vip1.kuwo.cn",
+            "y.qq.com", "www.kugou.com", "music.163.com",
+            "i.kuwo.cn",
+        ),
+    )
+
+
 def validate_tree(root: Path = ROOT) -> int:
     sources = json.loads((root / "sources.json").read_text(encoding="utf-8"))
     local_sources = json.loads((root / "local-rulesets.json").read_text(encoding="utf-8"))
@@ -6066,6 +6081,7 @@ def validate_tree(root: Path = ROOT) -> int:
     validate_kugou_music(root)
     validate_toutiao(root)
     validate_job_51job(root)
+    validate_kuwo_music(root)
     validate_policy_group_runtime_fields(root)
     from generate_catalog import generate
     generate(root)

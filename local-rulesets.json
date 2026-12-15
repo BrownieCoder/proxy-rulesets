@@ -466,5 +466,9 @@
   "Job51": {
     "path": "ruleset/Job51.yaml",
     "behavior": "classical"
+  },
+  "KuwoMusic": {
+    "path": "ruleset/KuwoMusic.yaml",
+    "behavior": "classical"
   }
 }

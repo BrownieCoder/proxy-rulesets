@@ -846,3 +846,9 @@ rule-providers:
     url: https://raw.githubusercontent.com/BrownieCoder/proxy-rulesets/main/ruleset/Job51.yaml
     interval: 86400
     path: ./ruleset-cache/Job51.yaml
+  KuwoMusic:
+    type: http
+    behavior: classical
+    url: https://raw.githubusercontent.com/BrownieCoder/proxy-rulesets/main/ruleset/KuwoMusic.yaml
+    interval: 86400
+    path: ./ruleset-cache/KuwoMusic.yaml

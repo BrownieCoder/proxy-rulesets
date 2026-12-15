@@ -564,3 +564,7 @@ rule-providers:
     type: file
     behavior: classical
     path: ./ruleset/Job51.yaml
+  KuwoMusic:
+    type: file
+    behavior: classical
+    path: ./ruleset/KuwoMusic.yaml
