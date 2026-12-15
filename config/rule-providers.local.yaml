@@ -596,3 +596,7 @@ rule-providers:
     type: file
     behavior: classical
     path: ./ruleset/CaocaoChuxing.yaml
+  TencentComics:
+    type: file
+    behavior: classical
+    path: ./ruleset/TencentComics.yaml

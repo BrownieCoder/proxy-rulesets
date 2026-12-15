@@ -894,3 +894,9 @@ rule-providers:
     url: https://raw.githubusercontent.com/BrownieCoder/proxy-rulesets/main/ruleset/CaocaoChuxing.yaml
     interval: 86400
     path: ./ruleset-cache/CaocaoChuxing.yaml
+  TencentComics:
+    type: http
+    behavior: classical
+    url: https://raw.githubusercontent.com/BrownieCoder/proxy-rulesets/main/ruleset/TencentComics.yaml
+    interval: 86400
+    path: ./ruleset-cache/TencentComics.yaml

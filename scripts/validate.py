@@ -6036,6 +6036,22 @@ def validate_caocao_chuxing(root: Path = ROOT) -> None:
     )
 
 
+def validate_tencent_comics(root: Path = ROOT) -> None:
+    from public_app import validate_public_app
+
+    parse_policy_groups(root)
+    validate_public_app(
+        root, provider="TencentComics", target="📚 腾讯动漫",
+        host="ac.qq.com",
+        controls=(
+            "m.ac.qq.com", "mobile.ac.qq.com", "actencent.qq.com",
+            "gtimgcdn.ac.qq.com", "manhua.acimg.cn", "v.qq.com",
+            "film.qq.com", "privacy.qq.com", "y.qq.com",
+            "weibo.com",
+        ),
+    )
+
+
 def validate_tree(root: Path = ROOT) -> int:
     sources = json.loads((root / "sources.json").read_text(encoding="utf-8"))
     local_sources = json.loads((root / "local-rulesets.json").read_text(encoding="utf-8"))
@@ -6198,6 +6214,7 @@ def validate_tree(root: Path = ROOT) -> int:
     validate_zhuanzhuan(root)
     validate_zhishixingqiu(root)
     validate_caocao_chuxing(root)
+    validate_tencent_comics(root)
     validate_policy_group_runtime_fields(root)
     from generate_catalog import generate
     generate(root)

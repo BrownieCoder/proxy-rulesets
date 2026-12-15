@@ -498,5 +498,9 @@
   "CaocaoChuxing": {
     "path": "ruleset/CaocaoChuxing.yaml",
     "behavior": "classical"
+  },
+  "TencentComics": {
+    "path": "ruleset/TencentComics.yaml",
+    "behavior": "classical"
   }
 }
