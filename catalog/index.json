@@ -2034,7 +2034,7 @@
       "category": "影音",
       "description": "仅 music.migu.cn：咪咕音乐公开网站与同主机的入口页面，不代表完整 App 流量。",
       "policyLabel": "公开入口：默认直连，可选代理",
-      "warning": "音乐官网全部路径随组，另域隐私、咪咕视频与其他集团站点不随组。仅核对同主机跳转和静态网页壳，未渲染脚本、播放、使用彩铃、登录、付费、下载或测量原生流量。 规则按主机匹配，不按 URL 路径或进程匹配；跨主机请求独立匹配，可能使用不同出口。[官方依据与范围](../research/MiguMusic-routing.md)。",
+      "warning": "音乐官网全部路径随组，另域隐私、咪咕视频与其他集团站点不随组。仅核对同主机跳转和静态网页壳，未渲染脚本、播放、使用彩铃、登录、付费、下载或测量原生流量。彩铃版产品介绍 `y.migu.cn` 保留原路由，不随音乐官网组。 规则按主机匹配，不按 URL 路径或进程匹配；跨主机请求独立匹配，可能使用不同出口。[官方依据与范围](../research/MiguMusic-routing.md)。",
       "path": "ruleset/MiguMusic.yaml",
       "policy": "🎧 咪咕音乐",
       "rawUrl": "https://raw.githubusercontent.com/BrownieCoder/proxy-rulesets/main/ruleset/MiguMusic.yaml",

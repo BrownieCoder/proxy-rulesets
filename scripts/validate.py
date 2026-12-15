@@ -5890,6 +5890,7 @@ def validate_migu_music(root: Path = ROOT) -> None:
         controls=(
             "migu.cn", "www.migu.cn", "passport.migu.cn",
             "www.miguvideo.com", "y.qq.com", "www.kugou.com",
+            "y.migu.cn",
         ),
     )
 

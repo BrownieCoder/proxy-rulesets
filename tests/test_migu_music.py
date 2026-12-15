@@ -12,5 +12,6 @@ class MiguMusicContract(contract.PublicAppContract):
     controls = (
         "migu.cn", "www.migu.cn", "passport.migu.cn",
         "www.miguvideo.com", "y.qq.com", "www.kugou.com",
+        "y.migu.cn",
     )
     gate = staticmethod(validate_migu_music)
