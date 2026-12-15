@@ -5890,6 +5890,7 @@ def validate_kuwo_music(root: Path = ROOT) -> None:
         controls=(
             "kuwo.cn", "m.kuwo.cn", "vip1.kuwo.cn",
             "y.qq.com", "www.kugou.com", "music.163.com",
+            "i.kuwo.cn",
         ),
     )
 

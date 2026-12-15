@@ -12,5 +12,6 @@ class KuwoMusicContract(contract.PublicAppContract):
     controls = (
         "kuwo.cn", "m.kuwo.cn", "vip1.kuwo.cn",
         "y.qq.com", "www.kugou.com", "music.163.com",
+        "i.kuwo.cn",
     )
     gate = staticmethod(validate_kuwo_music)
