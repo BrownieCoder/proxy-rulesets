@@ -675,6 +675,56 @@
       "rulesSha256": "68dcf415d77c29bf0421ed8c4ea8fc84cf28ab0e770b90a451dd45bb554414e2",
       "ruleCount": 1
     },
+    "ruleset/Toutiao.yaml": {
+      "sha256": "5a71d1384b1101bcd7a8cee6fce57b4de92d8ccdd4dfa81b133a4ff5c87792c8",
+      "rulesSha256": "2850a9e93ac742a631182941ff4e7ca2ddf2a28d2a6cf4e0d0e0426f80756a4c",
+      "ruleCount": 1
+    },
+    "ruleset/Job51.yaml": {
+      "sha256": "38ce371fe879cdb32b14a1a8661f7967e58236c12e606692668fa6e45d7db5c3",
+      "rulesSha256": "0b85c2762d23f2dff892b8ba9cf2f381506a87137d3795b9d414ec0c4b416e90",
+      "ruleCount": 1
+    },
+    "ruleset/KuwoMusic.yaml": {
+      "sha256": "39c6c1725281f7464086bc7af6a96e1a9ea808d4f081fec1c2d6df1a5cedb38f",
+      "rulesSha256": "683cb8ed0c2bb6fac56ee28f5394ab517853c135cb8da2d284884a8ab6f682c1",
+      "ruleCount": 1
+    },
+    "ruleset/MiguMusic.yaml": {
+      "sha256": "7bd32bfee4538c896b4db55eb8d0c6b32d0a0ff49d8b920f307c8366c2f73de7",
+      "rulesSha256": "129cf85be39a28de252672d85e960c1783b78825b6712fe9e37a3ea4a9f1d7e2",
+      "ruleCount": 1
+    },
+    "ruleset/WeSing.yaml": {
+      "sha256": "dd3b884fdc2dd6a8219bda1a55c67699f77374107182d0ed70ceeb7534a052f7",
+      "rulesSha256": "b513171c31aed95a1ef071e1fac15775c209199107f594844fae2fc7126d67ea",
+      "ruleCount": 1
+    },
+    "ruleset/MiguVideo.yaml": {
+      "sha256": "724aa51fe0f05b0703d7ad4f3cf740dd0c15bf301db3fe407cbc0b04d343718c",
+      "rulesSha256": "6abb99fd7f865701dee897005151b781a743cafa0a4d1d51e0ce23471760fca7",
+      "ruleCount": 1
+    },
+    "ruleset/Tongcheng58.yaml": {
+      "sha256": "5f59046a1e876bb3770283ee50a0d1aa61b73f8c82357ccd220ee4e948fab285",
+      "rulesSha256": "0c19ca87fe3a9c57a31b68d3674a9ce2faf47fef593b8688996cf6970ab4c236",
+      "ruleCount": 1
+    },
+    "ruleset/Zhuanzhuan.yaml": {
+      "sha256": "366df9a6fc6d7e8c6c0f16e1a278fc9ba22b6332f39813d303672b13b20e4b98",
+      "rulesSha256": "997db4652cacdfb36d88b4bc9366f661f7b04d1cc923af82108e9a3174696626",
+      "ruleCount": 1
+    },
+    "ruleset/ZhishiXingqiu.yaml": {
+      "sha256": "f5af171d0f66b15d75eae3cdfb7a97cccfe0e2e121da9d8ffa8201c796eed3ae",
+      "rulesSha256": "e10810b5669741d92b92305246f407846a715f7077b89f775933a02e50c0b719",
+      "ruleCount": 1
+    },
+    "ruleset/CaocaoChuxing.yaml": {
+      "sha256": "d6afcafad5dd554c0a935278a92da02c72e3a901711a1dda398e44b83dbf98d8",
+      "rulesSha256": "473b5b3d7c0aa2e0aa3db4836aa581925190d26d4c7e1590123394027ea4ca68",
+      "ruleCount": 1
+    },
     "ruleset/TencentComics.yaml": {
       "sha256": "8e2aaee62a8b9ff10d63a59b580262d978998fc7a6fe39043a2d94ef5a2f5966",
       "rulesSha256": "ef6c8cefb437faefb38034ca92f60a5bafa2e9191f4c73e45f936b38b34329f2",
@@ -701,10 +751,10 @@
       "ruleCount": 142
     }
   },
-  "readmeCatalogSha256": "b332a48e4a825eaae88e92ed006d6ea85f1f68258d3a06a1caed186267d8d53b",
+  "readmeCatalogSha256": "d824013c73ae7bc3a5bec93f796d2f16694b6321219832ae4c7844d1f68f3692",
   "artifacts": {
-    "config/rule-providers.local.yaml": "725e99ccb38ae4cd69e4c5b4816e7a919d3672a264ceca9abceadacdda18924f",
-    "config/rule-providers.remote.yaml": "92de1d765331b561eadc61f922f2febb987260862e7535319c3aa04b38d48f30",
+    "config/rule-providers.local.yaml": "e3fc70b43a516b33a18cbef1351edbaddc22fd004141c8bdb99acd01b05d739d",
+    "config/rule-providers.remote.yaml": "b4d7fe5fee3d4efc542e9f501e810851be7edd5bb7c0361026f1efe39acaf1e8",
     "services/siri-ai.md": "ce89c6c56fc80f0be2fbc42f4958f4350878118d2bd776178472411296e03f51",
     "services/openai.md": "8fdd689c9dd39faa2b2c666c2323c81ab711a8186b4441417d8a424f3e52f59f",
     "services/claude.md": "a09a8ef15d9028416b219c549bce86557eed0eaa2edf1d4e8679766306a46867",
@@ -840,11 +890,21 @@
     "services/heytea-go.md": "8519afecba91f80b8e858705dc9730f1840e9d22faa00da21ef6010cdb4d4d7f",
     "services/anjuke.md": "6639aa72523f290301811f0950a8d01819195faa888b12a1f334690536142a5b",
     "services/kugou-music.md": "74d6cc27bd281437fffab2d60d2a62a598a8f272fff6834a0489a4c97efb3528",
+    "services/toutiao.md": "db5009504384515e834605ec3bdf8e7a2ecc3f81ebc19565da32af18b6ae2f52",
+    "services/51job.md": "0419a736aca96ec95f10bd74820cc7e86ae8ffeb6d8d805e0eb04d73b2ecbdcc",
+    "services/kuwo-music.md": "98cabb99361e04dab089a28108ace4ade7fe40972f7688cc5d423024b58161c9",
+    "services/migu-music.md": "a9b6641262f237b11a04981b345f90aa7024dfef9322981b23ade2146af3bc67",
+    "services/wesing.md": "4ff61180b92f80a7c29f0266001788bba1050a79fc7fcb4c58f12abc8093d885",
+    "services/migu-video.md": "71a4a6783b278199d576835be401f38ad7bf7ad8579b4792ab6c9d9e15157414",
+    "services/58-tongcheng.md": "068ed4b9d10a47c5683c1ef6b34ad8782f1a7407fd0d351b246fbbdc68233d55",
+    "services/zhuanzhuan.md": "ede08446af360087602f1396bd185a114cc27abe425d2c15cd5a1b015d2e4206",
+    "services/zhishixingqiu.md": "15bb051fcca40249a3fe212be10e6bcf05e1e11ce02c8a2dd10b6acdba132525",
+    "services/caocao-chuxing.md": "c5aad8f4d8cf3c19c888fa59f49797f1b273c2c3adbbac7cfd2ca49e3962f5c3",
     "services/tencent-comics.md": "30a8f44f15aeceda4f2c7f030670228a9293691a20f5696c8fcc94935d2e96af",
     "services/privacy.md": "677ec7910c10d5cb900992d78ba004f672d8f9479589da491ac8f8c7ad266d39",
     "services/hijacking.md": "294b35a9c87f5cc35f823b0e27f7a9d6b630ce89de2dd700c87f06fdc94a2c6b",
     "services/china-max.md": "6643add76f147982fc7eeb99de07c76ed94db354f765715c02ad8f8e099ecf9d",
     "services/lan.md": "d1f6618a4aff08dcbe661249968b8cc0468049a6dd378868570632dbcbb73653",
-    "catalog/index.json": "9b8c0f3e97b105cf8810054fb140f616c0e20117344b352d313312408ba06735"
+    "catalog/index.json": "7d3623f704f5461a5113c109c611886856a6e5845c41322f49352d08274965f8"
   }
 }
