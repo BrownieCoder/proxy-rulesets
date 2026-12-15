@@ -2028,6 +2028,21 @@
       "ruleCount": 1
     },
     {
+      "id": "toutiao",
+      "provider": "Toutiao",
+      "name": "今日头条 / Toutiao",
+      "category": "社交",
+      "description": "仅 www.toutiao.com：今日头条公开网站及同主机协议入口，不代表完整 App 流量。",
+      "policyLabel": "公开入口：默认直连，可选代理",
+      "warning": "官网主机的全部路径随组。裸域、另域头条号、共享静态资源与另域会员协议不随组。仅阅读公开页面和链接，未加载脚本、浏览个性化内容、登录、支付、播放或测量原生 App 流量。移动入口 `m.toutiao.com` 的首跳保留原路由；重定向到 `www.toutiao.com` 后，官网请求才随组。 规则按主机匹配，不按 URL 路径或进程匹配；跨主机请求独立匹配，可能使用不同出口。[官方依据与范围](../research/Toutiao-routing.md)。",
+      "path": "ruleset/Toutiao.yaml",
+      "policy": "📰 今日头条",
+      "rawUrl": "https://raw.githubusercontent.com/BrownieCoder/proxy-rulesets/main/ruleset/Toutiao.yaml",
+      "sourceUrl": "https://github.com/BrownieCoder/proxy-rulesets/blob/main/ruleset/Toutiao.yaml",
+      "page": "services/toutiao.md",
+      "ruleCount": 1
+    },
+    {
       "id": "privacy",
       "provider": "Privacy",
       "name": "隐私拦截",

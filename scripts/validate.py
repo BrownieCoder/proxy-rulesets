@@ -5880,6 +5880,22 @@ def validate_kugou_music(root: Path = ROOT) -> None:
     )
 
 
+def validate_toutiao(root: Path = ROOT) -> None:
+    from public_app import validate_public_app
+
+    parse_policy_groups(root)
+    validate_public_app(
+        root, provider="Toutiao", target="📰 今日头条",
+        host="www.toutiao.com",
+        controls=(
+            "toutiao.com", "mp.toutiao.com", "unpkg.byted-static.com",
+            "sf3-cdn-tos.douyinstatic.com", "ttwid.bytedance.com", "lf9-cdn-tos.draftstatic.com",
+            "lf3-cdn-tos.draftstatic.com", "news.qq.com",
+            "m.toutiao.com",
+        ),
+    )
+
+
 def validate_tree(root: Path = ROOT) -> int:
     sources = json.loads((root / "sources.json").read_text(encoding="utf-8"))
     local_sources = json.loads((root / "local-rulesets.json").read_text(encoding="utf-8"))
@@ -6032,6 +6048,7 @@ def validate_tree(root: Path = ROOT) -> int:
     validate_heytea_go(root)
     validate_anjuke(root)
     validate_kugou_music(root)
+    validate_toutiao(root)
     validate_policy_group_runtime_fields(root)
     from generate_catalog import generate
     generate(root)
