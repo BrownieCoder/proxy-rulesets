@@ -13,5 +13,6 @@ class ZhishiXingqiuContract(contract.PublicAppContract):
         "zsxq.com", "wx.zsxq.com", "garden.zsxq.com",
         "doc.zsxq.com", "cs.zsxq.com", "security.zsxq.com",
         "support.zsxq.com", "wj.qq.com", "a.app.qq.com",
+        "apps.apple.com", "appgallery.huawei.com",
     )
     gate = staticmethod(validate_zhishixingqiu)

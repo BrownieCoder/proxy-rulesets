@@ -5891,6 +5891,7 @@ def validate_zhishixingqiu(root: Path = ROOT) -> None:
             "zsxq.com", "wx.zsxq.com", "garden.zsxq.com",
             "doc.zsxq.com", "cs.zsxq.com", "security.zsxq.com",
             "support.zsxq.com", "wj.qq.com", "a.app.qq.com",
+            "apps.apple.com", "appgallery.huawei.com",
         ),
     )
 
