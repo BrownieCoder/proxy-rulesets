@@ -77,6 +77,7 @@
 | [全民K歌 / WeSing](services/wesing.md) | 仅 kg.qq.com：全民K歌产品官网与同主机公开协议入口，不代表完整 App 流量。 | [获取地址](services/wesing.md#规则地址) · [查看规则](ruleset/WeSing.yaml) |
 | [咪咕视频 / Migu Video](services/migu-video.md) | 仅 www.miguvideo.com：咪咕视频官网和同主机的体育、节目入口，不代表完整 App 流量。 | [获取地址](services/migu-video.md#规则地址) · [查看规则](ruleset/MiguVideo.yaml) |
 | [腾讯动漫 / Tencent Comics](services/tencent-comics.md) | 仅 ac.qq.com：腾讯动漫官网及同主机公开内容入口，不代表完整 App 流量。 | [获取地址](services/tencent-comics.md#规则地址) · [查看规则](ruleset/TencentComics.yaml) |
+| [汽水音乐 / Qishui Music](services/qishui-music.md) | 仅 qishui.douyin.com：汽水音乐品牌公开入口及同主机页面，不代表完整 App 流量。 | [获取地址](services/qishui-music.md#规则地址) · [查看规则](ruleset/QishuiMusic.yaml) |
 
 ### 购物
 

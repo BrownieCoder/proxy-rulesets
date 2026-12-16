@@ -906,3 +906,9 @@ rule-providers:
     url: https://raw.githubusercontent.com/BrownieCoder/proxy-rulesets/main/ruleset/Suning.yaml
     interval: 86400
     path: ./ruleset-cache/Suning.yaml
+  QishuiMusic:
+    type: http
+    behavior: classical
+    url: https://raw.githubusercontent.com/BrownieCoder/proxy-rulesets/main/ruleset/QishuiMusic.yaml
+    interval: 86400
+    path: ./ruleset-cache/QishuiMusic.yaml

@@ -604,3 +604,7 @@ rule-providers:
     type: file
     behavior: classical
     path: ./ruleset/Suning.yaml
+  QishuiMusic:
+    type: file
+    behavior: classical
+    path: ./ruleset/QishuiMusic.yaml
