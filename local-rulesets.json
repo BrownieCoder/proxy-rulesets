@@ -506,5 +506,9 @@
   "Suning": {
     "path": "ruleset/Suning.yaml",
     "behavior": "classical"
+  },
+  "QingtingFM": {
+    "path": "ruleset/QingtingFM.yaml",
+    "behavior": "classical"
   }
 }

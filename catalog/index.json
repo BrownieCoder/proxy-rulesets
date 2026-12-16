@@ -2208,6 +2208,21 @@
       "ruleCount": 1
     },
     {
+      "id": "qingting-fm",
+      "provider": "QingtingFM",
+      "name": "蜻蜓FM / Qingting FM",
+      "category": "影音",
+      "description": "仅 www.qtfm.cn：蜻蜓FM官网公开门户和同主机入口，不代表完整 App 流量。",
+      "policyLabel": "公开入口：默认直连，可选代理",
+      "warning": "新官网主机全部路径随组；旧官网的首跳及另域政策、主播、开放平台、移动、素材和支付入口独立匹配。未登录、收听节目、访问主播功能、付费、下载或实测原生 App 流量。 规则按主机匹配，不按 URL 路径或进程匹配；跨主机请求独立匹配，可能使用不同出口。[官方依据与范围](../research/QingtingFM-routing.md)。",
+      "path": "ruleset/QingtingFM.yaml",
+      "policy": "🎧 蜻蜓FM",
+      "rawUrl": "https://raw.githubusercontent.com/BrownieCoder/proxy-rulesets/main/ruleset/QingtingFM.yaml",
+      "sourceUrl": "https://github.com/BrownieCoder/proxy-rulesets/blob/main/ruleset/QingtingFM.yaml",
+      "page": "services/qingting-fm.md",
+      "ruleCount": 1
+    },
+    {
       "id": "privacy",
       "provider": "Privacy",
       "name": "隐私拦截",
