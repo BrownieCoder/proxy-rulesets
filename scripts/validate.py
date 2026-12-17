@@ -6069,6 +6069,21 @@ def validate_suning(root: Path = ROOT) -> None:
     )
 
 
+def validate_shimo(root: Path = ROOT) -> None:
+    from public_app import validate_public_app
+
+    parse_policy_groups(root)
+    validate_public_app(
+        root, provider="Shimo", target="📄 石墨文档",
+        host="shimo.im",
+        controls=(
+            "www.shimo.im", "shimo.net", "open.shimo.im",
+            "as.smgv.cn", "h5.dingtalk.com", "app.mokahr.com",
+            "weibo.com",
+        ),
+    )
+
+
 def validate_tree(root: Path = ROOT) -> int:
     sources = json.loads((root / "sources.json").read_text(encoding="utf-8"))
     local_sources = json.loads((root / "local-rulesets.json").read_text(encoding="utf-8"))
@@ -6233,6 +6248,7 @@ def validate_tree(root: Path = ROOT) -> int:
     validate_caocao_chuxing(root)
     validate_tencent_comics(root)
     validate_suning(root)
+    validate_shimo(root)
     validate_policy_group_runtime_fields(root)
     from generate_catalog import generate
     generate(root)
