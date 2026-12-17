@@ -604,3 +604,7 @@ rule-providers:
     type: file
     behavior: classical
     path: ./ruleset/Suning.yaml
+  YoudaoNote:
+    type: file
+    behavior: classical
+    path: ./ruleset/YoudaoNote.yaml

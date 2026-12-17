@@ -506,5 +506,9 @@
   "Suning": {
     "path": "ruleset/Suning.yaml",
     "behavior": "classical"
+  },
+  "YoudaoNote": {
+    "path": "ruleset/YoudaoNote.yaml",
+    "behavior": "classical"
   }
 }
