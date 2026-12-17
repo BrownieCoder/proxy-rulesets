@@ -604,3 +604,7 @@ rule-providers:
     type: file
     behavior: classical
     path: ./ruleset/Suning.yaml
+  CamScanner:
+    type: file
+    behavior: classical
+    path: ./ruleset/CamScanner.yaml

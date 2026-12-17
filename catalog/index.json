@@ -2208,6 +2208,21 @@
       "ruleCount": 1
     },
     {
+      "id": "camscanner",
+      "provider": "CamScanner",
+      "name": "扫描全能王 / CamScanner",
+      "category": "办公",
+      "description": "仅 www.camscanner.com：扫描全能王全球官网及同主机页面，不代表完整 App 流量。",
+      "policyLabel": "公开入口：默认直连，可选代理",
+      "warning": "此规则覆盖全球官网主机全部语言和工具路径，不限中国区。博客、素材、另域隐私与开放站点保持原路由；未打开文件、运行 OCR/PDF 工具、上传、登录、下载或实测原生流量。 规则按主机匹配，不按 URL 路径或进程匹配；跨主机请求独立匹配，可能使用不同出口。[官方依据与范围](../research/CamScanner-routing.md)。",
+      "path": "ruleset/CamScanner.yaml",
+      "policy": "📄 扫描全能王",
+      "rawUrl": "https://raw.githubusercontent.com/BrownieCoder/proxy-rulesets/main/ruleset/CamScanner.yaml",
+      "sourceUrl": "https://github.com/BrownieCoder/proxy-rulesets/blob/main/ruleset/CamScanner.yaml",
+      "page": "services/camscanner.md",
+      "ruleCount": 1
+    },
+    {
       "id": "privacy",
       "provider": "Privacy",
       "name": "隐私拦截",
