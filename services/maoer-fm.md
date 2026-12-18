@@ -19,7 +19,7 @@ https://raw.githubusercontent.com/BrownieCoder/proxy-rulesets/main/ruleset/Maoer
 
 推荐：**公开入口：默认直连，可选代理**。现有规则目标：`🎧 猫耳FM`。共 **1 条**规则。
 
-官网主机全部路径随组；另域隐私、直播入口及静态资源保持原路由。仅核对公开 HTML 和导航，未播放、直播、登录、付费、下载或验证原生 App 流量。 规则按主机匹配，不按 URL 路径或进程匹配；跨主机请求独立匹配，可能使用不同出口。[官方依据与范围](../research/MaoerFM-routing.md)。
+官网主机全部路径随组，包括国区与国际版共用的政策正文；`link.missevan.com` 政策初始请求保持原路由，落地 `www.missevan.com` 后进入新组。另域直播及静态资源保持原路由。仅核对公开 HTML 和导航，未播放、直播、登录、付费、下载或验证原生 App 流量。 规则按主机匹配，不按 URL 路径或进程匹配；跨主机请求独立匹配，可能使用不同出口。[官方依据与范围](../research/MaoerFM-routing.md)。
 
 单个文件不包含完整分流方案中的前置保护和补充规则；组合使用时参考[有序规则](../config/rules.yaml)与[高级说明](../docs/advanced.md)。
 

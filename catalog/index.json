@@ -2214,7 +2214,7 @@
       "category": "影音",
       "description": "仅 www.missevan.com：猫耳FM官网和同主机公开节目入口，不代表完整 App 流量。",
       "policyLabel": "公开入口：默认直连，可选代理",
-      "warning": "官网主机全部路径随组；另域隐私、直播入口及静态资源保持原路由。仅核对公开 HTML 和导航，未播放、直播、登录、付费、下载或验证原生 App 流量。 规则按主机匹配，不按 URL 路径或进程匹配；跨主机请求独立匹配，可能使用不同出口。[官方依据与范围](../research/MaoerFM-routing.md)。",
+      "warning": "官网主机全部路径随组，包括国区与国际版共用的政策正文；`link.missevan.com` 政策初始请求保持原路由，落地 `www.missevan.com` 后进入新组。另域直播及静态资源保持原路由。仅核对公开 HTML 和导航，未播放、直播、登录、付费、下载或验证原生 App 流量。 规则按主机匹配，不按 URL 路径或进程匹配；跨主机请求独立匹配，可能使用不同出口。[官方依据与范围](../research/MaoerFM-routing.md)。",
       "path": "ruleset/MaoerFM.yaml",
       "policy": "🎧 猫耳FM",
       "rawUrl": "https://raw.githubusercontent.com/BrownieCoder/proxy-rulesets/main/ruleset/MaoerFM.yaml",

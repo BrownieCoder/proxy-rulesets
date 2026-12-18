@@ -9,6 +9,9 @@ class MaoerFMContract(contract.PublicAppContract):
     hosts = ("www.missevan.com",)
     provider = "MaoerFM"
     target = "🎧 猫耳FM"
+    # Public /rule/{privacy,duty,vip-agreement,privacy-hk} on link.missevan.com
+    # redirect to www.missevan.com/page/rule/...: the first host stays separate,
+    # and the exact target host covers the policy texts of both app editions.
     controls = (
         "missevan.com", "link.missevan.com", "fm.missevan.com",
         "s1.hdslb.com", "s1.maoercdn.com", "www.qtfm.cn",
