@@ -604,6 +604,10 @@ rule-providers:
     type: file
     behavior: classical
     path: ./ruleset/Suning.yaml
+  QQReading:
+    type: file
+    behavior: classical
+    path: ./ruleset/QQReading.yaml
   QingtingFM:
     type: file
     behavior: classical
