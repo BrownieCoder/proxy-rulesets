@@ -19,7 +19,7 @@ https://raw.githubusercontent.com/BrownieCoder/proxy-rulesets/main/ruleset/Qishu
 
 推荐：**公开入口：默认直连，可选代理**。现有规则目标：`🎵 汽水音乐`。共 **1 条**规则。
 
-官网主机全部路径随组；另域隐私、会员、下载站、创作与共享素材独立匹配，不扩大到整个抖音体系。未加载素材、播放、登录、发布、付费、下载或实测原生流量。 规则按主机匹配，不按 URL 路径或进程匹配；跨主机请求独立匹配，可能使用不同出口。[官方依据与范围](../research/QishuiMusic-routing.md)。
+官网主机全部路径随组；另域隐私、会员、下载站、创作与共享素材（含 `ipolyfill.edge-byted.com`）独立匹配，不扩大到整个抖音体系。未加载素材、播放、登录、发布、付费、下载或实测原生流量。 规则按主机匹配，不按 URL 路径或进程匹配；跨主机请求独立匹配，可能使用不同出口。[官方依据与范围](../research/QishuiMusic-routing.md)。
 
 单个文件不包含完整分流方案中的前置保护和补充规则；组合使用时参考[有序规则](../config/rules.yaml)与[高级说明](../docs/advanced.md)。
 

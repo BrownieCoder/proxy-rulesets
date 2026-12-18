@@ -2214,7 +2214,7 @@
       "category": "影音",
       "description": "仅 qishui.douyin.com：汽水音乐品牌公开入口及同主机页面，不代表完整 App 流量。",
       "policyLabel": "公开入口：默认直连，可选代理",
-      "warning": "官网主机全部路径随组；另域隐私、会员、下载站、创作与共享素材独立匹配，不扩大到整个抖音体系。未加载素材、播放、登录、发布、付费、下载或实测原生流量。 规则按主机匹配，不按 URL 路径或进程匹配；跨主机请求独立匹配，可能使用不同出口。[官方依据与范围](../research/QishuiMusic-routing.md)。",
+      "warning": "官网主机全部路径随组；另域隐私、会员、下载站、创作与共享素材（含 `ipolyfill.edge-byted.com`）独立匹配，不扩大到整个抖音体系。未加载素材、播放、登录、发布、付费、下载或实测原生流量。 规则按主机匹配，不按 URL 路径或进程匹配；跨主机请求独立匹配，可能使用不同出口。[官方依据与范围](../research/QishuiMusic-routing.md)。",
       "path": "ruleset/QishuiMusic.yaml",
       "policy": "🎵 汽水音乐",
       "rawUrl": "https://raw.githubusercontent.com/BrownieCoder/proxy-rulesets/main/ruleset/QishuiMusic.yaml",

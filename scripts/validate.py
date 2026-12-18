@@ -6080,6 +6080,7 @@ def validate_qishui_music(root: Path = ROOT) -> None:
             "luna-web.douyin.com", "www.qishui.com", "music.douyin.com",
             "creator.douyin.com", "lf-luna-release.qishui.com", "lf-luna.qishui.com",
             "lf3-cdn-tos.bytescm.com", "p26-luna.douyinpic.com",
+            "ipolyfill.edge-byted.com",
         ),
     )
 
