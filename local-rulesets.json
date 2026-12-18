@@ -534,5 +534,9 @@
   "YoudaoNote": {
     "path": "ruleset/YoudaoNote.yaml",
     "behavior": "classical"
+  },
+  "BaiduIME": {
+    "path": "ruleset/BaiduIME.yaml",
+    "behavior": "classical"
   }
 }

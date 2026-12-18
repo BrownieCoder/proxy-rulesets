@@ -632,3 +632,7 @@ rule-providers:
     type: file
     behavior: classical
     path: ./ruleset/YoudaoNote.yaml
+  BaiduIME:
+    type: file
+    behavior: classical
+    path: ./ruleset/BaiduIME.yaml

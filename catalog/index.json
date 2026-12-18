@@ -2313,6 +2313,21 @@
       "ruleCount": 1
     },
     {
+      "id": "baidu-ime",
+      "provider": "BaiduIME",
+      "name": "百度输入法 / Baidu IME",
+      "category": "工具",
+      "description": "仅 srf.baidu.com：百度输入法官网及同主机的公开产品、协议入口，不代表完整 App 流量。",
+      "policyLabel": "公开入口：默认直连，可选代理",
+      "warning": "仅商店指向的官网主机全部路径随组，包括同主机隐私页。另一个官网入口、共享资源及政策中列出的其他服务保持原路由；`wap.cmpassport.com` 仍被 Privacy 拒绝，`e.189.cn` 与 `msv6.wosms.cn` 仍走 ChinaMax。未输入文本、使用语音或词库、登录、下载或测量原生流量。 规则按主机匹配，不按 URL 路径或进程匹配；跨主机请求独立匹配，可能使用不同出口。[官方依据与范围](../research/BaiduIME-routing.md)。",
+      "path": "ruleset/BaiduIME.yaml",
+      "policy": "⌨️ 百度输入法",
+      "rawUrl": "https://raw.githubusercontent.com/BrownieCoder/proxy-rulesets/main/ruleset/BaiduIME.yaml",
+      "sourceUrl": "https://github.com/BrownieCoder/proxy-rulesets/blob/main/ruleset/BaiduIME.yaml",
+      "page": "services/baidu-ime.md",
+      "ruleCount": 1
+    },
+    {
       "id": "privacy",
       "provider": "Privacy",
       "name": "隐私拦截",

@@ -948,3 +948,9 @@ rule-providers:
     url: https://raw.githubusercontent.com/BrownieCoder/proxy-rulesets/main/ruleset/YoudaoNote.yaml
     interval: 86400
     path: ./ruleset-cache/YoudaoNote.yaml
+  BaiduIME:
+    type: http
+    behavior: classical
+    url: https://raw.githubusercontent.com/BrownieCoder/proxy-rulesets/main/ruleset/BaiduIME.yaml
+    interval: 86400
+    path: ./ruleset-cache/BaiduIME.yaml

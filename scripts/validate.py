@@ -6178,6 +6178,22 @@ def validate_youdao_note(root: Path = ROOT) -> None:
     )
 
 
+def validate_baidu_ime(root: Path = ROOT) -> None:
+    from public_app import validate_public_app
+
+    parse_policy_groups(root)
+    validate_public_app(
+        root, provider="BaiduIME", target="⌨️ 百度输入法",
+        host="srf.baidu.com",
+        controls=(
+            "shurufa.baidu.com", "privacy.baidu.com", "www.baidu.com",
+            "hm.baidu.com", "wiki.connect.qq.com", "support.weixin.qq.com",
+            "open.weibo.com", "wap.cmpassport.com",
+            "e.189.cn", "msv6.wosms.cn",
+        ),
+    )
+
+
 def validate_tree(root: Path = ROOT) -> int:
     sources = json.loads((root / "sources.json").read_text(encoding="utf-8"))
     local_sources = json.loads((root / "local-rulesets.json").read_text(encoding="utf-8"))
@@ -6349,6 +6365,7 @@ def validate_tree(root: Path = ROOT) -> int:
     validate_camscanner(root)
     validate_shimo(root)
     validate_youdao_note(root)
+    validate_baidu_ime(root)
     validate_policy_group_runtime_fields(root)
     from generate_catalog import generate
     generate(root)
