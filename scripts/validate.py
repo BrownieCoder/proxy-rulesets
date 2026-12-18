@@ -6116,6 +6116,22 @@ def validate_maoer_fm(root: Path = ROOT) -> None:
     )
 
 
+def validate_qishui_music(root: Path = ROOT) -> None:
+    from public_app import validate_public_app
+
+    parse_policy_groups(root)
+    validate_public_app(
+        root, provider="QishuiMusic", target="🎵 汽水音乐",
+        host="qishui.douyin.com",
+        controls=(
+            "luna-web.douyin.com", "www.qishui.com", "music.douyin.com",
+            "creator.douyin.com", "lf-luna-release.qishui.com", "lf-luna.qishui.com",
+            "lf3-cdn-tos.bytescm.com", "p26-luna.douyinpic.com",
+            "ipolyfill.edge-byted.com",
+        ),
+    )
+
+
 def validate_tree(root: Path = ROOT) -> int:
     sources = json.loads((root / "sources.json").read_text(encoding="utf-8"))
     local_sources = json.loads((root / "local-rulesets.json").read_text(encoding="utf-8"))
@@ -6283,6 +6299,7 @@ def validate_tree(root: Path = ROOT) -> int:
     validate_qq_reading(root)
     validate_qingting_fm(root)
     validate_maoer_fm(root)
+    validate_qishui_music(root)
     validate_policy_group_runtime_fields(root)
     from generate_catalog import generate
     generate(root)

@@ -518,5 +518,9 @@
   "MaoerFM": {
     "path": "ruleset/MaoerFM.yaml",
     "behavior": "classical"
+  },
+  "QishuiMusic": {
+    "path": "ruleset/QishuiMusic.yaml",
+    "behavior": "classical"
   }
 }

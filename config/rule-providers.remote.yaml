@@ -924,3 +924,9 @@ rule-providers:
     url: https://raw.githubusercontent.com/BrownieCoder/proxy-rulesets/main/ruleset/MaoerFM.yaml
     interval: 86400
     path: ./ruleset-cache/MaoerFM.yaml
+  QishuiMusic:
+    type: http
+    behavior: classical
+    url: https://raw.githubusercontent.com/BrownieCoder/proxy-rulesets/main/ruleset/QishuiMusic.yaml
+    interval: 86400
+    path: ./ruleset-cache/QishuiMusic.yaml
