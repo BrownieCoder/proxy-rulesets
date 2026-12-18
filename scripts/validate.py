@@ -6242,6 +6242,22 @@ def validate_tuniu(root: Path = ROOT) -> None:
     )
 
 
+def validate_baidu_translate(root: Path = ROOT) -> None:
+    from public_app import validate_public_app
+
+    parse_policy_groups(root)
+    validate_public_app(
+        root, provider="BaiduTranslate", target="🌐 百度翻译",
+        host="fanyi.baidu.com",
+        controls=(
+            "fanyi-app.baidu.com", "fanyi-cdn.cdn.bcebos.com", "passport.baidu.com",
+            "wefan.baidu.com", "weibo.com", "www.baidu.com",
+            "apps.apple.com",
+            "fanyi-api.baidu.com", "appgallery.huawei.com",
+        ),
+    )
+
+
 def validate_tree(root: Path = ROOT) -> int:
     sources = json.loads((root / "sources.json").read_text(encoding="utf-8"))
     local_sources = json.loads((root / "local-rulesets.json").read_text(encoding="utf-8"))
@@ -6417,6 +6433,7 @@ def validate_tree(root: Path = ROOT) -> int:
     validate_market_1688(root)
     validate_mafengwo(root)
     validate_tuniu(root)
+    validate_baidu_translate(root)
     validate_policy_group_runtime_fields(root)
     from generate_catalog import generate
     generate(root)

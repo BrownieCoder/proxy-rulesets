@@ -221,6 +221,7 @@
 | [腾讯微云 / Tencent Weiyun](services/weiyun.md) | 仅 www.weiyun.com：腾讯微云官网及同主机的公开帮助与协议，不代表完整 App 流量。 | [获取地址](services/weiyun.md#规则地址) · [查看规则](ruleset/Weiyun.yaml) |
 | [UC 浏览器 / UC Browser](services/uc-browser.md) | 仅 www.uc.cn：UC 浏览器官网及同主机的产品介绍，不代表完整 App 流量。 | [获取地址](services/uc-browser.md#规则地址) · [查看规则](ruleset/UCBrowser.yaml) |
 | [百度输入法 / Baidu IME](services/baidu-ime.md) | 仅 srf.baidu.com：百度输入法官网及同主机的公开产品、协议入口，不代表完整 App 流量。 | [获取地址](services/baidu-ime.md#规则地址) · [查看规则](ruleset/BaiduIME.yaml) |
+| [百度翻译 / Baidu Translate](services/baidu-translate.md) | 仅 fanyi.baidu.com：百度翻译官网及同主机 App 介绍与服务页面，不代表完整 App 流量。 | [获取地址](services/baidu-translate.md#规则地址) · [查看规则](ruleset/BaiduTranslate.yaml) |
 
 ### 教育
 

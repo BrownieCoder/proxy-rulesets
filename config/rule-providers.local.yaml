@@ -648,3 +648,7 @@ rule-providers:
     type: file
     behavior: classical
     path: ./ruleset/Tuniu.yaml
+  BaiduTranslate:
+    type: file
+    behavior: classical
+    path: ./ruleset/BaiduTranslate.yaml
