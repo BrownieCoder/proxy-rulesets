@@ -198,6 +198,7 @@
 | [网易邮箱大师 / NetEase Mail Master](services/netease-mail-master.md) | 仅 dashi.163.com 的精确公开入口，不是完整 App 分流。 | [获取地址](services/netease-mail-master.md#规则地址) · [查看规则](ruleset/NetEaseMailMaster.yaml) |
 | [腾讯文档 / Tencent Docs](services/tencent-docs.md) | 仅 docs.qq.com 的官网及同主机在线文档网页，不代表完整 App 流量。 | [获取地址](services/tencent-docs.md#规则地址) · [查看规则](ruleset/TencentDocs.yaml) |
 | [扫描全能王 / CamScanner](services/camscanner.md) | 仅 www.camscanner.com：扫描全能王全球官网及同主机页面，不代表完整 App 流量。 | [获取地址](services/camscanner.md#规则地址) · [查看规则](ruleset/CamScanner.yaml) |
+| [石墨文档 / Shimo Docs](services/shimo.md) | 仅 shimo.im：石墨官网及同主机页面（包括 /docs/ 与旧 /doc/ 文档路径），不代表完整 App 流量。 | [获取地址](services/shimo.md#规则地址) · [查看规则](ruleset/Shimo.yaml) |
 
 ### 工具
 

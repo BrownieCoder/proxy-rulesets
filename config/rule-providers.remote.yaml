@@ -936,3 +936,9 @@ rule-providers:
     url: https://raw.githubusercontent.com/BrownieCoder/proxy-rulesets/main/ruleset/CamScanner.yaml
     interval: 86400
     path: ./ruleset-cache/CamScanner.yaml
+  Shimo:
+    type: http
+    behavior: classical
+    url: https://raw.githubusercontent.com/BrownieCoder/proxy-rulesets/main/ruleset/Shimo.yaml
+    interval: 86400
+    path: ./ruleset-cache/Shimo.yaml

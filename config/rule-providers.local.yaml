@@ -624,3 +624,7 @@ rule-providers:
     type: file
     behavior: classical
     path: ./ruleset/CamScanner.yaml
+  Shimo:
+    type: file
+    behavior: classical
+    path: ./ruleset/Shimo.yaml

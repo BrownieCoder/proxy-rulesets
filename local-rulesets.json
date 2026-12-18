@@ -526,5 +526,9 @@
   "CamScanner": {
     "path": "ruleset/CamScanner.yaml",
     "behavior": "classical"
+  },
+  "Shimo": {
+    "path": "ruleset/Shimo.yaml",
+    "behavior": "classical"
   }
 }

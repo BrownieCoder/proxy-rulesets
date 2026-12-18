@@ -1368,6 +1368,15 @@
     "warning": "此规则覆盖全球官网主机全部语言和工具路径，不限中国区。博客、素材、另域隐私与开放站点保持原路由；未打开文件、运行 OCR/PDF 工具、上传、登录、下载或实测原生流量。 规则按主机匹配，不按 URL 路径或进程匹配；跨主机请求独立匹配，可能使用不同出口。[官方依据与范围](../research/CamScanner-routing.md)。"
   },
   {
+    "id": "shimo",
+    "provider": "Shimo",
+    "name": "石墨文档 / Shimo Docs",
+    "category": "办公",
+    "description": "仅 shimo.im：石墨官网及同主机页面（包括 /docs/ 与旧 /doc/ 文档路径），不代表完整 App 流量。",
+    "policyLabel": "公开入口：默认直连，可选代理",
+    "warning": "此规则按 `shimo.im` 匹配全部路径，不能把公开营销、协议与同主机账号、文档（`/docs/` 和旧 `/doc/`）或协作路径拆开。另域上传、WebSocket、开放平台、素材、招聘及其他服务保持原路由。未打开用户文档、登录、上传、协作、下载或实测原生流量。 规则按主机匹配，不按 URL 路径或进程匹配；跨主机请求独立匹配，可能使用不同出口。[官方依据与范围](../research/Shimo-routing.md)。"
+  },
+  {
     "id": "privacy",
     "provider": "Privacy",
     "name": "隐私拦截",
