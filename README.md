@@ -77,6 +77,10 @@
 | [全民K歌 / WeSing](services/wesing.md) | 仅 kg.qq.com：全民K歌产品官网与同主机公开协议入口，不代表完整 App 流量。 | [获取地址](services/wesing.md#规则地址) · [查看规则](ruleset/WeSing.yaml) |
 | [咪咕视频 / Migu Video](services/migu-video.md) | 仅 www.miguvideo.com：咪咕视频官网和同主机的体育、节目入口，不代表完整 App 流量。 | [获取地址](services/migu-video.md#规则地址) · [查看规则](ruleset/MiguVideo.yaml) |
 | [腾讯动漫 / Tencent Comics](services/tencent-comics.md) | 仅 ac.qq.com：腾讯动漫官网及同主机公开内容入口，不代表完整 App 流量。 | [获取地址](services/tencent-comics.md#规则地址) · [查看规则](ruleset/TencentComics.yaml) |
+| [QQ阅读 / QQ Reading](services/qq-reading.md) | 仅 book.qq.com：QQ阅读公开门户及同主机内容页面，不代表完整 App 流量。 | [获取地址](services/qq-reading.md#规则地址) · [查看规则](ruleset/QQReading.yaml) |
+| [蜻蜓FM / Qingting FM](services/qingting-fm.md) | 仅 www.qtfm.cn：蜻蜓FM官网公开门户和同主机入口，不代表完整 App 流量。 | [获取地址](services/qingting-fm.md#规则地址) · [查看规则](ruleset/QingtingFM.yaml) |
+| [猫耳FM / Maoer FM](services/maoer-fm.md) | 仅 www.missevan.com：猫耳FM官网和同主机公开节目入口，不代表完整 App 流量。 | [获取地址](services/maoer-fm.md#规则地址) · [查看规则](ruleset/MaoerFM.yaml) |
+| [汽水音乐 / Qishui Music](services/qishui-music.md) | 仅 qishui.douyin.com：汽水音乐品牌公开入口及同主机页面，不代表完整 App 流量。 | [获取地址](services/qishui-music.md#规则地址) · [查看规则](ruleset/QishuiMusic.yaml) |
 
 ### 购物
 
@@ -94,6 +98,7 @@
 | [什么值得买 / SMZDM](services/smzdm.md) | 仅 www.smzdm.com：消费指南、好价和产品内容的官网入口，不代表完整 App 流量。 | [获取地址](services/smzdm.md#规则地址) · [查看规则](ruleset/SMZDM.yaml) |
 | [转转 / Zhuanzhuan](services/zhuanzhuan.md) | 仅 www.zhuanzhuan.com：转转品牌官网和同主机的公开服务介绍，不代表完整 App 流量。 | [获取地址](services/zhuanzhuan.md#规则地址) · [查看规则](ruleset/Zhuanzhuan.yaml) |
 | [苏宁易购 / Suning](services/suning.md) | 仅 www.suning.com：苏宁易购官网与同主机的公开商城入口，不代表完整 App 流量。 | [获取地址](services/suning.md#规则地址) · [查看规则](ruleset/Suning.yaml) |
+| [1688 / Alibaba 1688](services/1688.md) | 仅 www.1688.com：1688 买家市场的官网主机及同机公开入口，不代表完整 App 流量。 | [获取地址](services/1688.md#规则地址) · [查看规则](ruleset/Alibaba1688.yaml) |
 
 ### 出行
 
@@ -194,6 +199,9 @@
 | [腾讯会议 / Tencent Meeting](services/tencent-meeting.md) | 仅 meeting.tencent.com、meeting.qq.com 的精确公开入口，不是完整 App 分流。 | [获取地址](services/tencent-meeting.md#规则地址) · [查看规则](ruleset/TencentMeeting.yaml) |
 | [网易邮箱大师 / NetEase Mail Master](services/netease-mail-master.md) | 仅 dashi.163.com 的精确公开入口，不是完整 App 分流。 | [获取地址](services/netease-mail-master.md#规则地址) · [查看规则](ruleset/NetEaseMailMaster.yaml) |
 | [腾讯文档 / Tencent Docs](services/tencent-docs.md) | 仅 docs.qq.com 的官网及同主机在线文档网页，不代表完整 App 流量。 | [获取地址](services/tencent-docs.md#规则地址) · [查看规则](ruleset/TencentDocs.yaml) |
+| [扫描全能王 / CamScanner](services/camscanner.md) | 仅 www.camscanner.com：扫描全能王全球官网及同主机页面，不代表完整 App 流量。 | [获取地址](services/camscanner.md#规则地址) · [查看规则](ruleset/CamScanner.yaml) |
+| [石墨文档 / Shimo Docs](services/shimo.md) | 仅 shimo.im：石墨官网及同主机页面（包括 /docs/ 与旧 /doc/ 文档路径），不代表完整 App 流量。 | [获取地址](services/shimo.md#规则地址) · [查看规则](ruleset/Shimo.yaml) |
+| [有道云笔记 / Youdao Note](services/youdao-note.md) | 仅 note.youdao.com：有道云笔记官网及同主机内容入口，不代表完整 App 流量。 | [获取地址](services/youdao-note.md#规则地址) · [查看规则](ruleset/YoudaoNote.yaml) |
 
 ### 工具
 
@@ -211,6 +219,7 @@
 | [讯飞输入法 / iFlytek IME](services/iflytek-ime.md) | 仅 srf.xunfei.cn：讯飞输入法官网及同主机的手机版介绍，不代表完整 App 流量。 | [获取地址](services/iflytek-ime.md#规则地址) · [查看规则](ruleset/IflytekIME.yaml) |
 | [腾讯微云 / Tencent Weiyun](services/weiyun.md) | 仅 www.weiyun.com：腾讯微云官网及同主机的公开帮助与协议，不代表完整 App 流量。 | [获取地址](services/weiyun.md#规则地址) · [查看规则](ruleset/Weiyun.yaml) |
 | [UC 浏览器 / UC Browser](services/uc-browser.md) | 仅 www.uc.cn：UC 浏览器官网及同主机的产品介绍，不代表完整 App 流量。 | [获取地址](services/uc-browser.md#规则地址) · [查看规则](ruleset/UCBrowser.yaml) |
+| [百度输入法 / Baidu IME](services/baidu-ime.md) | 仅 srf.baidu.com：百度输入法官网及同主机的公开产品、协议入口，不代表完整 App 流量。 | [获取地址](services/baidu-ime.md#规则地址) · [查看规则](ruleset/BaiduIME.yaml) |
 
 ### 教育
 

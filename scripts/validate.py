@@ -6069,6 +6069,147 @@ def validate_suning(root: Path = ROOT) -> None:
     )
 
 
+def validate_qq_reading(root: Path = ROOT) -> None:
+    from public_app import validate_public_app
+
+    parse_policy_groups(root)
+    validate_public_app(
+        root, provider="QQReading", target="📚 QQ阅读",
+        host="book.qq.com",
+        controls=(
+            "ih5.reader.qq.com", "yuedu.reader.qq.com", "ubook.reader.qq.com",
+            "write.qq.com", "help.yuewen.com", "jubao.yuewen.com",
+            "ywloginstatic.yuewen.com", "wbook.qq.com",
+            "www.yuewen.com",
+        ),
+    )
+
+
+def validate_qingting_fm(root: Path = ROOT) -> None:
+    from public_app import validate_public_app
+
+    parse_policy_groups(root)
+    validate_public_app(
+        root, provider="QingtingFM", target="🎧 蜻蜓FM",
+        host="www.qtfm.cn",
+        controls=(
+            "www.qingting.fm", "sss.qingting.fm", "sss.qtfm.cn",
+            "admin.qingting.fm", "open.qingting.fm", "pic.qtfm.cn",
+            "m.qtfm.cn", "pay.qtfm.cn",
+            "qingting.fm", "m.qingting.fm",
+        ),
+    )
+
+
+def validate_maoer_fm(root: Path = ROOT) -> None:
+    from public_app import validate_public_app
+
+    parse_policy_groups(root)
+    validate_public_app(
+        root, provider="MaoerFM", target="🎧 猫耳FM",
+        host="www.missevan.com",
+        controls=(
+            "missevan.com", "link.missevan.com", "fm.missevan.com",
+            "s1.hdslb.com", "s1.maoercdn.com", "www.qtfm.cn",
+            "www.ximalaya.com",
+        ),
+    )
+
+
+def validate_qishui_music(root: Path = ROOT) -> None:
+    from public_app import validate_public_app
+
+    parse_policy_groups(root)
+    validate_public_app(
+        root, provider="QishuiMusic", target="🎵 汽水音乐",
+        host="qishui.douyin.com",
+        controls=(
+            "luna-web.douyin.com", "www.qishui.com", "music.douyin.com",
+            "creator.douyin.com", "lf-luna-release.qishui.com", "lf-luna.qishui.com",
+            "lf3-cdn-tos.bytescm.com", "p26-luna.douyinpic.com",
+            "ipolyfill.edge-byted.com",
+        ),
+    )
+
+
+def validate_camscanner(root: Path = ROOT) -> None:
+    from public_app import validate_public_app
+
+    parse_policy_groups(root)
+    validate_public_app(
+        root, provider="CamScanner", target="📄 扫描全能王",
+        host="www.camscanner.com",
+        controls=(
+            "camscanner.com", "static-cdn.camscanner.com", "blog.camscanner.com",
+            "open.camscanner.com", "v3.camscanner.com", "apps.apple.com",
+        ),
+    )
+
+
+def validate_shimo(root: Path = ROOT) -> None:
+    from public_app import validate_public_app
+
+    parse_policy_groups(root)
+    validate_public_app(
+        root, provider="Shimo", target="📄 石墨文档",
+        host="shimo.im",
+        controls=(
+            "www.shimo.im", "shimo.net", "open.shimo.im",
+            "as.smgv.cn", "h5.dingtalk.com", "app.mokahr.com",
+            "weibo.com",
+            "uploader.shimo.im", "ws.shimo.im",
+        ),
+    )
+
+
+def validate_youdao_note(root: Path = ROOT) -> None:
+    from public_app import validate_public_app
+
+    parse_policy_groups(root)
+    validate_public_app(
+        root, provider="YoudaoNote", target="📝 有道云笔记",
+        host="note.youdao.com",
+        controls=(
+            "www.youdao.com", "co.youdao.com", "artifact.lx.netease.com",
+            "youdaonote.qiyukf.com", "mail.163.com", "qiye.163.com",
+            "waimao.163.com", "dict.youdao.com",
+            "itunes.apple.com", "weibo.com",
+        ),
+    )
+
+
+def validate_baidu_ime(root: Path = ROOT) -> None:
+    from public_app import validate_public_app
+
+    parse_policy_groups(root)
+    validate_public_app(
+        root, provider="BaiduIME", target="⌨️ 百度输入法",
+        host="srf.baidu.com",
+        controls=(
+            "shurufa.baidu.com", "privacy.baidu.com", "www.baidu.com",
+            "hm.baidu.com", "wiki.connect.qq.com", "support.weixin.qq.com",
+            "open.weibo.com", "wap.cmpassport.com",
+            "e.189.cn", "msv6.wosms.cn",
+        ),
+    )
+
+
+def validate_market_1688(root: Path = ROOT) -> None:
+    from public_app import validate_public_app
+
+    parse_policy_groups(root)
+    validate_public_app(
+        root, provider="Alibaba1688", target="🛍️ 1688",
+        host="www.1688.com",
+        controls=(
+            "1688.com", "m.1688.com", "at.alicdn.com",
+            "g.alicdn.com", "img.alicdn.com", "o.alicdn.com",
+            "gm.mmstat.com", "log.mmstat.com", "terms.alicdn.com",
+            "114.1688.com", "rule.1688.com",
+        ),
+    )
+
+
 def validate_mafengwo(root: Path = ROOT) -> None:
     from public_app import validate_public_app
 
@@ -6249,6 +6390,15 @@ def validate_tree(root: Path = ROOT) -> int:
     validate_caocao_chuxing(root)
     validate_tencent_comics(root)
     validate_suning(root)
+    validate_qq_reading(root)
+    validate_qingting_fm(root)
+    validate_maoer_fm(root)
+    validate_qishui_music(root)
+    validate_camscanner(root)
+    validate_shimo(root)
+    validate_youdao_note(root)
+    validate_baidu_ime(root)
+    validate_market_1688(root)
     validate_mafengwo(root)
     validate_policy_group_runtime_fields(root)
     from generate_catalog import generate
