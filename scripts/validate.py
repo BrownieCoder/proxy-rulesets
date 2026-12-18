@@ -6080,6 +6080,7 @@ def validate_shimo(root: Path = ROOT) -> None:
             "www.shimo.im", "shimo.net", "open.shimo.im",
             "as.smgv.cn", "h5.dingtalk.com", "app.mokahr.com",
             "weibo.com",
+            "uploader.shimo.im", "ws.shimo.im",
         ),
     )
 
