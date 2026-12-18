@@ -253,6 +253,12 @@ rules:
   - RULE-SET,TencentComics,📚 腾讯动漫
   # 苏宁易购：只纳入已核实的精确公开主机；安全与游戏优先。
   - RULE-SET,Suning,🛍️ 苏宁易购
+  # QQ阅读：只纳入已核实的精确公开主机；安全与游戏优先。
+  - RULE-SET,QQReading,📚 QQ阅读
+  # 蜻蜓FM：只纳入已核实的精确公开主机；安全与游戏优先。
+  - RULE-SET,QingtingFM,🎧 蜻蜓FM
+  # 猫耳FM：只纳入已核实的精确公开主机；安全与游戏优先。
+  - RULE-SET,MaoerFM,🎧 猫耳FM
   # 汽水音乐：只纳入已核实的精确公开主机；安全与游戏优先。
   - RULE-SET,QishuiMusic,🎵 汽水音乐
   # 精确 Siri/PCC/AI 扩展主机必须先于通用 Apple；复用已有 AI 策略。
