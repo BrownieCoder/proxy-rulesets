@@ -522,5 +522,9 @@
   "QishuiMusic": {
     "path": "ruleset/QishuiMusic.yaml",
     "behavior": "classical"
+  },
+  "CamScanner": {
+    "path": "ruleset/CamScanner.yaml",
+    "behavior": "classical"
   }
 }
