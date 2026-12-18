@@ -960,3 +960,9 @@ rule-providers:
     url: https://raw.githubusercontent.com/BrownieCoder/proxy-rulesets/main/ruleset/Alibaba1688.yaml
     interval: 86400
     path: ./ruleset-cache/Alibaba1688.yaml
+  Mafengwo:
+    type: http
+    behavior: classical
+    url: https://raw.githubusercontent.com/BrownieCoder/proxy-rulesets/main/ruleset/Mafengwo.yaml
+    interval: 86400
+    path: ./ruleset-cache/Mafengwo.yaml

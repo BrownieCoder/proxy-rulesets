@@ -542,5 +542,9 @@
   "Alibaba1688": {
     "path": "ruleset/Alibaba1688.yaml",
     "behavior": "classical"
+  },
+  "Mafengwo": {
+    "path": "ruleset/Mafengwo.yaml",
+    "behavior": "classical"
   }
 }

@@ -640,3 +640,7 @@ rule-providers:
     type: file
     behavior: classical
     path: ./ruleset/Alibaba1688.yaml
+  Mafengwo:
+    type: file
+    behavior: classical
+    path: ./ruleset/Mafengwo.yaml
