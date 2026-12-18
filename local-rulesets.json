@@ -507,6 +507,46 @@
     "path": "ruleset/Suning.yaml",
     "behavior": "classical"
   },
+  "QQReading": {
+    "path": "ruleset/QQReading.yaml",
+    "behavior": "classical"
+  },
+  "QingtingFM": {
+    "path": "ruleset/QingtingFM.yaml",
+    "behavior": "classical"
+  },
+  "MaoerFM": {
+    "path": "ruleset/MaoerFM.yaml",
+    "behavior": "classical"
+  },
+  "QishuiMusic": {
+    "path": "ruleset/QishuiMusic.yaml",
+    "behavior": "classical"
+  },
+  "CamScanner": {
+    "path": "ruleset/CamScanner.yaml",
+    "behavior": "classical"
+  },
+  "Shimo": {
+    "path": "ruleset/Shimo.yaml",
+    "behavior": "classical"
+  },
+  "YoudaoNote": {
+    "path": "ruleset/YoudaoNote.yaml",
+    "behavior": "classical"
+  },
+  "BaiduIME": {
+    "path": "ruleset/BaiduIME.yaml",
+    "behavior": "classical"
+  },
+  "Alibaba1688": {
+    "path": "ruleset/Alibaba1688.yaml",
+    "behavior": "classical"
+  },
+  "Mafengwo": {
+    "path": "ruleset/Mafengwo.yaml",
+    "behavior": "classical"
+  },
   "Tuniu": {
     "path": "ruleset/Tuniu.yaml",
     "behavior": "classical"
