@@ -6080,6 +6080,7 @@ def validate_baidu_ime(root: Path = ROOT) -> None:
             "shurufa.baidu.com", "privacy.baidu.com", "www.baidu.com",
             "hm.baidu.com", "wiki.connect.qq.com", "support.weixin.qq.com",
             "open.weibo.com", "wap.cmpassport.com",
+            "e.189.cn", "msv6.wosms.cn",
         ),
     )
 

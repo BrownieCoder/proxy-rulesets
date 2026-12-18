@@ -19,7 +19,7 @@ https://raw.githubusercontent.com/BrownieCoder/proxy-rulesets/main/ruleset/Baidu
 
 推荐：**公开入口：默认直连，可选代理**。现有规则目标：`⌨️ 百度输入法`。共 **1 条**规则。
 
-仅商店指向的官网主机全部路径随组，包括同主机隐私页。另一个官网入口、共享资源及政策中列出的其他服务保持原路由。未输入文本、使用语音或词库、登录、下载或测量原生流量。 规则按主机匹配，不按 URL 路径或进程匹配；跨主机请求独立匹配，可能使用不同出口。[官方依据与范围](../research/BaiduIME-routing.md)。
+仅商店指向的官网主机全部路径随组，包括同主机隐私页。另一个官网入口、共享资源及政策中列出的其他服务保持原路由；`wap.cmpassport.com` 仍被 Privacy 拒绝，`e.189.cn` 与 `msv6.wosms.cn` 仍走 ChinaMax。未输入文本、使用语音或词库、登录、下载或测量原生流量。 规则按主机匹配，不按 URL 路径或进程匹配；跨主机请求独立匹配，可能使用不同出口。[官方依据与范围](../research/BaiduIME-routing.md)。
 
 单个文件不包含完整分流方案中的前置保护和补充规则；组合使用时参考[有序规则](../config/rules.yaml)与[高级说明](../docs/advanced.md)。
 
