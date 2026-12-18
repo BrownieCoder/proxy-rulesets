@@ -13,5 +13,6 @@ class YoudaoNoteContract(contract.PublicAppContract):
         "www.youdao.com", "co.youdao.com", "artifact.lx.netease.com",
         "youdaonote.qiyukf.com", "mail.163.com", "qiye.163.com",
         "waimao.163.com", "dict.youdao.com",
+        "itunes.apple.com", "weibo.com",
     )
     gate = staticmethod(validate_youdao_note)

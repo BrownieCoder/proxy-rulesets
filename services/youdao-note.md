@@ -19,7 +19,7 @@ https://raw.githubusercontent.com/BrownieCoder/proxy-rulesets/main/ruleset/Youda
 
 推荐：**公开入口：默认直连，可选代理**。现有规则目标：`📝 有道云笔记`。共 **1 条**规则。
 
-同主机全部路径随组，包括可能存在的账号、笔记或分享服务。另域安装包、客服和网易其他产品保持原路由。未打开用户笔记、登录、同步、OCR、上传、下载或测量原生流量。 规则按主机匹配，不按 URL 路径或进程匹配；跨主机请求独立匹配，可能使用不同出口。[官方依据与范围](../research/YoudaoNote-routing.md)。
+同主机全部路径随组，包括可能存在的账号、笔记或分享服务。另域安装包、客服和网易其他产品保持原路由；`itunes.apple.com` 仍走 Apple 组，`weibo.com` 仍走微博组。未打开用户笔记、登录、同步、OCR、上传、下载或测量原生流量。 规则按主机匹配，不按 URL 路径或进程匹配；跨主机请求独立匹配，可能使用不同出口。[官方依据与范围](../research/YoudaoNote-routing.md)。
 
 单个文件不包含完整分流方案中的前置保护和补充规则；组合使用时参考[有序规则](../config/rules.yaml)与[高级说明](../docs/advanced.md)。
 
