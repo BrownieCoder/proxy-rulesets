@@ -13,5 +13,6 @@ class TuniuContract(contract.PublicAppContract):
         "tuniu.com", "m.tuniu.com", "weibo.com",
         "apps.apple.com", "www.mafengwo.cn", "www.ctrip.com",
         "www.qunar.com",
+        "help.tuniu.com", "passport.tuniu.com",
     )
     gate = staticmethod(validate_tuniu)

@@ -2214,7 +2214,7 @@
       "category": "出行",
       "description": "仅 www.tuniu.com：途牛旅游官网主机和同主机公开路径，不代表完整 App 流量。",
       "policyLabel": "公开入口：默认直连，可选代理",
-      "warning": "官网主机全部路径随组，另域移动站、商店隐私入口、微博和其他旅游平台保持原路由。本轮匿名官网仅返回 202，未取得可读正文；未登录、搜索、预订、定位、支付、下载或实测原生流量。 规则按主机匹配，不按 URL 路径或进程匹配；跨主机请求独立匹配，可能使用不同出口。[官方依据与范围](../research/Tuniu-routing.md)。",
+      "warning": "官网主机全部路径随组，另域移动站、商店隐私入口、微博、帮助中心、账号入口和其他旅游平台保持原路由。本轮匿名官网仅返回 202，未取得可读正文；未登录、搜索、预订、定位、支付、下载或实测原生流量。 规则按主机匹配，不按 URL 路径或进程匹配；跨主机请求独立匹配，可能使用不同出口。[官方依据与范围](../research/Tuniu-routing.md)。",
       "path": "ruleset/Tuniu.yaml",
       "policy": "🧭 途牛旅游",
       "rawUrl": "https://raw.githubusercontent.com/BrownieCoder/proxy-rulesets/main/ruleset/Tuniu.yaml",

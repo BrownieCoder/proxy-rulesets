@@ -6080,6 +6080,7 @@ def validate_tuniu(root: Path = ROOT) -> None:
             "tuniu.com", "m.tuniu.com", "weibo.com",
             "apps.apple.com", "www.mafengwo.cn", "www.ctrip.com",
             "www.qunar.com",
+            "help.tuniu.com", "passport.tuniu.com",
         ),
     )
 
