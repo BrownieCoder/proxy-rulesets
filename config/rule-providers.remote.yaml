@@ -906,6 +906,48 @@ rule-providers:
     url: https://raw.githubusercontent.com/BrownieCoder/proxy-rulesets/main/ruleset/Suning.yaml
     interval: 86400
     path: ./ruleset-cache/Suning.yaml
+  QQReading:
+    type: http
+    behavior: classical
+    url: https://raw.githubusercontent.com/BrownieCoder/proxy-rulesets/main/ruleset/QQReading.yaml
+    interval: 86400
+    path: ./ruleset-cache/QQReading.yaml
+  QingtingFM:
+    type: http
+    behavior: classical
+    url: https://raw.githubusercontent.com/BrownieCoder/proxy-rulesets/main/ruleset/QingtingFM.yaml
+    interval: 86400
+    path: ./ruleset-cache/QingtingFM.yaml
+  MaoerFM:
+    type: http
+    behavior: classical
+    url: https://raw.githubusercontent.com/BrownieCoder/proxy-rulesets/main/ruleset/MaoerFM.yaml
+    interval: 86400
+    path: ./ruleset-cache/MaoerFM.yaml
+  QishuiMusic:
+    type: http
+    behavior: classical
+    url: https://raw.githubusercontent.com/BrownieCoder/proxy-rulesets/main/ruleset/QishuiMusic.yaml
+    interval: 86400
+    path: ./ruleset-cache/QishuiMusic.yaml
+  CamScanner:
+    type: http
+    behavior: classical
+    url: https://raw.githubusercontent.com/BrownieCoder/proxy-rulesets/main/ruleset/CamScanner.yaml
+    interval: 86400
+    path: ./ruleset-cache/CamScanner.yaml
+  Shimo:
+    type: http
+    behavior: classical
+    url: https://raw.githubusercontent.com/BrownieCoder/proxy-rulesets/main/ruleset/Shimo.yaml
+    interval: 86400
+    path: ./ruleset-cache/Shimo.yaml
+  YoudaoNote:
+    type: http
+    behavior: classical
+    url: https://raw.githubusercontent.com/BrownieCoder/proxy-rulesets/main/ruleset/YoudaoNote.yaml
+    interval: 86400
+    path: ./ruleset-cache/YoudaoNote.yaml
   BaiduIME:
     type: http
     behavior: classical
