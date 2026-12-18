@@ -514,5 +514,9 @@
   "QingtingFM": {
     "path": "ruleset/QingtingFM.yaml",
     "behavior": "classical"
+  },
+  "MaoerFM": {
+    "path": "ruleset/MaoerFM.yaml",
+    "behavior": "classical"
   }
 }

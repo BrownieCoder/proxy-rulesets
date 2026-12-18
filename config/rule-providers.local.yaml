@@ -612,3 +612,7 @@ rule-providers:
     type: file
     behavior: classical
     path: ./ruleset/QingtingFM.yaml
+  MaoerFM:
+    type: file
+    behavior: classical
+    path: ./ruleset/MaoerFM.yaml

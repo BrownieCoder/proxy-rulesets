@@ -6101,6 +6101,21 @@ def validate_qingting_fm(root: Path = ROOT) -> None:
     )
 
 
+def validate_maoer_fm(root: Path = ROOT) -> None:
+    from public_app import validate_public_app
+
+    parse_policy_groups(root)
+    validate_public_app(
+        root, provider="MaoerFM", target="🎧 猫耳FM",
+        host="www.missevan.com",
+        controls=(
+            "missevan.com", "link.missevan.com", "fm.missevan.com",
+            "s1.hdslb.com", "s1.maoercdn.com", "www.qtfm.cn",
+            "www.ximalaya.com",
+        ),
+    )
+
+
 def validate_tree(root: Path = ROOT) -> int:
     sources = json.loads((root / "sources.json").read_text(encoding="utf-8"))
     local_sources = json.loads((root / "local-rulesets.json").read_text(encoding="utf-8"))
@@ -6267,6 +6282,7 @@ def validate_tree(root: Path = ROOT) -> int:
     validate_suning(root)
     validate_qq_reading(root)
     validate_qingting_fm(root)
+    validate_maoer_fm(root)
     validate_policy_group_runtime_fields(root)
     from generate_catalog import generate
     generate(root)
