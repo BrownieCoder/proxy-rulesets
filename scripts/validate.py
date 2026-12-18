@@ -6162,6 +6162,22 @@ def validate_shimo(root: Path = ROOT) -> None:
     )
 
 
+def validate_youdao_note(root: Path = ROOT) -> None:
+    from public_app import validate_public_app
+
+    parse_policy_groups(root)
+    validate_public_app(
+        root, provider="YoudaoNote", target="📝 有道云笔记",
+        host="note.youdao.com",
+        controls=(
+            "www.youdao.com", "co.youdao.com", "artifact.lx.netease.com",
+            "youdaonote.qiyukf.com", "mail.163.com", "qiye.163.com",
+            "waimao.163.com", "dict.youdao.com",
+            "itunes.apple.com", "weibo.com",
+        ),
+    )
+
+
 def validate_tree(root: Path = ROOT) -> int:
     sources = json.loads((root / "sources.json").read_text(encoding="utf-8"))
     local_sources = json.loads((root / "local-rulesets.json").read_text(encoding="utf-8"))
@@ -6332,6 +6348,7 @@ def validate_tree(root: Path = ROOT) -> int:
     validate_qishui_music(root)
     validate_camscanner(root)
     validate_shimo(root)
+    validate_youdao_note(root)
     validate_policy_group_runtime_fields(root)
     from generate_catalog import generate
     generate(root)

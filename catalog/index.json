@@ -2298,6 +2298,21 @@
       "ruleCount": 1
     },
     {
+      "id": "youdao-note",
+      "provider": "YoudaoNote",
+      "name": "有道云笔记 / Youdao Note",
+      "category": "办公",
+      "description": "仅 note.youdao.com：有道云笔记官网及同主机内容入口，不代表完整 App 流量。",
+      "policyLabel": "公开入口：默认直连，可选代理",
+      "warning": "同主机全部路径随组，包括可能存在的账号、笔记或分享服务。另域安装包、客服和网易其他产品保持原路由；`itunes.apple.com` 仍走 Apple 组，`weibo.com` 仍走微博组。未打开用户笔记、登录、同步、OCR、上传、下载或测量原生流量。 规则按主机匹配，不按 URL 路径或进程匹配；跨主机请求独立匹配，可能使用不同出口。[官方依据与范围](../research/YoudaoNote-routing.md)。",
+      "path": "ruleset/YoudaoNote.yaml",
+      "policy": "📝 有道云笔记",
+      "rawUrl": "https://raw.githubusercontent.com/BrownieCoder/proxy-rulesets/main/ruleset/YoudaoNote.yaml",
+      "sourceUrl": "https://github.com/BrownieCoder/proxy-rulesets/blob/main/ruleset/YoudaoNote.yaml",
+      "page": "services/youdao-note.md",
+      "ruleCount": 1
+    },
+    {
       "id": "privacy",
       "provider": "Privacy",
       "name": "隐私拦截",

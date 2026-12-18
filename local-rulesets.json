@@ -530,5 +530,9 @@
   "Shimo": {
     "path": "ruleset/Shimo.yaml",
     "behavior": "classical"
+  },
+  "YoudaoNote": {
+    "path": "ruleset/YoudaoNote.yaml",
+    "behavior": "classical"
   }
 }
