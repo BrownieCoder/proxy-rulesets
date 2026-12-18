@@ -6080,6 +6080,7 @@ def validate_mafengwo(root: Path = ROOT) -> None:
             "mafengwo.cn", "m.mafengwo.cn", "p1-q.mafengwo.net",
             "images.mafengwo.net", "apps.apple.com", "www.tuniu.com",
             "www.ctrip.com",
+            "fengsheng.mafengwo.cn", "w.mafengwo.cn",
         ),
     )
 
