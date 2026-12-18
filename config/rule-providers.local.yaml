@@ -604,3 +604,7 @@ rule-providers:
     type: file
     behavior: classical
     path: ./ruleset/Suning.yaml
+  Mafengwo:
+    type: file
+    behavior: classical
+    path: ./ruleset/Mafengwo.yaml

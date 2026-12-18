@@ -1323,6 +1323,15 @@
     "warning": "仅官网主机全部路径随组，包括可能出现的其他产品与金融服务介绍。另域账号、商品、订单、购物车、隐私和素材请求保留原路由。未访问账号、下单、支付、办理金融业务、下载或实测原生 App 流量。另域商品分类 `list.suning.com` 与任性付入口 `rxf.suning.com` 各自保留原路由。 规则按主机匹配，不按 URL 路径或进程匹配；跨主机请求独立匹配，可能使用不同出口。[官方依据与范围](../research/Suning-routing.md)。"
   },
   {
+    "id": "mafengwo",
+    "provider": "Mafengwo",
+    "name": "马蜂窝 / Mafengwo",
+    "category": "出行",
+    "description": "仅 www.mafengwo.cn：马蜂窝官网主机及同机公开入口，不代表完整 App 流量。",
+    "policyLabel": "公开入口：默认直连，可选代理",
+    "warning": "官网主机全部路径随组，包括商店所列同主机隐私入口及可能存在的旅游内容。另域移动站和图片保留原路由。本轮匿名官网及隐私页均返回 202，未取得可读正文；未验证预订、登录、定位、购买、下载或原生流量。 规则按主机匹配，不按 URL 路径或进程匹配；跨主机请求独立匹配，可能使用不同出口。[官方依据与范围](../research/Mafengwo-routing.md)。"
+  },
+  {
     "id": "privacy",
     "provider": "Privacy",
     "name": "隐私拦截",

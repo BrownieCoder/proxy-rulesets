@@ -6069,6 +6069,21 @@ def validate_suning(root: Path = ROOT) -> None:
     )
 
 
+def validate_mafengwo(root: Path = ROOT) -> None:
+    from public_app import validate_public_app
+
+    parse_policy_groups(root)
+    validate_public_app(
+        root, provider="Mafengwo", target="🧭 马蜂窝",
+        host="www.mafengwo.cn",
+        controls=(
+            "mafengwo.cn", "m.mafengwo.cn", "p1-q.mafengwo.net",
+            "images.mafengwo.net", "apps.apple.com", "www.tuniu.com",
+            "www.ctrip.com",
+        ),
+    )
+
+
 def validate_tree(root: Path = ROOT) -> int:
     sources = json.loads((root / "sources.json").read_text(encoding="utf-8"))
     local_sources = json.loads((root / "local-rulesets.json").read_text(encoding="utf-8"))
@@ -6233,6 +6248,7 @@ def validate_tree(root: Path = ROOT) -> int:
     validate_caocao_chuxing(root)
     validate_tencent_comics(root)
     validate_suning(root)
+    validate_mafengwo(root)
     validate_policy_group_runtime_fields(root)
     from generate_catalog import generate
     generate(root)

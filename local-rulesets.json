@@ -506,5 +506,9 @@
   "Suning": {
     "path": "ruleset/Suning.yaml",
     "behavior": "classical"
+  },
+  "Mafengwo": {
+    "path": "ruleset/Mafengwo.yaml",
+    "behavior": "classical"
   }
 }
