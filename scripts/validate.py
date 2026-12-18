@@ -6080,6 +6080,7 @@ def validate_qingting_fm(root: Path = ROOT) -> None:
             "www.qingting.fm", "sss.qingting.fm", "sss.qtfm.cn",
             "admin.qingting.fm", "open.qingting.fm", "pic.qtfm.cn",
             "m.qtfm.cn", "pay.qtfm.cn",
+            "qingting.fm", "m.qingting.fm",
         ),
     )
 

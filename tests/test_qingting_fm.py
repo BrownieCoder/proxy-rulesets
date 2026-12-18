@@ -13,5 +13,6 @@ class QingtingFMContract(contract.PublicAppContract):
         "www.qingting.fm", "sss.qingting.fm", "sss.qtfm.cn",
         "admin.qingting.fm", "open.qingting.fm", "pic.qtfm.cn",
         "m.qtfm.cn", "pay.qtfm.cn",
+        "qingting.fm", "m.qingting.fm",
     )
     gate = staticmethod(validate_qingting_fm)
