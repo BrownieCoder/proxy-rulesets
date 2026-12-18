@@ -538,5 +538,9 @@
   "BaiduIME": {
     "path": "ruleset/BaiduIME.yaml",
     "behavior": "classical"
+  },
+  "Alibaba1688": {
+    "path": "ruleset/Alibaba1688.yaml",
+    "behavior": "classical"
   }
 }

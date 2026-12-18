@@ -954,3 +954,9 @@ rule-providers:
     url: https://raw.githubusercontent.com/BrownieCoder/proxy-rulesets/main/ruleset/BaiduIME.yaml
     interval: 86400
     path: ./ruleset-cache/BaiduIME.yaml
+  Alibaba1688:
+    type: http
+    behavior: classical
+    url: https://raw.githubusercontent.com/BrownieCoder/proxy-rulesets/main/ruleset/Alibaba1688.yaml
+    interval: 86400
+    path: ./ruleset-cache/Alibaba1688.yaml
