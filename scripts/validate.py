@@ -6069,6 +6069,69 @@ def validate_suning(root: Path = ROOT) -> None:
     )
 
 
+def validate_qq_reading(root: Path = ROOT) -> None:
+    from public_app import validate_public_app
+
+    parse_policy_groups(root)
+    validate_public_app(
+        root, provider="QQReading", target="📚 QQ阅读",
+        host="book.qq.com",
+        controls=(
+            "ih5.reader.qq.com", "yuedu.reader.qq.com", "ubook.reader.qq.com",
+            "write.qq.com", "help.yuewen.com", "jubao.yuewen.com",
+            "ywloginstatic.yuewen.com", "wbook.qq.com",
+            "www.yuewen.com",
+        ),
+    )
+
+
+def validate_qingting_fm(root: Path = ROOT) -> None:
+    from public_app import validate_public_app
+
+    parse_policy_groups(root)
+    validate_public_app(
+        root, provider="QingtingFM", target="🎧 蜻蜓FM",
+        host="www.qtfm.cn",
+        controls=(
+            "www.qingting.fm", "sss.qingting.fm", "sss.qtfm.cn",
+            "admin.qingting.fm", "open.qingting.fm", "pic.qtfm.cn",
+            "m.qtfm.cn", "pay.qtfm.cn",
+            "qingting.fm", "m.qingting.fm",
+        ),
+    )
+
+
+def validate_maoer_fm(root: Path = ROOT) -> None:
+    from public_app import validate_public_app
+
+    parse_policy_groups(root)
+    validate_public_app(
+        root, provider="MaoerFM", target="🎧 猫耳FM",
+        host="www.missevan.com",
+        controls=(
+            "missevan.com", "link.missevan.com", "fm.missevan.com",
+            "s1.hdslb.com", "s1.maoercdn.com", "www.qtfm.cn",
+            "www.ximalaya.com",
+        ),
+    )
+
+
+def validate_qishui_music(root: Path = ROOT) -> None:
+    from public_app import validate_public_app
+
+    parse_policy_groups(root)
+    validate_public_app(
+        root, provider="QishuiMusic", target="🎵 汽水音乐",
+        host="qishui.douyin.com",
+        controls=(
+            "luna-web.douyin.com", "www.qishui.com", "music.douyin.com",
+            "creator.douyin.com", "lf-luna-release.qishui.com", "lf-luna.qishui.com",
+            "lf3-cdn-tos.bytescm.com", "p26-luna.douyinpic.com",
+            "ipolyfill.edge-byted.com",
+        ),
+    )
+
+
 def validate_camscanner(root: Path = ROOT) -> None:
     from public_app import validate_public_app
 
@@ -6247,6 +6310,10 @@ def validate_tree(root: Path = ROOT) -> int:
     validate_caocao_chuxing(root)
     validate_tencent_comics(root)
     validate_suning(root)
+    validate_qq_reading(root)
+    validate_qingting_fm(root)
+    validate_maoer_fm(root)
+    validate_qishui_music(root)
     validate_camscanner(root)
     validate_policy_group_runtime_fields(root)
     from generate_catalog import generate
