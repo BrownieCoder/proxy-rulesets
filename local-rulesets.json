@@ -546,5 +546,9 @@
   "Mafengwo": {
     "path": "ruleset/Mafengwo.yaml",
     "behavior": "classical"
+  },
+  "Tuniu": {
+    "path": "ruleset/Tuniu.yaml",
+    "behavior": "classical"
   }
 }

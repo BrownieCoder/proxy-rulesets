@@ -119,6 +119,7 @@
 | [嘀嗒出行 / Dida Chuxing](services/dida-chuxing.md) | 仅 www.didachuxing.com：嘀嗒出行官网和同主机的公开介绍，不代表完整 App 流量。 | [获取地址](services/dida-chuxing.md#规则地址) · [查看规则](ruleset/DidaChuxing.yaml) |
 | [曹操出行 / CaoCao Mobility](services/caocao-chuxing.md) | 仅 www.caocao.com.cn：曹操出行官网及同主机产品、公司业务介绍，不代表完整 App 流量。 | [获取地址](services/caocao-chuxing.md#规则地址) · [查看规则](ruleset/CaocaoChuxing.yaml) |
 | [马蜂窝 / Mafengwo](services/mafengwo.md) | 仅 www.mafengwo.cn：马蜂窝官网主机及同机公开入口，不代表完整 App 流量。 | [获取地址](services/mafengwo.md#规则地址) · [查看规则](ruleset/Mafengwo.yaml) |
+| [途牛旅游 / Tuniu](services/tuniu.md) | 仅 www.tuniu.com：途牛旅游官网主机和同主机公开路径，不代表完整 App 流量。 | [获取地址](services/tuniu.md#规则地址) · [查看规则](ruleset/Tuniu.yaml) |
 
 ### 社交
 

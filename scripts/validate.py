@@ -6226,6 +6226,22 @@ def validate_mafengwo(root: Path = ROOT) -> None:
     )
 
 
+def validate_tuniu(root: Path = ROOT) -> None:
+    from public_app import validate_public_app
+
+    parse_policy_groups(root)
+    validate_public_app(
+        root, provider="Tuniu", target="🧭 途牛旅游",
+        host="www.tuniu.com",
+        controls=(
+            "tuniu.com", "m.tuniu.com", "weibo.com",
+            "apps.apple.com", "www.mafengwo.cn", "www.ctrip.com",
+            "www.qunar.com",
+            "help.tuniu.com", "passport.tuniu.com",
+        ),
+    )
+
+
 def validate_tree(root: Path = ROOT) -> int:
     sources = json.loads((root / "sources.json").read_text(encoding="utf-8"))
     local_sources = json.loads((root / "local-rulesets.json").read_text(encoding="utf-8"))
@@ -6400,6 +6416,7 @@ def validate_tree(root: Path = ROOT) -> int:
     validate_baidu_ime(root)
     validate_market_1688(root)
     validate_mafengwo(root)
+    validate_tuniu(root)
     validate_policy_group_runtime_fields(root)
     from generate_catalog import generate
     generate(root)
