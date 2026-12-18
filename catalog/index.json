@@ -2214,7 +2214,7 @@
       "category": "工具",
       "description": "仅 fanyi.baidu.com：百度翻译官网及同主机 App 介绍与服务页面，不代表完整 App 流量。",
       "policyLabel": "公开入口：默认直连，可选代理",
-      "warning": "同主机全部路径随组，包括可能存在的 AI、文档、同传或会员功能；另域隐私、素材、认证与账号保持原路由。只核对公开网页入口，未提交文本、上传文件、调用翻译服务、登录、购买、下载或测量原生流量。 规则按主机匹配，不按 URL 路径或进程匹配；跨主机请求独立匹配，可能使用不同出口。[官方依据与范围](../research/BaiduTranslate-routing.md)。",
+      "warning": "同主机全部路径随组，包括可能存在的 AI、文档、同传或会员功能；另域隐私、素材、认证与账号、翻译开放平台和华为应用市场保持原路由。只核对公开网页入口，未提交文本、上传文件、调用翻译服务、登录、购买、下载或测量原生流量。 规则按主机匹配，不按 URL 路径或进程匹配；跨主机请求独立匹配，可能使用不同出口。[官方依据与范围](../research/BaiduTranslate-routing.md)。",
       "path": "ruleset/BaiduTranslate.yaml",
       "policy": "🌐 百度翻译",
       "rawUrl": "https://raw.githubusercontent.com/BrownieCoder/proxy-rulesets/main/ruleset/BaiduTranslate.yaml",

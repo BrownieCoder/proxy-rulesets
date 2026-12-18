@@ -6080,6 +6080,7 @@ def validate_baidu_translate(root: Path = ROOT) -> None:
             "fanyi-app.baidu.com", "fanyi-cdn.cdn.bcebos.com", "passport.baidu.com",
             "wefan.baidu.com", "weibo.com", "www.baidu.com",
             "apps.apple.com",
+            "fanyi-api.baidu.com", "appgallery.huawei.com",
         ),
     )
 

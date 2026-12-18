@@ -13,5 +13,6 @@ class BaiduTranslateContract(contract.PublicAppContract):
         "fanyi-app.baidu.com", "fanyi-cdn.cdn.bcebos.com", "passport.baidu.com",
         "wefan.baidu.com", "weibo.com", "www.baidu.com",
         "apps.apple.com",
+        "fanyi-api.baidu.com", "appgallery.huawei.com",
     )
     gate = staticmethod(validate_baidu_translate)
