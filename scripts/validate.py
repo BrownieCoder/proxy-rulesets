@@ -6080,6 +6080,7 @@ def validate_market_1688(root: Path = ROOT) -> None:
             "1688.com", "m.1688.com", "at.alicdn.com",
             "g.alicdn.com", "img.alicdn.com", "o.alicdn.com",
             "gm.mmstat.com", "log.mmstat.com", "terms.alicdn.com",
+            "114.1688.com", "rule.1688.com",
         ),
     )
 
