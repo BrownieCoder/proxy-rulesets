@@ -506,5 +506,9 @@
   "Suning": {
     "path": "ruleset/Suning.yaml",
     "behavior": "classical"
+  },
+  "BaiduTranslate": {
+    "path": "ruleset/BaiduTranslate.yaml",
+    "behavior": "classical"
   }
 }
