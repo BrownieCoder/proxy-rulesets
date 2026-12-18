@@ -6069,6 +6069,21 @@ def validate_suning(root: Path = ROOT) -> None:
     )
 
 
+def validate_market_1688(root: Path = ROOT) -> None:
+    from public_app import validate_public_app
+
+    parse_policy_groups(root)
+    validate_public_app(
+        root, provider="Alibaba1688", target="🛍️ 1688",
+        host="www.1688.com",
+        controls=(
+            "1688.com", "m.1688.com", "at.alicdn.com",
+            "g.alicdn.com", "img.alicdn.com", "o.alicdn.com",
+            "gm.mmstat.com", "log.mmstat.com", "terms.alicdn.com",
+        ),
+    )
+
+
 def validate_tree(root: Path = ROOT) -> int:
     sources = json.loads((root / "sources.json").read_text(encoding="utf-8"))
     local_sources = json.loads((root / "local-rulesets.json").read_text(encoding="utf-8"))
@@ -6233,6 +6248,7 @@ def validate_tree(root: Path = ROOT) -> int:
     validate_caocao_chuxing(root)
     validate_tencent_comics(root)
     validate_suning(root)
+    validate_market_1688(root)
     validate_policy_group_runtime_fields(root)
     from generate_catalog import generate
     generate(root)
