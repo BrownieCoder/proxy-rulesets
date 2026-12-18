@@ -6069,6 +6069,22 @@ def validate_suning(root: Path = ROOT) -> None:
     )
 
 
+def validate_qq_reading(root: Path = ROOT) -> None:
+    from public_app import validate_public_app
+
+    parse_policy_groups(root)
+    validate_public_app(
+        root, provider="QQReading", target="📚 QQ阅读",
+        host="book.qq.com",
+        controls=(
+            "ih5.reader.qq.com", "yuedu.reader.qq.com", "ubook.reader.qq.com",
+            "write.qq.com", "help.yuewen.com", "jubao.yuewen.com",
+            "ywloginstatic.yuewen.com", "wbook.qq.com",
+            "www.yuewen.com",
+        ),
+    )
+
+
 def validate_tree(root: Path = ROOT) -> int:
     sources = json.loads((root / "sources.json").read_text(encoding="utf-8"))
     local_sources = json.loads((root / "local-rulesets.json").read_text(encoding="utf-8"))
@@ -6233,6 +6249,7 @@ def validate_tree(root: Path = ROOT) -> int:
     validate_caocao_chuxing(root)
     validate_tencent_comics(root)
     validate_suning(root)
+    validate_qq_reading(root)
     validate_policy_group_runtime_fields(root)
     from generate_catalog import generate
     generate(root)
