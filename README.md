@@ -113,6 +113,7 @@
 | [哈啰 / HelloBike](services/hellobike.md) | 仅 hellobike.com：哈啰官网及同主机的 App 和集团业务介绍，不代表完整 App 流量。 | [获取地址](services/hellobike.md#规则地址) · [查看规则](ruleset/HelloBike.yaml) |
 | [嘀嗒出行 / Dida Chuxing](services/dida-chuxing.md) | 仅 www.didachuxing.com：嘀嗒出行官网和同主机的公开介绍，不代表完整 App 流量。 | [获取地址](services/dida-chuxing.md#规则地址) · [查看规则](ruleset/DidaChuxing.yaml) |
 | [曹操出行 / CaoCao Mobility](services/caocao-chuxing.md) | 仅 www.caocao.com.cn：曹操出行官网及同主机产品、公司业务介绍，不代表完整 App 流量。 | [获取地址](services/caocao-chuxing.md#规则地址) · [查看规则](ruleset/CaocaoChuxing.yaml) |
+| [途牛旅游 / Tuniu](services/tuniu.md) | 仅 www.tuniu.com：途牛旅游官网主机和同主机公开路径，不代表完整 App 流量。 | [获取地址](services/tuniu.md#规则地址) · [查看规则](ruleset/Tuniu.yaml) |
 
 ### 社交
 
