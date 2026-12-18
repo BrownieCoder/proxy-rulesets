@@ -13,5 +13,6 @@ class QQReadingContract(contract.PublicAppContract):
         "ih5.reader.qq.com", "yuedu.reader.qq.com", "ubook.reader.qq.com",
         "write.qq.com", "help.yuewen.com", "jubao.yuewen.com",
         "ywloginstatic.yuewen.com", "wbook.qq.com",
+        "www.yuewen.com",
     )
     gate = staticmethod(validate_qq_reading)
