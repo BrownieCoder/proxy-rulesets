@@ -78,6 +78,7 @@
 | [咪咕视频 / Migu Video](services/migu-video.md) | 仅 www.miguvideo.com：咪咕视频官网和同主机的体育、节目入口，不代表完整 App 流量。 | [获取地址](services/migu-video.md#规则地址) · [查看规则](ruleset/MiguVideo.yaml) |
 | [腾讯动漫 / Tencent Comics](services/tencent-comics.md) | 仅 ac.qq.com：腾讯动漫官网及同主机公开内容入口，不代表完整 App 流量。 | [获取地址](services/tencent-comics.md#规则地址) · [查看规则](ruleset/TencentComics.yaml) |
 | [QQ阅读 / QQ Reading](services/qq-reading.md) | 仅 book.qq.com：QQ阅读公开门户及同主机内容页面，不代表完整 App 流量。 | [获取地址](services/qq-reading.md#规则地址) · [查看规则](ruleset/QQReading.yaml) |
+| [蜻蜓FM / Qingting FM](services/qingting-fm.md) | 仅 www.qtfm.cn：蜻蜓FM官网公开门户和同主机入口，不代表完整 App 流量。 | [获取地址](services/qingting-fm.md#规则地址) · [查看规则](ruleset/QingtingFM.yaml) |
 
 ### 购物
 

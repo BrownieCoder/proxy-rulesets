@@ -510,5 +510,9 @@
   "QQReading": {
     "path": "ruleset/QQReading.yaml",
     "behavior": "classical"
+  },
+  "QingtingFM": {
+    "path": "ruleset/QingtingFM.yaml",
+    "behavior": "classical"
   }
 }

@@ -6085,6 +6085,22 @@ def validate_qq_reading(root: Path = ROOT) -> None:
     )
 
 
+def validate_qingting_fm(root: Path = ROOT) -> None:
+    from public_app import validate_public_app
+
+    parse_policy_groups(root)
+    validate_public_app(
+        root, provider="QingtingFM", target="🎧 蜻蜓FM",
+        host="www.qtfm.cn",
+        controls=(
+            "www.qingting.fm", "sss.qingting.fm", "sss.qtfm.cn",
+            "admin.qingting.fm", "open.qingting.fm", "pic.qtfm.cn",
+            "m.qtfm.cn", "pay.qtfm.cn",
+            "qingting.fm", "m.qingting.fm",
+        ),
+    )
+
+
 def validate_tree(root: Path = ROOT) -> int:
     sources = json.loads((root / "sources.json").read_text(encoding="utf-8"))
     local_sources = json.loads((root / "local-rulesets.json").read_text(encoding="utf-8"))
@@ -6250,6 +6266,7 @@ def validate_tree(root: Path = ROOT) -> int:
     validate_tencent_comics(root)
     validate_suning(root)
     validate_qq_reading(root)
+    validate_qingting_fm(root)
     validate_policy_group_runtime_fields(root)
     from generate_catalog import generate
     generate(root)
