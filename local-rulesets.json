@@ -554,5 +554,9 @@
   "BaiduTranslate": {
     "path": "ruleset/BaiduTranslate.yaml",
     "behavior": "classical"
+  },
+  "Jiakaobaodian": {
+    "path": "ruleset/Jiakaobaodian.yaml",
+    "behavior": "classical"
   }
 }

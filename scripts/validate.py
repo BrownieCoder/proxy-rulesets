@@ -6258,6 +6258,21 @@ def validate_baidu_translate(root: Path = ROOT) -> None:
     )
 
 
+def validate_jiakaobaodian(root: Path = ROOT) -> None:
+    from public_app import validate_public_app
+
+    parse_policy_groups(root)
+    validate_public_app(
+        root, provider="Jiakaobaodian", target="🚗 驾考宝典",
+        host="www.jiakaobaodian.com",
+        controls=(
+            "jiakaobaodian.com", "m.jiakaobaodian.com", "laofuzi.kakamobi.com",
+            "web-resource.mucang.cn", "cstaticdun.126.net", "webapi.amap.com",
+            "cdn.bootcdn.net", "jiaxiaozhijia.image.mucang.cn", "jiaxiaozhijia.mc-cdn.cn",
+        ),
+    )
+
+
 def validate_tree(root: Path = ROOT) -> int:
     sources = json.loads((root / "sources.json").read_text(encoding="utf-8"))
     local_sources = json.loads((root / "local-rulesets.json").read_text(encoding="utf-8"))
@@ -6434,6 +6449,7 @@ def validate_tree(root: Path = ROOT) -> int:
     validate_mafengwo(root)
     validate_tuniu(root)
     validate_baidu_translate(root)
+    validate_jiakaobaodian(root)
     validate_policy_group_runtime_fields(root)
     from generate_catalog import generate
     generate(root)

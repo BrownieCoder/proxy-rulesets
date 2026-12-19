@@ -652,3 +652,7 @@ rule-providers:
     type: file
     behavior: classical
     path: ./ruleset/BaiduTranslate.yaml
+  Jiakaobaodian:
+    type: file
+    behavior: classical
+    path: ./ruleset/Jiakaobaodian.yaml
