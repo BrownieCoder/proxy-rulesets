@@ -664,3 +664,7 @@ rule-providers:
     type: file
     behavior: classical
     path: ./ruleset/XiaoyuanSouti.yaml
+  XuexiQiangguo:
+    type: file
+    behavior: classical
+    path: ./ruleset/XuexiQiangguo.yaml

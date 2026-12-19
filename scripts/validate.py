@@ -6307,6 +6307,22 @@ def validate_xiaoyuan_souti(root: Path = ROOT) -> None:
     )
 
 
+def validate_xuexi_qiangguo(root: Path = ROOT) -> None:
+    from public_app import validate_public_app
+
+    parse_policy_groups(root)
+    validate_public_app(
+        root, provider="XuexiQiangguo", target="📖 学习强国",
+        host="www.xuexi.cn",
+        controls=(
+            "h5.xuexi.cn", "im-pages.xuexi.cn", "bootcdn.xuexi.cn",
+            "long-term-cache.xuexi.cn", "xuexi.cn", "apps.apple.com",
+            "www.zybang.com",
+            "login.xuexi.cn", "article.xuexi.cn", "open.xuexi.cn",
+        ),
+    )
+
+
 def validate_tree(root: Path = ROOT) -> int:
     sources = json.loads((root / "sources.json").read_text(encoding="utf-8"))
     local_sources = json.loads((root / "local-rulesets.json").read_text(encoding="utf-8"))
@@ -6486,6 +6502,7 @@ def validate_tree(root: Path = ROOT) -> int:
     validate_people_daily(root)
     validate_jiakaobaodian(root)
     validate_xiaoyuan_souti(root)
+    validate_xuexi_qiangguo(root)
     validate_policy_group_runtime_fields(root)
     from generate_catalog import generate
     generate(root)

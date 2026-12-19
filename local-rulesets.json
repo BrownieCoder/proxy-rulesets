@@ -566,5 +566,9 @@
   "XiaoyuanSouti": {
     "path": "ruleset/XiaoyuanSouti.yaml",
     "behavior": "classical"
+  },
+  "XuexiQiangguo": {
+    "path": "ruleset/XuexiQiangguo.yaml",
+    "behavior": "classical"
   }
 }

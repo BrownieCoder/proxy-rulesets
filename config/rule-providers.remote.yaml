@@ -996,3 +996,9 @@ rule-providers:
     url: https://raw.githubusercontent.com/BrownieCoder/proxy-rulesets/main/ruleset/XiaoyuanSouti.yaml
     interval: 86400
     path: ./ruleset-cache/XiaoyuanSouti.yaml
+  XuexiQiangguo:
+    type: http
+    behavior: classical
+    url: https://raw.githubusercontent.com/BrownieCoder/proxy-rulesets/main/ruleset/XuexiQiangguo.yaml
+    interval: 86400
+    path: ./ruleset-cache/XuexiQiangguo.yaml
