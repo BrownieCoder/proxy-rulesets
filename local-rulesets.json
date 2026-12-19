@@ -554,5 +554,9 @@
   "BaiduTranslate": {
     "path": "ruleset/BaiduTranslate.yaml",
     "behavior": "classical"
+  },
+  "XiaoyuanSouti": {
+    "path": "ruleset/XiaoyuanSouti.yaml",
+    "behavior": "classical"
   }
 }

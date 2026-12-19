@@ -2388,6 +2388,21 @@
       "ruleCount": 1
     },
     {
+      "id": "xiaoyuan-souti",
+      "provider": "XiaoyuanSouti",
+      "name": "小猿搜题 / Xiaoyuan Souti",
+      "category": "教育",
+      "description": "仅 www.yuansouti.com：小猿搜题官网及同主机公开介绍与历史协议入口，不代表完整 App 流量。",
+      "policyLabel": "公开入口：默认直连，可选代理",
+      "warning": "仅此主机全部路径随组，包括历史公开协议与可能存在的账号、学习功能路径。另域当前商店隐私、会员协议、资源和其他教育服务保留原路由；`apps.apple.com` 仍走 Apple，`www.zybang.com` 仍走作业帮。未搜题、拍照、上传、批改、登录、购买、下载或实测原生流量。 规则按主机匹配，不按 URL 路径或进程匹配；跨主机请求独立匹配，可能使用不同出口。[官方依据与范围](../research/XiaoyuanSouti-routing.md)。",
+      "path": "ruleset/XiaoyuanSouti.yaml",
+      "policy": "📚 小猿搜题",
+      "rawUrl": "https://raw.githubusercontent.com/BrownieCoder/proxy-rulesets/main/ruleset/XiaoyuanSouti.yaml",
+      "sourceUrl": "https://github.com/BrownieCoder/proxy-rulesets/blob/main/ruleset/XiaoyuanSouti.yaml",
+      "page": "services/xiaoyuan-souti.md",
+      "ruleCount": 1
+    },
+    {
       "id": "privacy",
       "provider": "Privacy",
       "name": "隐私拦截",
