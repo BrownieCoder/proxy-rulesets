@@ -231,6 +231,7 @@
 | [得到 / Dedao](services/dedao.md) | 仅 www.dedao.cn：得到官网和同主机学习圈协议入口，不代表完整 App 流量。 | [获取地址](services/dedao.md#规则地址) · [查看规则](ruleset/Dedao.yaml) |
 | [作业帮 / Zuoyebang](services/zuoyebang.md) | 仅 www.zybang.com：作业帮官网的 App 介绍和同主机产品页面，不代表完整 App 流量。 | [获取地址](services/zuoyebang.md#规则地址) · [查看规则](ruleset/Zuoyebang.yaml) |
 | [百词斩 / Baicizhan](services/baicizhan.md) | 仅 www.baicizhan.com：百词斩官网和同主机产品介绍，不代表完整 App 流量。 | [获取地址](services/baicizhan.md#规则地址) · [查看规则](ruleset/Baicizhan.yaml) |
+| [学习强国 / Xuexi Qiangguo](services/xuexi-qiangguo.md) | 仅 www.xuexi.cn：学习强国官网及同主机内容入口，不代表完整 App 流量。 | [获取地址](services/xuexi-qiangguo.md#规则地址) · [查看规则](ruleset/XuexiQiangguo.yaml) |
 
 ### 安全与基础
 

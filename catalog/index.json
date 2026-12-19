@@ -2388,6 +2388,21 @@
       "ruleCount": 1
     },
     {
+      "id": "xuexi-qiangguo",
+      "provider": "XuexiQiangguo",
+      "name": "学习强国 / Xuexi Qiangguo",
+      "category": "教育",
+      "description": "仅 www.xuexi.cn：学习强国官网及同主机内容入口，不代表完整 App 流量。",
+      "policyLabel": "公开入口：默认直连，可选代理",
+      "warning": "仅官网主机全部路径随组，包括潜在的文章、课程、账号及其他同主机入口。另域政策入口及落地页、资源主机和其他教育服务独立匹配；未登录、答题、获取积分、播放、提交信息、下载或实测原生流量。官网匿名响应仅取得静态壳，不代表实际功能可用。 规则按主机匹配，不按 URL 路径或进程匹配；跨主机请求独立匹配，可能使用不同出口。[官方依据与范围](../research/XuexiQiangguo-routing.md)。",
+      "path": "ruleset/XuexiQiangguo.yaml",
+      "policy": "📖 学习强国",
+      "rawUrl": "https://raw.githubusercontent.com/BrownieCoder/proxy-rulesets/main/ruleset/XuexiQiangguo.yaml",
+      "sourceUrl": "https://github.com/BrownieCoder/proxy-rulesets/blob/main/ruleset/XuexiQiangguo.yaml",
+      "page": "services/xuexi-qiangguo.md",
+      "ruleCount": 1
+    },
+    {
       "id": "privacy",
       "provider": "Privacy",
       "name": "隐私拦截",
