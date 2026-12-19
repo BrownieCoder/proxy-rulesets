@@ -19,7 +19,7 @@ https://raw.githubusercontent.com/BrownieCoder/proxy-rulesets/main/ruleset/Peopl
 
 推荐：**公开入口：默认直连，可选代理**。现有规则目标：`📰 人民日报`。共 **1 条**规则。
 
-官网主机全部路径随组，包括同主机新闻、报刊、直播及可能存在的账号和问政入口。另域政策、图片、脚本、下载与其他媒体入口保持原路由；`apps.apple.com` 仍走 Apple 组。未登录、播放、提交问政、下载或实测原生流量。 规则按主机匹配，不按 URL 路径或进程匹配；跨主机请求独立匹配，可能使用不同出口。[官方依据与范围](../research/PeopleDaily-routing.md)。
+官网主机全部路径随组，包括同主机新闻、报刊、直播及可能存在的账号和问政入口。另域政策、图片、共享播放器、监测脚本、下载与其他媒体入口保持原路由；`g.alicdn.com` 仍走 ChinaMax，`wkbrs1.tingyun.com` 仍走 Final，`hm.baidu.com` 仍由 Privacy 拒绝；`apps.apple.com` 仍走 Apple 组。未登录、播放、提交问政、下载或实测原生流量。 规则按主机匹配，不按 URL 路径或进程匹配；跨主机请求独立匹配，可能使用不同出口。[官方依据与范围](../research/PeopleDaily-routing.md)。
 
 单个文件不包含完整分流方案中的前置保护和补充规则；组合使用时参考[有序规则](../config/rules.yaml)与[高级说明](../docs/advanced.md)。
 

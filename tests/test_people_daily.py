@@ -13,5 +13,6 @@ class PeopleDailyContract(contract.PublicAppContract):
         "app.peopleapp.com", "cdnpeoplefront.aikan.pdnews.cn", "cdnjdphoto.aikan.pdnews.cn",
         "sj.qq.com", "apps.apple.com", "www.people.com.cn",
         "www.news.cn", "www.cctv.com", "peopleapp.com",
+        "g.alicdn.com", "wkbrs1.tingyun.com", "hm.baidu.com",
     )
     gate = staticmethod(validate_people_daily)
