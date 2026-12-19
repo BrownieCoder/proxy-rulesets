@@ -277,6 +277,12 @@ rules:
   - RULE-SET,Tuniu,🧭 途牛旅游
   # 百度翻译：只纳入已核实的精确公开主机；安全与游戏优先。
   - RULE-SET,BaiduTranslate,🌐 百度翻译
+  # 人民日报：只纳入已核实的精确公开主机；安全与游戏优先。
+  - RULE-SET,PeopleDaily,📰 人民日报
+  # 驾考宝典：只纳入已核实的精确公开主机；安全与游戏优先。
+  - RULE-SET,Jiakaobaodian,🚗 驾考宝典
+  # 小猿搜题：只纳入已核实的精确公开主机；安全与游戏优先。
+  - RULE-SET,XiaoyuanSouti,📚 小猿搜题
   # 学习强国：只纳入已核实的精确公开主机；安全与游戏优先。
   - RULE-SET,XuexiQiangguo,📖 学习强国
   # 精确 Siri/PCC/AI 扩展主机必须先于通用 Apple；复用已有 AI 策略。

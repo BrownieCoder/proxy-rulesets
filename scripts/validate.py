@@ -6258,6 +6258,55 @@ def validate_baidu_translate(root: Path = ROOT) -> None:
     )
 
 
+def validate_people_daily(root: Path = ROOT) -> None:
+    from public_app import validate_public_app
+
+    parse_policy_groups(root)
+    validate_public_app(
+        root, provider="PeopleDaily", target="📰 人民日报",
+        host="www.peopleapp.com",
+        controls=(
+            "app.peopleapp.com", "cdnpeoplefront.aikan.pdnews.cn", "cdnjdphoto.aikan.pdnews.cn",
+            "sj.qq.com", "apps.apple.com", "www.people.com.cn",
+            "www.news.cn", "www.cctv.com", "peopleapp.com",
+            "g.alicdn.com", "wkbrs1.tingyun.com", "hm.baidu.com",
+        ),
+    )
+
+
+def validate_jiakaobaodian(root: Path = ROOT) -> None:
+    from public_app import validate_public_app
+
+    parse_policy_groups(root)
+    validate_public_app(
+        root, provider="Jiakaobaodian", target="🚗 驾考宝典",
+        host="www.jiakaobaodian.com",
+        controls=(
+            "jiakaobaodian.com", "m.jiakaobaodian.com", "laofuzi.kakamobi.com",
+            "web-resource.mucang.cn", "cstaticdun.126.net", "webapi.amap.com",
+            "cdn.bootcdn.net", "jiaxiaozhijia.image.mucang.cn", "jiaxiaozhijia.mc-cdn.cn",
+            "sass-shop.jiakaobaodian.com", "saas-shop.jiakaobaodian.com", "qiye.jiakaobaodian.com",
+            "sun.jiakaobaodian.com", "edu.jiakaobaodian.com",
+        ),
+    )
+
+
+def validate_xiaoyuan_souti(root: Path = ROOT) -> None:
+    from public_app import validate_public_app
+
+    parse_policy_groups(root)
+    validate_public_app(
+        root, provider="XiaoyuanSouti", target="📚 小猿搜题",
+        host="www.yuansouti.com",
+        controls=(
+            "xyst.yuanfudao.com", "solar.fbcontent.cn", "beian.miit.gov.cn",
+            "apps.apple.com", "yuansouti.com", "www.yuanfudao.com",
+            "www.yuantiku.com", "www.zybang.com",
+            "solar-online.oss-cn-beijing.aliyuncs.com",
+        ),
+    )
+
+
 def validate_xuexi_qiangguo(root: Path = ROOT) -> None:
     from public_app import validate_public_app
 
@@ -6450,6 +6499,9 @@ def validate_tree(root: Path = ROOT) -> int:
     validate_mafengwo(root)
     validate_tuniu(root)
     validate_baidu_translate(root)
+    validate_people_daily(root)
+    validate_jiakaobaodian(root)
+    validate_xiaoyuan_souti(root)
     validate_xuexi_qiangguo(root)
     validate_policy_group_runtime_fields(root)
     from generate_catalog import generate

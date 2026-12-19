@@ -1431,6 +1431,33 @@
     "warning": "同主机全部路径随组，包括可能存在的 AI、文档、同传或会员功能；另域隐私、素材、认证与账号、翻译开放平台和华为应用市场保持原路由。只核对公开网页入口，未提交文本、上传文件、调用翻译服务、登录、购买、下载或测量原生流量。 规则按主机匹配，不按 URL 路径或进程匹配；跨主机请求独立匹配，可能使用不同出口。[官方依据与范围](../research/BaiduTranslate-routing.md)。"
   },
   {
+    "id": "people-daily",
+    "provider": "PeopleDaily",
+    "name": "人民日报 / People's Daily",
+    "category": "生活服务",
+    "description": "仅 www.peopleapp.com：人民日报公开门户和同主机新闻、报刊等入口，不代表完整 App 流量。",
+    "policyLabel": "公开入口：默认直连，可选代理",
+    "warning": "官网主机全部路径随组，包括同主机新闻、报刊、直播及可能存在的账号和问政入口。另域政策、图片、共享播放器、监测脚本、下载与其他媒体入口保持原路由；`g.alicdn.com` 仍走 ChinaMax，`wkbrs1.tingyun.com` 仍走 Final，`hm.baidu.com` 仍由 Privacy 拒绝；`apps.apple.com` 仍走 Apple 组。未登录、播放、提交问政、下载或实测原生流量。 规则按主机匹配，不按 URL 路径或进程匹配；跨主机请求独立匹配，可能使用不同出口。[官方依据与范围](../research/PeopleDaily-routing.md)。"
+  },
+  {
+    "id": "jiakaobaodian",
+    "provider": "Jiakaobaodian",
+    "name": "驾考宝典 / Jiakaobaodian",
+    "category": "教育",
+    "description": "仅 www.jiakaobaodian.com：驾考宝典官网主机和同主机公开学习入口，不代表完整 App 流量。",
+    "policyLabel": "公开入口：默认直连，可选代理",
+    "warning": "官网主机全部路径随组，包括同主机练习、报名、计算器、`/legal/` 法律声明入口及可能存在的账号或表单。商店所列 `laofuzi.kakamobi.com` 隐私入口在另域；驾校入驻从 `sass-shop.jiakaobaodian.com` 跳至 `saas-shop.jiakaobaodian.com`，两段均保留独立路由；企业版、计时、远程教育、裸域、移动站及素材也独立匹配；`webapi.amap.com` 仍走高德地图，`cdn.bootcdn.net` 仍走 Final。未练习、输入手机号、提交表单、登录、付费、下载或实测原生流量。 规则按主机匹配，不按 URL 路径或进程匹配；跨主机请求独立匹配，可能使用不同出口。[官方依据与范围](../research/Jiakaobaodian-routing.md)。"
+  },
+  {
+    "id": "xiaoyuan-souti",
+    "provider": "XiaoyuanSouti",
+    "name": "小猿搜题 / Xiaoyuan Souti",
+    "category": "教育",
+    "description": "仅 www.yuansouti.com：小猿搜题官网及同主机公开介绍与历史协议入口，不代表完整 App 流量。",
+    "policyLabel": "公开入口：默认直连，可选代理",
+    "warning": "仅此主机全部路径随组，包括历史公开协议、官网当前隐私入口的首跳与可能存在的账号、学习功能路径。裸域 `yuansouti.com` 初始请求保持原路由，跳至 www 后进入新组；当前隐私入口跳至 `xyst.yuanfudao.com`，另域正文及 `solar-online.oss-cn-beijing.aliyuncs.com` 政策 PDF 主机仍走原路由，商店隐私、会员协议、资源和其他教育服务也独立匹配；`apps.apple.com` 仍走 Apple，`www.zybang.com` 仍走作业帮。未搜题、拍照、上传、批改、登录、购买、下载或实测原生流量。 规则按主机匹配，不按 URL 路径或进程匹配；跨主机请求独立匹配，可能使用不同出口。[官方依据与范围](../research/XiaoyuanSouti-routing.md)。"
+  },
+  {
     "id": "xuexi-qiangguo",
     "provider": "XuexiQiangguo",
     "name": "学习强国 / Xuexi Qiangguo",
