@@ -175,6 +175,7 @@
 | [安居客 / Anjuke](services/anjuke.md) | 仅 www.anjuke.com：安居客官网起始请求和同主机帮助中心；不代表完整 App 流量。 | [获取地址](services/anjuke.md#规则地址) · [查看规则](ruleset/Anjuke.yaml) |
 | [前程无忧 / 51job](services/51job.md) | 仅 www.51job.com：前程无忧公开招聘门户的官网主机，不代表完整 App 流量。 | [获取地址](services/51job.md#规则地址) · [查看规则](ruleset/Job51.yaml) |
 | [58同城 / 58 Tongcheng](services/58-tongcheng.md) | 仅 www.58.com：58同城官网初始请求和同主机城市目录，不代表完整 App 流量。 | [获取地址](services/58-tongcheng.md#规则地址) · [查看规则](ruleset/Tongcheng58.yaml) |
+| [人民日报 / People's Daily](services/people-daily.md) | 仅 www.peopleapp.com：人民日报公开门户和同主机新闻、报刊等入口，不代表完整 App 流量。 | [获取地址](services/people-daily.md#规则地址) · [查看规则](ruleset/PeopleDaily.yaml) |
 
 ### 支付与其他
 
@@ -231,6 +232,7 @@
 | [得到 / Dedao](services/dedao.md) | 仅 www.dedao.cn：得到官网和同主机学习圈协议入口，不代表完整 App 流量。 | [获取地址](services/dedao.md#规则地址) · [查看规则](ruleset/Dedao.yaml) |
 | [作业帮 / Zuoyebang](services/zuoyebang.md) | 仅 www.zybang.com：作业帮官网的 App 介绍和同主机产品页面，不代表完整 App 流量。 | [获取地址](services/zuoyebang.md#规则地址) · [查看规则](ruleset/Zuoyebang.yaml) |
 | [百词斩 / Baicizhan](services/baicizhan.md) | 仅 www.baicizhan.com：百词斩官网和同主机产品介绍，不代表完整 App 流量。 | [获取地址](services/baicizhan.md#规则地址) · [查看规则](ruleset/Baicizhan.yaml) |
+| [驾考宝典 / Jiakaobaodian](services/jiakaobaodian.md) | 仅 www.jiakaobaodian.com：驾考宝典官网主机和同主机公开学习入口，不代表完整 App 流量。 | [获取地址](services/jiakaobaodian.md#规则地址) · [查看规则](ruleset/Jiakaobaodian.yaml) |
 | [小猿搜题 / Xiaoyuan Souti](services/xiaoyuan-souti.md) | 仅 www.yuansouti.com：小猿搜题官网及同主机公开介绍与历史协议入口，不代表完整 App 流量。 | [获取地址](services/xiaoyuan-souti.md#规则地址) · [查看规则](ruleset/XiaoyuanSouti.yaml) |
 
 ### 安全与基础
