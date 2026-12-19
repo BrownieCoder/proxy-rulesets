@@ -19,7 +19,7 @@ https://raw.githubusercontent.com/BrownieCoder/proxy-rulesets/main/ruleset/Jiaka
 
 推荐：**公开入口：默认直连，可选代理**。现有规则目标：`🚗 驾考宝典`。共 **1 条**规则。
 
-官网主机全部路径随组，包括同主机练习、报名、计算器及可能存在的账号或表单入口。裸域、移动站、另域政策和素材独立匹配；`webapi.amap.com` 仍走高德地图，`cdn.bootcdn.net` 仍走 Final。未练习、输入手机号、提交表单、登录、付费、下载或实测原生流量。 规则按主机匹配，不按 URL 路径或进程匹配；跨主机请求独立匹配，可能使用不同出口。[官方依据与范围](../research/Jiakaobaodian-routing.md)。
+官网主机全部路径随组，包括同主机练习、报名、计算器、`/legal/` 法律声明入口及可能存在的账号或表单。商店所列 `laofuzi.kakamobi.com` 隐私入口在另域；驾校入驻从 `sass-shop.jiakaobaodian.com` 跳至 `saas-shop.jiakaobaodian.com`，两段均保留独立路由；企业版、计时、远程教育、裸域、移动站及素材也独立匹配；`webapi.amap.com` 仍走高德地图，`cdn.bootcdn.net` 仍走 Final。未练习、输入手机号、提交表单、登录、付费、下载或实测原生流量。 规则按主机匹配，不按 URL 路径或进程匹配；跨主机请求独立匹配，可能使用不同出口。[官方依据与范围](../research/Jiakaobaodian-routing.md)。
 
 单个文件不包含完整分流方案中的前置保护和补充规则；组合使用时参考[有序规则](../config/rules.yaml)与[高级说明](../docs/advanced.md)。
 
