@@ -660,3 +660,7 @@ rule-providers:
     type: file
     behavior: classical
     path: ./ruleset/Jiakaobaodian.yaml
+  XiaoyuanSouti:
+    type: file
+    behavior: classical
+    path: ./ruleset/XiaoyuanSouti.yaml

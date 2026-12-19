@@ -562,5 +562,9 @@
   "Jiakaobaodian": {
     "path": "ruleset/Jiakaobaodian.yaml",
     "behavior": "classical"
+  },
+  "XiaoyuanSouti": {
+    "path": "ruleset/XiaoyuanSouti.yaml",
+    "behavior": "classical"
   }
 }
