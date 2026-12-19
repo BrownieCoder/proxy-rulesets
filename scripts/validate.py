@@ -6269,6 +6269,7 @@ def validate_xiaoyuan_souti(root: Path = ROOT) -> None:
             "xyst.yuanfudao.com", "solar.fbcontent.cn", "beian.miit.gov.cn",
             "apps.apple.com", "yuansouti.com", "www.yuanfudao.com",
             "www.yuantiku.com", "www.zybang.com",
+            "solar-online.oss-cn-beijing.aliyuncs.com",
         ),
     )
 

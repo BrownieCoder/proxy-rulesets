@@ -19,7 +19,7 @@ https://raw.githubusercontent.com/BrownieCoder/proxy-rulesets/main/ruleset/Xiaoy
 
 推荐：**公开入口：默认直连，可选代理**。现有规则目标：`📚 小猿搜题`。共 **1 条**规则。
 
-仅此主机全部路径随组，包括历史公开协议与可能存在的账号、学习功能路径。另域当前商店隐私、会员协议、资源和其他教育服务保留原路由；`apps.apple.com` 仍走 Apple，`www.zybang.com` 仍走作业帮。未搜题、拍照、上传、批改、登录、购买、下载或实测原生流量。 规则按主机匹配，不按 URL 路径或进程匹配；跨主机请求独立匹配，可能使用不同出口。[官方依据与范围](../research/XiaoyuanSouti-routing.md)。
+仅此主机全部路径随组，包括历史公开协议、官网当前隐私入口的首跳与可能存在的账号、学习功能路径。裸域 `yuansouti.com` 初始请求保持原路由，跳至 www 后进入新组；当前隐私入口跳至 `xyst.yuanfudao.com`，另域正文及 `solar-online.oss-cn-beijing.aliyuncs.com` 政策 PDF 主机仍走原路由，商店隐私、会员协议、资源和其他教育服务也独立匹配；`apps.apple.com` 仍走 Apple，`www.zybang.com` 仍走作业帮。未搜题、拍照、上传、批改、登录、购买、下载或实测原生流量。 规则按主机匹配，不按 URL 路径或进程匹配；跨主机请求独立匹配，可能使用不同出口。[官方依据与范围](../research/XiaoyuanSouti-routing.md)。
 
 单个文件不包含完整分流方案中的前置保护和补充规则；组合使用时参考[有序规则](../config/rules.yaml)与[高级说明](../docs/advanced.md)。
 
