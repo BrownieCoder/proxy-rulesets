@@ -6269,6 +6269,7 @@ def validate_xuexi_qiangguo(root: Path = ROOT) -> None:
             "h5.xuexi.cn", "im-pages.xuexi.cn", "bootcdn.xuexi.cn",
             "long-term-cache.xuexi.cn", "xuexi.cn", "apps.apple.com",
             "www.zybang.com",
+            "login.xuexi.cn", "article.xuexi.cn", "open.xuexi.cn",
         ),
     )
 
