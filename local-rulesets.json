@@ -555,6 +555,10 @@
     "path": "ruleset/BaiduTranslate.yaml",
     "behavior": "classical"
   },
+  "PeopleDaily": {
+    "path": "ruleset/PeopleDaily.yaml",
+    "behavior": "classical"
+  },
   "Jiakaobaodian": {
     "path": "ruleset/Jiakaobaodian.yaml",
     "behavior": "classical"

@@ -6258,6 +6258,22 @@ def validate_baidu_translate(root: Path = ROOT) -> None:
     )
 
 
+def validate_people_daily(root: Path = ROOT) -> None:
+    from public_app import validate_public_app
+
+    parse_policy_groups(root)
+    validate_public_app(
+        root, provider="PeopleDaily", target="📰 人民日报",
+        host="www.peopleapp.com",
+        controls=(
+            "app.peopleapp.com", "cdnpeoplefront.aikan.pdnews.cn", "cdnjdphoto.aikan.pdnews.cn",
+            "sj.qq.com", "apps.apple.com", "www.people.com.cn",
+            "www.news.cn", "www.cctv.com", "peopleapp.com",
+            "g.alicdn.com", "wkbrs1.tingyun.com", "hm.baidu.com",
+        ),
+    )
+
+
 def validate_jiakaobaodian(root: Path = ROOT) -> None:
     from public_app import validate_public_app
 
@@ -6451,6 +6467,7 @@ def validate_tree(root: Path = ROOT) -> int:
     validate_mafengwo(root)
     validate_tuniu(root)
     validate_baidu_translate(root)
+    validate_people_daily(root)
     validate_jiakaobaodian(root)
     validate_policy_group_runtime_fields(root)
     from generate_catalog import generate

@@ -978,6 +978,12 @@ rule-providers:
     url: https://raw.githubusercontent.com/BrownieCoder/proxy-rulesets/main/ruleset/BaiduTranslate.yaml
     interval: 86400
     path: ./ruleset-cache/BaiduTranslate.yaml
+  PeopleDaily:
+    type: http
+    behavior: classical
+    url: https://raw.githubusercontent.com/BrownieCoder/proxy-rulesets/main/ruleset/PeopleDaily.yaml
+    interval: 86400
+    path: ./ruleset-cache/PeopleDaily.yaml
   Jiakaobaodian:
     type: http
     behavior: classical
