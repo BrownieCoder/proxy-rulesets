@@ -656,3 +656,7 @@ rule-providers:
     type: file
     behavior: classical
     path: ./ruleset/PeopleDaily.yaml
+  Jiakaobaodian:
+    type: file
+    behavior: classical
+    path: ./ruleset/Jiakaobaodian.yaml
