@@ -2448,6 +2448,36 @@
       "ruleCount": 1
     },
     {
+      "id": "jianying",
+      "provider": "Jianying",
+      "name": "剪映 / Jianying",
+      "category": "工具",
+      "description": "仅 www.capcut.cn：中国剪映官网及同主机移动、电脑和创作产品入口，不代表完整 App 流量。",
+      "policyLabel": "公开入口：默认直连，可选代理",
+      "warning": "仅中国官网精确主机全部路径随组，包括同主机移动、桌面、创作、AI 与插件等入口及可能存在的账号或编辑服务。另域政策初始入口 `lv.ulikecam.com`、其 `lf9-cdn-tos.draftstatic.com` 落地正文及关联政策、许可链接均独立匹配；`sf1-cdn-tos.douyinstatic.com` 仍走抖音组。开放平台、素材、相关产品和海外 CapCut 保持原路由；`p16-seeyou-sg.ibyteimg.com` 与 `www.capcut.com` 仍走 TikTok 组。未登录、上传、编辑、生成、云同步、购买、下载或实测原生流量，不保证会员或地域功能可用。 规则按主机匹配，不按 URL 路径或进程匹配；跨主机请求独立匹配，可能使用不同出口。[官方依据与范围](../research/Jianying-routing.md)。",
+      "path": "ruleset/Jianying.yaml",
+      "policy": "🎬 剪映",
+      "rawUrl": "https://raw.githubusercontent.com/BrownieCoder/proxy-rulesets/main/ruleset/Jianying.yaml",
+      "sourceUrl": "https://github.com/BrownieCoder/proxy-rulesets/blob/main/ruleset/Jianying.yaml",
+      "page": "services/jianying.md",
+      "ruleCount": 1
+    },
+    {
+      "id": "beautycam",
+      "provider": "BeautyCam",
+      "name": "美颜相机 / BeautyCam",
+      "category": "工具",
+      "description": "仅 www.meiyan.com：美颜相机品牌官网及同主机入口，不代表完整 App 流量。",
+      "policyLabel": "公开入口：默认直连，可选代理",
+      "warning": "官网精确主机全部路径随组，包括同主机美颜相机伴侣及可能存在的拍摄、编辑、账号等入口。裸域 `meiyan.com` 初始请求保持原路由，跳转至 www 后进入新组。另域同品牌入口 `meiyan.meitu.com`、商店列出的开发者网站、隐私会员协议、美图集团与其他产品主机独立匹配；`xiuxiu.meitu.com` 仍走美图秀秀。未拍照、上传、编辑、登录、购买、下载或实测原生流量，不等同完整 App 覆盖。 规则按主机匹配，不按 URL 路径或进程匹配；跨主机请求独立匹配，可能使用不同出口。[官方依据与范围](../research/BeautyCam-routing.md)。",
+      "path": "ruleset/BeautyCam.yaml",
+      "policy": "📷 美颜相机",
+      "rawUrl": "https://raw.githubusercontent.com/BrownieCoder/proxy-rulesets/main/ruleset/BeautyCam.yaml",
+      "sourceUrl": "https://github.com/BrownieCoder/proxy-rulesets/blob/main/ruleset/BeautyCam.yaml",
+      "page": "services/beautycam.md",
+      "ruleCount": 1
+    },
+    {
       "id": "iflyrec",
       "provider": "IFlyRec",
       "name": "讯飞听见 / iFlyRec",
