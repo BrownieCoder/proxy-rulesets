@@ -1002,3 +1002,9 @@ rule-providers:
     url: https://raw.githubusercontent.com/BrownieCoder/proxy-rulesets/main/ruleset/XuexiQiangguo.yaml
     interval: 86400
     path: ./ruleset-cache/XuexiQiangguo.yaml
+  Meipian:
+    type: http
+    behavior: classical
+    url: https://raw.githubusercontent.com/BrownieCoder/proxy-rulesets/main/ruleset/Meipian.yaml
+    interval: 86400
+    path: ./ruleset-cache/Meipian.yaml

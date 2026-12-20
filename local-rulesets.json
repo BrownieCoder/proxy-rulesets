@@ -570,5 +570,9 @@
   "XuexiQiangguo": {
     "path": "ruleset/XuexiQiangguo.yaml",
     "behavior": "classical"
+  },
+  "Meipian": {
+    "path": "ruleset/Meipian.yaml",
+    "behavior": "classical"
   }
 }
