@@ -6323,6 +6323,23 @@ def validate_xuexi_qiangguo(root: Path = ROOT) -> None:
     )
 
 
+def validate_jianying(root: Path = ROOT) -> None:
+    from public_app import validate_public_app
+
+    parse_policy_groups(root)
+    validate_public_app(
+        root, provider="Jianying", target="🎬 剪映",
+        host="www.capcut.cn",
+        controls=(
+            "lv.ulikecam.com", "lf3-lv-buz.vlabstatic.com", "lf3-s.vlabstatic.com",
+            "ipolyfill-origin.bytedance.com", "p11-seeyou-cn.byteimg.com", "p16-seeyou-sg.ibyteimg.com",
+            "jimeng.jianying.com", "www.jianying.com", "www.capcut.com",
+            "lf9-cdn-tos.draftstatic.com", "lf26-cdn-tos.draftstatic.com", "sf1-cdn-tos.douyinstatic.com",
+            "bytedance.larkoffice.com",
+        ),
+    )
+
+
 def validate_beautycam(root: Path = ROOT) -> None:
     from public_app import validate_public_app
 
@@ -6520,6 +6537,7 @@ def validate_tree(root: Path = ROOT) -> int:
     validate_jiakaobaodian(root)
     validate_xiaoyuan_souti(root)
     validate_xuexi_qiangguo(root)
+    validate_jianying(root)
     validate_beautycam(root)
     validate_policy_group_runtime_fields(root)
     from generate_catalog import generate

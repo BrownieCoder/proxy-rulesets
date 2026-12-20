@@ -668,6 +668,10 @@ rule-providers:
     type: file
     behavior: classical
     path: ./ruleset/XuexiQiangguo.yaml
+  Jianying:
+    type: file
+    behavior: classical
+    path: ./ruleset/Jianying.yaml
   BeautyCam:
     type: file
     behavior: classical
