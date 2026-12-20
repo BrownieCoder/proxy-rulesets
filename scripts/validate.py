@@ -6335,6 +6335,8 @@ def validate_iflyrec(root: Path = ROOT) -> None:
             "tongchuan.iflyrec.com", "yizhi.iflyrec.com", "m.iflyrec.com",
             "account.xunfei.cn", "static.iflyrec.com", "hm.baidu.com",
             "logconf.iflytek.com",
+            "huiji.iflyrec.com", "pro.iflyrec.com", "iflyrec.com",
+            "bat.bing.com",
         ),
     )
 

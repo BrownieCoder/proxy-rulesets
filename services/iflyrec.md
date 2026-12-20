@@ -19,7 +19,7 @@ https://raw.githubusercontent.com/BrownieCoder/proxy-rulesets/main/ruleset/IFlyR
 
 推荐：**公开入口：默认直连，可选代理**。现有规则目标：`🎙️ 讯飞听见`。共 **1 条**规则。
 
-官网精确主机全部路径随组，包括同机听见、企业办公、商城及可能存在的账号、音频上传或其他产品服务路径，非移动 App 专属主机。另域写作、会议、翻译、同传、译制、政策、账号和脚本资源保持原路由；`www.iflytranslate.com` 仍走 Final，`hm.baidu.com` 仍由 Privacy 拒绝。未登录、录音、上传、转写、翻译、购买、下载或实测原生流量，不保证产品能力解锁。 规则按主机匹配，不按 URL 路径或进程匹配；跨主机请求独立匹配，可能使用不同出口。[官方依据与范围](../research/IFlyRec-routing.md)。
+官网精确主机全部路径随组，包括同机听见、企业办公、商城及可能存在的账号、音频上传或其他产品服务路径，非移动 App 专属主机。裸域 `iflyrec.com` 初始请求保持原路由，www 落地进入新组；另域实际工作台 `huiji.iflyrec.com`、企业后台 `pro.iflyrec.com`、写作、会议、翻译、同传、译制、政策、账号和脚本资源独立匹配。`www.iflytranslate.com` 仍走 Final，`hm.baidu.com` 与 `bat.bing.com` 仍由 Privacy 拒绝。未登录、录音、上传、转写、翻译、购买、下载或实测原生流量，不保证产品能力解锁。 规则按主机匹配，不按 URL 路径或进程匹配；跨主机请求独立匹配，可能使用不同出口。[官方依据与范围](../research/IFlyRec-routing.md)。
 
 单个文件不包含完整分流方案中的前置保护和补充规则；组合使用时参考[有序规则](../config/rules.yaml)与[高级说明](../docs/advanced.md)。
 

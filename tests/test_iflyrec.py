@@ -14,5 +14,7 @@ class IFlyRecContract(contract.PublicAppContract):
         "tongchuan.iflyrec.com", "yizhi.iflyrec.com", "m.iflyrec.com",
         "account.xunfei.cn", "static.iflyrec.com", "hm.baidu.com",
         "logconf.iflytek.com",
+        "huiji.iflyrec.com", "pro.iflyrec.com", "iflyrec.com",
+        "bat.bing.com",
     )
     gate = staticmethod(validate_iflyrec)
