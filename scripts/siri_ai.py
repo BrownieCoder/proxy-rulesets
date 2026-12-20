@@ -115,7 +115,9 @@ class DomainRules:
                 or any(keyword in domain for keyword in self.keywords))
 
 
-@lru_cache(maxsize=128)
+# Legacy App checks and Siri routing repeatedly scan the complete provider set.
+# Fit that working set without retaining unbounded historical payloads.
+@lru_cache(maxsize=256)
 def _domain_rules(text: str) -> DomainRules:
     return DomainRules(_payload_entries(text))
 

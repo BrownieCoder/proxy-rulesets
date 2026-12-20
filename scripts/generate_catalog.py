@@ -65,7 +65,9 @@ def read_rules(text: str) -> list[str]:
     return list(_read_rules(text))
 
 
-@lru_cache(maxsize=128)
+# Keep a complete provider scan warm as the catalog grows; the cache remains
+# bounded and keyed by exact text so edited candidate payloads are revalidated.
+@lru_cache(maxsize=256)
 def _read_rules(text: str) -> tuple[str, ...]:
     # Validate exact contents, including edits in temporary candidate trees.
     validate_yaml_characters(text)
