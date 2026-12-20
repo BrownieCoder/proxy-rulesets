@@ -23,7 +23,9 @@ def _normalize(rule: str) -> str:
     return kind + sep + operand.replace("\u0130", "i").lower() if kind in _DOMAIN else rule
 
 
-@lru_cache(maxsize=128)
+# Each App scans the provider set. Keep it resident between Apps, while bounding
+# retention of different snapshot and test-fixture contents.
+@lru_cache(maxsize=256)
 def _provider_domain_rules(text: str) -> DomainRules:
     return DomainRules([_normalize(rule) for rule in read_rules(text)])
 
