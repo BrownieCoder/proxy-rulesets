@@ -582,5 +582,9 @@
   "IFlyRec": {
     "path": "ruleset/IFlyRec.yaml",
     "behavior": "classical"
+  },
+  "Meipian": {
+    "path": "ruleset/Meipian.yaml",
+    "behavior": "classical"
   }
 }

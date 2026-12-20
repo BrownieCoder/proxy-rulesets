@@ -6375,6 +6375,23 @@ def validate_iflyrec(root: Path = ROOT) -> None:
     )
 
 
+def validate_meipian(root: Path = ROOT) -> None:
+    from public_app import validate_public_app
+
+    parse_policy_groups(root)
+    validate_public_app(
+        root, provider="Meipian", target="📝 美篇",
+        host="www.meipian.cn",
+        controls=(
+            "www.jianpian.cn", "ss2.meipian.me", "www.meipian8.cn",
+            "weibo.com", "ss-system-mpvolc.ivwen.com", "player.youku.com",
+            "beian.miit.gov.cn", "www.12377.cn", "meipian.cn",
+            "ss-mpvolc.meipian.me", "www.umeng.com", "www.csjplatform.com",
+            "yunxin.163.com", "reg.163.com",
+        ),
+    )
+
+
 def validate_tree(root: Path = ROOT) -> int:
     sources = json.loads((root / "sources.json").read_text(encoding="utf-8"))
     local_sources = json.loads((root / "local-rulesets.json").read_text(encoding="utf-8"))
@@ -6558,6 +6575,7 @@ def validate_tree(root: Path = ROOT) -> int:
     validate_jianying(root)
     validate_beautycam(root)
     validate_iflyrec(root)
+    validate_meipian(root)
     validate_policy_group_runtime_fields(root)
     from generate_catalog import generate
     generate(root)

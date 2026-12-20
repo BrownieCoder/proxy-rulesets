@@ -680,3 +680,7 @@ rule-providers:
     type: file
     behavior: classical
     path: ./ruleset/IFlyRec.yaml
+  Meipian:
+    type: file
+    behavior: classical
+    path: ./ruleset/Meipian.yaml

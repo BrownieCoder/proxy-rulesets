@@ -1020,3 +1020,9 @@ rule-providers:
     url: https://raw.githubusercontent.com/BrownieCoder/proxy-rulesets/main/ruleset/IFlyRec.yaml
     interval: 86400
     path: ./ruleset-cache/IFlyRec.yaml
+  Meipian:
+    type: http
+    behavior: classical
+    url: https://raw.githubusercontent.com/BrownieCoder/proxy-rulesets/main/ruleset/Meipian.yaml
+    interval: 86400
+    path: ./ruleset-cache/Meipian.yaml
