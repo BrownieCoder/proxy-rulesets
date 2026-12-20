@@ -6357,6 +6357,24 @@ def validate_beautycam(root: Path = ROOT) -> None:
     )
 
 
+def validate_iflyrec(root: Path = ROOT) -> None:
+    from public_app import validate_public_app
+
+    parse_policy_groups(root)
+    validate_public_app(
+        root, provider="IFlyRec", target="🎙️ 讯飞听见",
+        host="www.iflyrec.com",
+        controls=(
+            "huixie.iflyrec.com", "meeting.iflyrec.com", "www.iflytranslate.com",
+            "tongchuan.iflyrec.com", "yizhi.iflyrec.com", "m.iflyrec.com",
+            "account.xunfei.cn", "static.iflyrec.com", "hm.baidu.com",
+            "logconf.iflytek.com",
+            "huiji.iflyrec.com", "pro.iflyrec.com", "iflyrec.com",
+            "bat.bing.com",
+        ),
+    )
+
+
 def validate_tree(root: Path = ROOT) -> int:
     sources = json.loads((root / "sources.json").read_text(encoding="utf-8"))
     local_sources = json.loads((root / "local-rulesets.json").read_text(encoding="utf-8"))
@@ -6539,6 +6557,7 @@ def validate_tree(root: Path = ROOT) -> int:
     validate_xuexi_qiangguo(root)
     validate_jianying(root)
     validate_beautycam(root)
+    validate_iflyrec(root)
     validate_policy_group_runtime_fields(root)
     from generate_catalog import generate
     generate(root)

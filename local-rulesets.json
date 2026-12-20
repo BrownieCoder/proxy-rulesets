@@ -578,5 +578,9 @@
   "BeautyCam": {
     "path": "ruleset/BeautyCam.yaml",
     "behavior": "classical"
+  },
+  "IFlyRec": {
+    "path": "ruleset/IFlyRec.yaml",
+    "behavior": "classical"
   }
 }

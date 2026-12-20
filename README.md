@@ -204,6 +204,7 @@
 | [扫描全能王 / CamScanner](services/camscanner.md) | 仅 www.camscanner.com：扫描全能王全球官网及同主机页面，不代表完整 App 流量。 | [获取地址](services/camscanner.md#规则地址) · [查看规则](ruleset/CamScanner.yaml) |
 | [石墨文档 / Shimo Docs](services/shimo.md) | 仅 shimo.im：石墨官网及同主机页面（包括 /docs/ 与旧 /doc/ 文档路径），不代表完整 App 流量。 | [获取地址](services/shimo.md#规则地址) · [查看规则](ruleset/Shimo.yaml) |
 | [有道云笔记 / Youdao Note](services/youdao-note.md) | 仅 note.youdao.com：有道云笔记官网及同主机内容入口，不代表完整 App 流量。 | [获取地址](services/youdao-note.md#规则地址) · [查看规则](ruleset/YoudaoNote.yaml) |
+| [讯飞听见 / iFlyRec](services/iflyrec.md) | 仅 www.iflyrec.com：讯飞听见商店所列官网与同主机智慧办公平台入口，不代表完整 App 流量。 | [获取地址](services/iflyrec.md#规则地址) · [查看规则](ruleset/IFlyRec.yaml) |
 
 ### 工具
 

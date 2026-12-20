@@ -676,3 +676,7 @@ rule-providers:
     type: file
     behavior: classical
     path: ./ruleset/BeautyCam.yaml
+  IFlyRec:
+    type: file
+    behavior: classical
+    path: ./ruleset/IFlyRec.yaml
