@@ -19,7 +19,7 @@ https://raw.githubusercontent.com/BrownieCoder/proxy-rulesets/main/ruleset/Jiany
 
 推荐：**公开入口：默认直连，可选代理**。现有规则目标：`🎬 剪映`。共 **1 条**规则。
 
-仅中国官网精确主机全部路径随组，包括同主机移动、桌面、创作、AI 与插件等入口及可能存在的账号或编辑服务。另域政策、素材、相关产品和海外 CapCut 保持原路由；`p16-seeyou-sg.ibyteimg.com` 与 `www.capcut.com` 仍走 TikTok 组。未登录、上传、编辑、生成、云同步、购买、下载或实测原生流量，不保证会员或地域功能可用。 规则按主机匹配，不按 URL 路径或进程匹配；跨主机请求独立匹配，可能使用不同出口。[官方依据与范围](../research/Jianying-routing.md)。
+仅中国官网精确主机全部路径随组，包括同主机移动、桌面、创作、AI 与插件等入口及可能存在的账号或编辑服务。另域政策初始入口 `lv.ulikecam.com`、其 `lf9-cdn-tos.draftstatic.com` 落地正文及关联政策、许可链接均独立匹配；`sf1-cdn-tos.douyinstatic.com` 仍走抖音组。开放平台、素材、相关产品和海外 CapCut 保持原路由；`p16-seeyou-sg.ibyteimg.com` 与 `www.capcut.com` 仍走 TikTok 组。未登录、上传、编辑、生成、云同步、购买、下载或实测原生流量，不保证会员或地域功能可用。 规则按主机匹配，不按 URL 路径或进程匹配；跨主机请求独立匹配，可能使用不同出口。[官方依据与范围](../research/Jianying-routing.md)。
 
 单个文件不包含完整分流方案中的前置保护和补充规则；组合使用时参考[有序规则](../config/rules.yaml)与[高级说明](../docs/advanced.md)。
 
