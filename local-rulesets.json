@@ -570,5 +570,9 @@
   "XuexiQiangguo": {
     "path": "ruleset/XuexiQiangguo.yaml",
     "behavior": "classical"
+  },
+  "Jianying": {
+    "path": "ruleset/Jianying.yaml",
+    "behavior": "classical"
   }
 }
