@@ -574,5 +574,9 @@
   "Jianying": {
     "path": "ruleset/Jianying.yaml",
     "behavior": "classical"
+  },
+  "BeautyCam": {
+    "path": "ruleset/BeautyCam.yaml",
+    "behavior": "classical"
   }
 }

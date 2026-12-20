@@ -6340,6 +6340,23 @@ def validate_jianying(root: Path = ROOT) -> None:
     )
 
 
+def validate_beautycam(root: Path = ROOT) -> None:
+    from public_app import validate_public_app
+
+    parse_policy_groups(root)
+    validate_public_app(
+        root, provider="BeautyCam", target="📷 美颜相机",
+        host="www.meiyan.com",
+        controls=(
+            "meiyan.meipai.com", "pro.meitu.com", "www.meitu.com",
+            "xiuxiu.meitu.com", "wink.meitu.com", "kaipai.com",
+            "yunxiu.meitu.com", "pc.meitu.com", "hr.meitu.com",
+            "meiyan.com", "meiyan.meitu.com", "eve.meitu.com",
+            "mcp.meitu.com",
+        ),
+    )
+
+
 def validate_tree(root: Path = ROOT) -> int:
     sources = json.loads((root / "sources.json").read_text(encoding="utf-8"))
     local_sources = json.loads((root / "local-rulesets.json").read_text(encoding="utf-8"))
@@ -6521,6 +6538,7 @@ def validate_tree(root: Path = ROOT) -> int:
     validate_xiaoyuan_souti(root)
     validate_xuexi_qiangguo(root)
     validate_jianying(root)
+    validate_beautycam(root)
     validate_policy_group_runtime_fields(root)
     from generate_catalog import generate
     generate(root)
