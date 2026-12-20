@@ -570,5 +570,9 @@
   "XuexiQiangguo": {
     "path": "ruleset/XuexiQiangguo.yaml",
     "behavior": "classical"
+  },
+  "IFlyRec": {
+    "path": "ruleset/IFlyRec.yaml",
+    "behavior": "classical"
   }
 }

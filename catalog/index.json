@@ -2448,6 +2448,21 @@
       "ruleCount": 1
     },
     {
+      "id": "iflyrec",
+      "provider": "IFlyRec",
+      "name": "讯飞听见 / iFlyRec",
+      "category": "办公",
+      "description": "仅 www.iflyrec.com：讯飞听见商店所列官网与同主机智慧办公平台入口，不代表完整 App 流量。",
+      "policyLabel": "公开入口：默认直连，可选代理",
+      "warning": "官网精确主机全部路径随组，包括同机听见、企业办公、商城及可能存在的账号、音频上传或其他产品服务路径，非移动 App 专属主机。另域写作、会议、翻译、同传、译制、政策、账号和脚本资源保持原路由；`www.iflytranslate.com` 仍走 Final，`hm.baidu.com` 仍由 Privacy 拒绝。未登录、录音、上传、转写、翻译、购买、下载或实测原生流量，不保证产品能力解锁。 规则按主机匹配，不按 URL 路径或进程匹配；跨主机请求独立匹配，可能使用不同出口。[官方依据与范围](../research/IFlyRec-routing.md)。",
+      "path": "ruleset/IFlyRec.yaml",
+      "policy": "🎙️ 讯飞听见",
+      "rawUrl": "https://raw.githubusercontent.com/BrownieCoder/proxy-rulesets/main/ruleset/IFlyRec.yaml",
+      "sourceUrl": "https://github.com/BrownieCoder/proxy-rulesets/blob/main/ruleset/IFlyRec.yaml",
+      "page": "services/iflyrec.md",
+      "ruleCount": 1
+    },
+    {
       "id": "privacy",
       "provider": "Privacy",
       "name": "隐私拦截",
