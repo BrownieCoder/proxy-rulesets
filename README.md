@@ -205,6 +205,7 @@
 | [扫描全能王 / CamScanner](services/camscanner.md) | 仅 www.camscanner.com：扫描全能王全球官网及同主机页面，不代表完整 App 流量。 | [获取地址](services/camscanner.md#规则地址) · [查看规则](ruleset/CamScanner.yaml) |
 | [石墨文档 / Shimo Docs](services/shimo.md) | 仅 shimo.im：石墨官网及同主机页面（包括 /docs/ 与旧 /doc/ 文档路径），不代表完整 App 流量。 | [获取地址](services/shimo.md#规则地址) · [查看规则](ruleset/Shimo.yaml) |
 | [有道云笔记 / Youdao Note](services/youdao-note.md) | 仅 note.youdao.com：有道云笔记官网及同主机内容入口，不代表完整 App 流量。 | [获取地址](services/youdao-note.md#规则地址) · [查看规则](ruleset/YoudaoNote.yaml) |
+| [讯飞听见 / iFlyRec](services/iflyrec.md) | 仅 www.iflyrec.com：讯飞听见商店所列官网与同主机智慧办公平台入口，不代表完整 App 流量。 | [获取地址](services/iflyrec.md#规则地址) · [查看规则](ruleset/IFlyRec.yaml) |
 
 ### 工具
 
@@ -224,6 +225,8 @@
 | [UC 浏览器 / UC Browser](services/uc-browser.md) | 仅 www.uc.cn：UC 浏览器官网及同主机的产品介绍，不代表完整 App 流量。 | [获取地址](services/uc-browser.md#规则地址) · [查看规则](ruleset/UCBrowser.yaml) |
 | [百度输入法 / Baidu IME](services/baidu-ime.md) | 仅 srf.baidu.com：百度输入法官网及同主机的公开产品、协议入口，不代表完整 App 流量。 | [获取地址](services/baidu-ime.md#规则地址) · [查看规则](ruleset/BaiduIME.yaml) |
 | [百度翻译 / Baidu Translate](services/baidu-translate.md) | 仅 fanyi.baidu.com：百度翻译官网及同主机 App 介绍与服务页面，不代表完整 App 流量。 | [获取地址](services/baidu-translate.md#规则地址) · [查看规则](ruleset/BaiduTranslate.yaml) |
+| [剪映 / Jianying](services/jianying.md) | 仅 www.capcut.cn：中国剪映官网及同主机移动、电脑和创作产品入口，不代表完整 App 流量。 | [获取地址](services/jianying.md#规则地址) · [查看规则](ruleset/Jianying.yaml) |
+| [美颜相机 / BeautyCam](services/beautycam.md) | 仅 www.meiyan.com：美颜相机品牌官网及同主机入口，不代表完整 App 流量。 | [获取地址](services/beautycam.md#规则地址) · [查看规则](ruleset/BeautyCam.yaml) |
 
 ### 教育
 

@@ -571,6 +571,18 @@
     "path": "ruleset/XuexiQiangguo.yaml",
     "behavior": "classical"
   },
+  "Jianying": {
+    "path": "ruleset/Jianying.yaml",
+    "behavior": "classical"
+  },
+  "BeautyCam": {
+    "path": "ruleset/BeautyCam.yaml",
+    "behavior": "classical"
+  },
+  "IFlyRec": {
+    "path": "ruleset/IFlyRec.yaml",
+    "behavior": "classical"
+  },
   "Meipian": {
     "path": "ruleset/Meipian.yaml",
     "behavior": "classical"

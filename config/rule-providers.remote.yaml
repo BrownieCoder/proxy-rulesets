@@ -1002,6 +1002,24 @@ rule-providers:
     url: https://raw.githubusercontent.com/BrownieCoder/proxy-rulesets/main/ruleset/XuexiQiangguo.yaml
     interval: 86400
     path: ./ruleset-cache/XuexiQiangguo.yaml
+  Jianying:
+    type: http
+    behavior: classical
+    url: https://raw.githubusercontent.com/BrownieCoder/proxy-rulesets/main/ruleset/Jianying.yaml
+    interval: 86400
+    path: ./ruleset-cache/Jianying.yaml
+  BeautyCam:
+    type: http
+    behavior: classical
+    url: https://raw.githubusercontent.com/BrownieCoder/proxy-rulesets/main/ruleset/BeautyCam.yaml
+    interval: 86400
+    path: ./ruleset-cache/BeautyCam.yaml
+  IFlyRec:
+    type: http
+    behavior: classical
+    url: https://raw.githubusercontent.com/BrownieCoder/proxy-rulesets/main/ruleset/IFlyRec.yaml
+    interval: 86400
+    path: ./ruleset-cache/IFlyRec.yaml
   Meipian:
     type: http
     behavior: classical

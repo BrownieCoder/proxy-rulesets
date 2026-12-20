@@ -815,6 +815,21 @@
       "rulesSha256": "8d6d5ff262160da9c27f1903eca4ae99f1c24e263fea36fcbecb87d1e0b44504",
       "ruleCount": 1
     },
+    "ruleset/Jianying.yaml": {
+      "sha256": "6c145424a267702123d2ad127be97ee6633a8ff87f0f0f6316b35fd3a76d7911",
+      "rulesSha256": "6c87d0496a63b7ca7bda479f0cdf768399312cce3297d49ca8f7ff392cb8f312",
+      "ruleCount": 1
+    },
+    "ruleset/BeautyCam.yaml": {
+      "sha256": "56bcc62101dbbef73ccdbc569e021610cbdb707cdf261f5cccdd503f0bf6ffd4",
+      "rulesSha256": "0c46256989ca461a5c2ef24100567130e69dd9760fe8dd46130d882268d823c9",
+      "ruleCount": 1
+    },
+    "ruleset/IFlyRec.yaml": {
+      "sha256": "1102648b618698ce9a6b0fec90978bf8c9bd5e31965be124f45ce020018ff80e",
+      "rulesSha256": "3ffd36985653059d7cd50ee4a09c8d6c88d94321a3675d49ad8ef2af038eeaea",
+      "ruleCount": 1
+    },
     "ruleset/Meipian.yaml": {
       "sha256": "bdc62cc98cf09fb5ee91eb84e06cf6c243675a6b3ae33e14541a160aac17625e",
       "rulesSha256": "826c882b3cc6caecb13a8df1a4359a01dfe16fd274a4129cbccbd9ee1bc10548",
@@ -841,10 +856,10 @@
       "ruleCount": 142
     }
   },
-  "readmeCatalogSha256": "67e7ffede8a3b97c621fe642075064aa7b1bdd7e00acb6ab6cc568fac484da57",
+  "readmeCatalogSha256": "93d50b30331ea25f90d329d7499996b07132e07640c68a8269f114e5e468b841",
   "artifacts": {
-    "config/rule-providers.local.yaml": "55d68aa97c4f9b6eaca312f928128e6694daac1e04557163ea4b8c68de301942",
-    "config/rule-providers.remote.yaml": "7b4b233dcd9413f4fb5f891167eb883974eacfba60ee7ebddf7b81e7e9298c4c",
+    "config/rule-providers.local.yaml": "b15a4bc7751b4e65694ace828bc085e8034cfa9b8d68a7164c2e142b827b066d",
+    "config/rule-providers.remote.yaml": "bf3373ee8393abd993149c26e2b6983ce965c336edaeef22ade6b85eae4c9abb",
     "services/siri-ai.md": "ce89c6c56fc80f0be2fbc42f4958f4350878118d2bd776178472411296e03f51",
     "services/openai.md": "8fdd689c9dd39faa2b2c666c2323c81ab711a8186b4441417d8a424f3e52f59f",
     "services/claude.md": "a09a8ef15d9028416b219c549bce86557eed0eaa2edf1d4e8679766306a46867",
@@ -1008,11 +1023,14 @@
     "services/jiakaobaodian.md": "6d8686bfccffda242261312d657fb892021138ae3aaa9841783c4a2ad66f7304",
     "services/xiaoyuan-souti.md": "9ea8c63f934a3f4473de6d451812c9f8b81cc1cb51e06df239a410f7727fe833",
     "services/xuexi-qiangguo.md": "8115eb2fcbf7f3807d0008b931b953010fa5c66e4b02f607d04f893b98119a16",
+    "services/jianying.md": "86ef26e660e386061eca0eb7afd81991d0aaf9f5f7d98d7759bf0006d199981d",
+    "services/beautycam.md": "050d0de4540ccd321c68cec80b1cb36d3ee72d5c624c54ade20592dc90f3e99a",
+    "services/iflyrec.md": "271b85bd30d73c2780984f30378790db1c8518d5159196c1002afc1742381187",
     "services/meipian.md": "d098277578bff37b2ee66f4a9b66b8cd0520ca84e8ef5849d9900abdc1d91dbe",
     "services/privacy.md": "677ec7910c10d5cb900992d78ba004f672d8f9479589da491ac8f8c7ad266d39",
     "services/hijacking.md": "294b35a9c87f5cc35f823b0e27f7a9d6b630ce89de2dd700c87f06fdc94a2c6b",
     "services/china-max.md": "6643add76f147982fc7eeb99de07c76ed94db354f765715c02ad8f8e099ecf9d",
     "services/lan.md": "d1f6618a4aff08dcbe661249968b8cc0468049a6dd378868570632dbcbb73653",
-    "catalog/index.json": "653a58280802a48b6b25f96ef2a57e2c55641434a76ea3a0fd8dead8faa54ea0"
+    "catalog/index.json": "3272da44a9b028e01c0c41311f1d8b57648a3faa692a3875c4129cefb86379a3"
   }
 }

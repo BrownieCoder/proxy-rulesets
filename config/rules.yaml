@@ -285,6 +285,12 @@ rules:
   - RULE-SET,XiaoyuanSouti,📚 小猿搜题
   # 学习强国：只纳入已核实的精确公开主机；安全与游戏优先。
   - RULE-SET,XuexiQiangguo,📖 学习强国
+  # 剪映：只纳入已核实的精确公开主机；安全与游戏优先。
+  - RULE-SET,Jianying,🎬 剪映
+  # 美颜相机：只纳入已核实的精确公开主机；安全与游戏优先。
+  - RULE-SET,BeautyCam,📷 美颜相机
+  # 讯飞听见：只纳入已核实的精确公开主机；安全与游戏优先。
+  - RULE-SET,IFlyRec,🎙️ 讯飞听见
   # 美篇：只纳入已核实的精确公开主机；安全与游戏优先。
   - RULE-SET,Meipian,📝 美篇
   # 精确 Siri/PCC/AI 扩展主机必须先于通用 Apple；复用已有 AI 策略。
