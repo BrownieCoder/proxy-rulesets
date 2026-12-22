@@ -6392,6 +6392,22 @@ def validate_meipian(root: Path = ROOT) -> None:
     )
 
 
+def validate_yiche(root: Path = ROOT) -> None:
+    from public_app import validate_public_app
+
+    parse_policy_groups(root)
+    validate_public_app(
+        root, provider="Yiche", target="🚗 易车",
+        host="www.yiche.com",
+        controls=(
+            "yiche.com", "app.yiche.com", "m.yiche.com", "i.yiche.com", "car.yiche.com",
+            "v.yiche.com", "news.yiche.com", "baa.yiche.com", "www.bitauto.com",
+            "i.m.yiche.com", "h5mp.yiche.com", "image.bitautoimg.com", "static1.bitautoimg.com",
+            "www.autohome.com.cn", "www.dongchedi.com",
+        ),
+    )
+
+
 def validate_tree(root: Path = ROOT) -> int:
     sources = json.loads((root / "sources.json").read_text(encoding="utf-8"))
     local_sources = json.loads((root / "local-rulesets.json").read_text(encoding="utf-8"))
@@ -6576,6 +6592,7 @@ def validate_tree(root: Path = ROOT) -> int:
     validate_beautycam(root)
     validate_iflyrec(root)
     validate_meipian(root)
+    validate_yiche(root)
     validate_policy_group_runtime_fields(root)
     from generate_catalog import generate
     generate(root)
