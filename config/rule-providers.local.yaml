@@ -688,3 +688,7 @@ rule-providers:
     type: file
     behavior: classical
     path: ./ruleset/Qichacha.yaml
+  Yuanfudao:
+    type: file
+    behavior: classical
+    path: ./ruleset/Yuanfudao.yaml

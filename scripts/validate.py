@@ -6410,6 +6410,21 @@ def validate_qichacha(root: Path = ROOT) -> None:
     )
 
 
+def validate_yuanfudao(root: Path = ROOT) -> None:
+    from public_app import validate_public_app
+
+    parse_policy_groups(root)
+    validate_public_app(
+        root, provider="Yuanfudao", target="📚 猿辅导",
+        host="www.yuanfudao.com",
+        controls=(
+            "m.yuanfudao.com", "www.yuanfudaosuyang.com", "www.yuansouti.com", "banmaaike.com",
+            "xiaoyuankousuan.com", "yfdpc.fbcontent.cn", "mkta.fbcontent.cn", "yuanfudao.com",
+            "www.ybccode.com", "www.haitunzixi.com", "apphub.fbcontent.cn", "itunes.apple.com",
+        ),
+    )
+
+
 def validate_tree(root: Path = ROOT) -> int:
     sources = json.loads((root / "sources.json").read_text(encoding="utf-8"))
     local_sources = json.loads((root / "local-rulesets.json").read_text(encoding="utf-8"))
@@ -6595,6 +6610,7 @@ def validate_tree(root: Path = ROOT) -> int:
     validate_iflyrec(root)
     validate_meipian(root)
     validate_qichacha(root)
+    validate_yuanfudao(root)
     validate_policy_group_runtime_fields(root)
     from generate_catalog import generate
     generate(root)
