@@ -6392,6 +6392,39 @@ def validate_meipian(root: Path = ROOT) -> None:
     )
 
 
+def validate_qichacha(root: Path = ROOT) -> None:
+    from public_app import validate_public_app
+
+    parse_policy_groups(root)
+    validate_public_app(
+        root, provider="Qichacha", target="🏢 企查查",
+        host="www.qcc.com",
+        controls=(
+            "qcc.com", "apph5.qcc.com", "qcc-static.qcc.com", "news.qcc.com", "top.qcc.com",
+            "m.qcc.com", "pro.qcc.com", "openapi.qcc.com", "aml.qcc.com", "www.qcckyc.com",
+            "www.qcclegal.com", "help.qcc.com", "www.biaozhaozhao.com", "co-image.qichacha.com",
+            "eciapp-img.qichacha.com", "beian.miit.gov.cn", "aiqicha.baidu.com",
+            "www.tianyancha.com",
+            "b.qcc.com", "up.qcc.com", "agent.qcc.com",
+        ),
+    )
+
+
+def validate_yuanfudao(root: Path = ROOT) -> None:
+    from public_app import validate_public_app
+
+    parse_policy_groups(root)
+    validate_public_app(
+        root, provider="Yuanfudao", target="📚 猿辅导",
+        host="www.yuanfudao.com",
+        controls=(
+            "m.yuanfudao.com", "www.yuanfudaosuyang.com", "www.yuansouti.com", "banmaaike.com",
+            "xiaoyuankousuan.com", "yfdpc.fbcontent.cn", "mkta.fbcontent.cn", "yuanfudao.com",
+            "www.ybccode.com", "www.haitunzixi.com", "apphub.fbcontent.cn", "itunes.apple.com",
+        ),
+    )
+
+
 def validate_yiche(root: Path = ROOT) -> None:
     from public_app import validate_public_app
 
@@ -6594,6 +6627,8 @@ def validate_tree(root: Path = ROOT) -> int:
     validate_beautycam(root)
     validate_iflyrec(root)
     validate_meipian(root)
+    validate_qichacha(root)
+    validate_yuanfudao(root)
     validate_yiche(root)
     validate_policy_group_runtime_fields(root)
     from generate_catalog import generate

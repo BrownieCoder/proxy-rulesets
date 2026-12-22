@@ -2508,6 +2508,36 @@
       "ruleCount": 1
     },
     {
+      "id": "qichacha",
+      "provider": "Qichacha",
+      "name": "企查查 / Qichacha",
+      "category": "工具",
+      "description": "仅 www.qcc.com：企查查官网及同主机公开企业信息、产品和政策入口，不代表完整 App 流量。",
+      "policyLabel": "公开入口：默认直连，可选代理",
+      "warning": "官网精确主机全部路径随组，包括同主机企业及人员信息、产品介绍、公开协议及可能存在的搜索、账号、会员与交易入口；不区分具体功能。裸域 `qcc.com` 初始请求保持原路由，跳转落地 www 后进入新组；另域 App 隐私与会员协议、移动版、企业风控、开放接口、企业产品中心、资质资源、智能体数据平台、静态素材及关联服务独立匹配，`www.qcclegal.com` 仍走 Final，`aiqicha.baidu.com` 仍走爱企查。未登录、查询具体企业或人员详情、访问资质文件、调用 MCP/CLI、导出报告、购买、下载或实测原生流量，不保证数据、会员或接口可用。 规则按主机匹配，不按 URL 路径或进程匹配；跨主机请求独立匹配，可能使用不同出口。[官方依据与范围](../research/Qichacha-routing.md)。",
+      "path": "ruleset/Qichacha.yaml",
+      "policy": "🏢 企查查",
+      "rawUrl": "https://raw.githubusercontent.com/BrownieCoder/proxy-rulesets/main/ruleset/Qichacha.yaml",
+      "sourceUrl": "https://github.com/BrownieCoder/proxy-rulesets/blob/main/ruleset/Qichacha.yaml",
+      "page": "services/qichacha.md",
+      "ruleCount": 1
+    },
+    {
+      "id": "yuanfudao",
+      "provider": "Yuanfudao",
+      "name": "猿辅导 / Yuanfudao",
+      "category": "教育",
+      "description": "仅 www.yuanfudao.com：猿辅导官网及同主机在线教育和集团产品介绍入口，不代表完整 App 流量。",
+      "policyLabel": "公开入口：默认直连，可选代理",
+      "warning": "官网精确主机全部路径随组，包括集团多产品、同主机客户端下载介绍及可能存在的账号、课程等路径，非主 App 专属主机。裸域 `yuanfudao.com` 初始请求保持原路由，跳转落地 www 后进入新组；另域商店隐私、素养课、斑马、小猿口算、猿编程、海豚 AI 学、另域安装包与素材独立匹配，`itunes.apple.com` 仍走 Apple，`www.yuansouti.com` 仍走小猿搜题组，`www.yuanfudaosuyang.com` 仍走 Final。未登录、上课、报名、付款、下载或实测原生流量。 规则按主机匹配，不按 URL 路径或进程匹配；跨主机请求独立匹配，可能使用不同出口。[官方依据与范围](../research/Yuanfudao-routing.md)。",
+      "path": "ruleset/Yuanfudao.yaml",
+      "policy": "📚 猿辅导",
+      "rawUrl": "https://raw.githubusercontent.com/BrownieCoder/proxy-rulesets/main/ruleset/Yuanfudao.yaml",
+      "sourceUrl": "https://github.com/BrownieCoder/proxy-rulesets/blob/main/ruleset/Yuanfudao.yaml",
+      "page": "services/yuanfudao.md",
+      "ruleCount": 1
+    },
+    {
       "id": "yiche",
       "provider": "Yiche",
       "name": "易车 / Yiche",
