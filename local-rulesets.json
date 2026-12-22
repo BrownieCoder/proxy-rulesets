@@ -586,5 +586,9 @@
   "Meipian": {
     "path": "ruleset/Meipian.yaml",
     "behavior": "classical"
+  },
+  "Qichacha": {
+    "path": "ruleset/Qichacha.yaml",
+    "behavior": "classical"
   }
 }
