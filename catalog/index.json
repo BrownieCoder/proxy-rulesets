@@ -2508,6 +2508,21 @@
       "ruleCount": 1
     },
     {
+      "id": "china-eastern",
+      "provider": "ChinaEastern",
+      "name": "中国东方航空 / China Eastern Airlines",
+      "category": "出行",
+      "description": "仅 www.ceair.com：中国东方航空官方商店开发者网站及同主机公开入口，不代表完整 App 流量。",
+      "policyLabel": "公开入口：默认直连，可选代理",
+      "warning": "官方精确主机全部路径随组，包括可能存在的语言、币种、账户或航空业务入口；本次匿名官网仅返回保护页面，未确认业务主页可用。裸域 `ceair.com` 初始请求保持原路由，www 落地进入新组；另域隐私、Cookie、全球站、手机站、东方万里行会员、共享 CDN 和保护脚本主机独立匹配。未执行或绕过保护脚本，未登录、查航班、订票、值机、支付、下载或实测原生流量，不保证航司业务或地区功能可用。 规则按主机匹配，不按 URL 路径或进程匹配；跨主机请求独立匹配，可能使用不同出口。[官方依据与范围](../research/ChinaEastern-routing.md)。",
+      "path": "ruleset/ChinaEastern.yaml",
+      "policy": "✈️ 中国东方航空",
+      "rawUrl": "https://raw.githubusercontent.com/BrownieCoder/proxy-rulesets/main/ruleset/ChinaEastern.yaml",
+      "sourceUrl": "https://github.com/BrownieCoder/proxy-rulesets/blob/main/ruleset/ChinaEastern.yaml",
+      "page": "services/china-eastern.md",
+      "ruleCount": 1
+    },
+    {
       "id": "privacy",
       "provider": "Privacy",
       "name": "隐私拦截",

@@ -6392,6 +6392,21 @@ def validate_meipian(root: Path = ROOT) -> None:
     )
 
 
+def validate_china_eastern(root: Path = ROOT) -> None:
+    from public_app import validate_public_app
+
+    parse_policy_groups(root)
+    validate_public_app(
+        root, provider="ChinaEastern", target="✈️ 中国东方航空",
+        host="www.ceair.com",
+        controls=(
+            "ceair.com", "ecactivity.ceair.com", "global.ceair.com", "activity.ceair.com",
+            "m.ceair.com", "easternmiles.ceair.com", "g.alicdn.com", "o.alicdn.com",
+            "blocksrc.haplat.net",
+        ),
+    )
+
+
 def validate_tree(root: Path = ROOT) -> int:
     sources = json.loads((root / "sources.json").read_text(encoding="utf-8"))
     local_sources = json.loads((root / "local-rulesets.json").read_text(encoding="utf-8"))
@@ -6576,6 +6591,7 @@ def validate_tree(root: Path = ROOT) -> int:
     validate_beautycam(root)
     validate_iflyrec(root)
     validate_meipian(root)
+    validate_china_eastern(root)
     validate_policy_group_runtime_fields(root)
     from generate_catalog import generate
     generate(root)
