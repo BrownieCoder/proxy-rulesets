@@ -178,6 +178,7 @@
 | [前程无忧 / 51job](services/51job.md) | 仅 www.51job.com：前程无忧公开招聘门户的官网主机，不代表完整 App 流量。 | [获取地址](services/51job.md#规则地址) · [查看规则](ruleset/Job51.yaml) |
 | [58同城 / 58 Tongcheng](services/58-tongcheng.md) | 仅 www.58.com：58同城官网初始请求和同主机城市目录，不代表完整 App 流量。 | [获取地址](services/58-tongcheng.md#规则地址) · [查看规则](ruleset/Tongcheng58.yaml) |
 | [人民日报 / People's Daily](services/people-daily.md) | 仅 www.peopleapp.com：人民日报公开门户和同主机新闻、报刊等入口，不代表完整 App 流量。 | [获取地址](services/people-daily.md#规则地址) · [查看规则](ruleset/PeopleDaily.yaml) |
+| [易车 / Yiche](services/yiche.md) | 仅 www.yiche.com：易车官网及同主机汽车资讯和产品入口，不代表完整 App 流量。 | [获取地址](services/yiche.md#规则地址) · [查看规则](ruleset/Yiche.yaml) |
 
 ### 支付与其他
 
@@ -228,6 +229,7 @@
 | [百度翻译 / Baidu Translate](services/baidu-translate.md) | 仅 fanyi.baidu.com：百度翻译官网及同主机 App 介绍与服务页面，不代表完整 App 流量。 | [获取地址](services/baidu-translate.md#规则地址) · [查看规则](ruleset/BaiduTranslate.yaml) |
 | [剪映 / Jianying](services/jianying.md) | 仅 www.capcut.cn：中国剪映官网及同主机移动、电脑和创作产品入口，不代表完整 App 流量。 | [获取地址](services/jianying.md#规则地址) · [查看规则](ruleset/Jianying.yaml) |
 | [美颜相机 / BeautyCam](services/beautycam.md) | 仅 www.meiyan.com：美颜相机品牌官网及同主机入口，不代表完整 App 流量。 | [获取地址](services/beautycam.md#规则地址) · [查看规则](ruleset/BeautyCam.yaml) |
+| [企查查 / Qichacha](services/qichacha.md) | 仅 www.qcc.com：企查查官网及同主机公开企业信息、产品和政策入口，不代表完整 App 流量。 | [获取地址](services/qichacha.md#规则地址) · [查看规则](ruleset/Qichacha.yaml) |
 
 ### 教育
 
@@ -240,6 +242,7 @@
 | [驾考宝典 / Jiakaobaodian](services/jiakaobaodian.md) | 仅 www.jiakaobaodian.com：驾考宝典官网主机和同主机公开学习入口，不代表完整 App 流量。 | [获取地址](services/jiakaobaodian.md#规则地址) · [查看规则](ruleset/Jiakaobaodian.yaml) |
 | [小猿搜题 / Xiaoyuan Souti](services/xiaoyuan-souti.md) | 仅 www.yuansouti.com：小猿搜题官网及同主机公开介绍与历史协议入口，不代表完整 App 流量。 | [获取地址](services/xiaoyuan-souti.md#规则地址) · [查看规则](ruleset/XiaoyuanSouti.yaml) |
 | [学习强国 / Xuexi Qiangguo](services/xuexi-qiangguo.md) | 仅 www.xuexi.cn：学习强国官网及同主机内容入口，不代表完整 App 流量。 | [获取地址](services/xuexi-qiangguo.md#规则地址) · [查看规则](ruleset/XuexiQiangguo.yaml) |
+| [猿辅导 / Yuanfudao](services/yuanfudao.md) | 仅 www.yuanfudao.com：猿辅导官网及同主机在线教育和集团产品介绍入口，不代表完整 App 流量。 | [获取地址](services/yuanfudao.md#规则地址) · [查看规则](ruleset/Yuanfudao.yaml) |
 
 ### 安全与基础
 

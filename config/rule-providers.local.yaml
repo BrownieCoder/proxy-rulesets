@@ -684,6 +684,18 @@ rule-providers:
     type: file
     behavior: classical
     path: ./ruleset/Meipian.yaml
+  Qichacha:
+    type: file
+    behavior: classical
+    path: ./ruleset/Qichacha.yaml
+  Yuanfudao:
+    type: file
+    behavior: classical
+    path: ./ruleset/Yuanfudao.yaml
+  Yiche:
+    type: file
+    behavior: classical
+    path: ./ruleset/Yiche.yaml
   ChinaEastern:
     type: file
     behavior: classical
