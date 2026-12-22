@@ -15,5 +15,6 @@ class QichachaContract(contract.PublicAppContract):
         "www.qcclegal.com", "help.qcc.com", "www.biaozhaozhao.com", "co-image.qichacha.com",
         "eciapp-img.qichacha.com", "beian.miit.gov.cn", "aiqicha.baidu.com",
         "www.tianyancha.com",
+        "b.qcc.com", "up.qcc.com", "agent.qcc.com",
     )
     gate = staticmethod(validate_qichacha)
