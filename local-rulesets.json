@@ -598,5 +598,9 @@
   "Yiche": {
     "path": "ruleset/Yiche.yaml",
     "behavior": "classical"
+  },
+  "ChinaEastern": {
+    "path": "ruleset/ChinaEastern.yaml",
+    "behavior": "classical"
   }
 }

@@ -1044,3 +1044,9 @@ rule-providers:
     url: https://raw.githubusercontent.com/BrownieCoder/proxy-rulesets/main/ruleset/Yiche.yaml
     interval: 86400
     path: ./ruleset-cache/Yiche.yaml
+  ChinaEastern:
+    type: http
+    behavior: classical
+    url: https://raw.githubusercontent.com/BrownieCoder/proxy-rulesets/main/ruleset/ChinaEastern.yaml
+    interval: 86400
+    path: ./ruleset-cache/ChinaEastern.yaml
