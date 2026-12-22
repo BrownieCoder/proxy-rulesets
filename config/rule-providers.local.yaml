@@ -692,3 +692,7 @@ rule-providers:
     type: file
     behavior: classical
     path: ./ruleset/Yuanfudao.yaml
+  Yiche:
+    type: file
+    behavior: classical
+    path: ./ruleset/Yiche.yaml

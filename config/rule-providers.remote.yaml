@@ -1038,3 +1038,9 @@ rule-providers:
     url: https://raw.githubusercontent.com/BrownieCoder/proxy-rulesets/main/ruleset/Yuanfudao.yaml
     interval: 86400
     path: ./ruleset-cache/Yuanfudao.yaml
+  Yiche:
+    type: http
+    behavior: classical
+    url: https://raw.githubusercontent.com/BrownieCoder/proxy-rulesets/main/ruleset/Yiche.yaml
+    interval: 86400
+    path: ./ruleset-cache/Yiche.yaml
