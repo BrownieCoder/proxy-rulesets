@@ -587,6 +587,10 @@
     "path": "ruleset/Meipian.yaml",
     "behavior": "classical"
   },
+  "Qichacha": {
+    "path": "ruleset/Qichacha.yaml",
+    "behavior": "classical"
+  },
   "Yuanfudao": {
     "path": "ruleset/Yuanfudao.yaml",
     "behavior": "classical"

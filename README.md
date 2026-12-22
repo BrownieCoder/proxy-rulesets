@@ -227,6 +227,7 @@
 | [百度翻译 / Baidu Translate](services/baidu-translate.md) | 仅 fanyi.baidu.com：百度翻译官网及同主机 App 介绍与服务页面，不代表完整 App 流量。 | [获取地址](services/baidu-translate.md#规则地址) · [查看规则](ruleset/BaiduTranslate.yaml) |
 | [剪映 / Jianying](services/jianying.md) | 仅 www.capcut.cn：中国剪映官网及同主机移动、电脑和创作产品入口，不代表完整 App 流量。 | [获取地址](services/jianying.md#规则地址) · [查看规则](ruleset/Jianying.yaml) |
 | [美颜相机 / BeautyCam](services/beautycam.md) | 仅 www.meiyan.com：美颜相机品牌官网及同主机入口，不代表完整 App 流量。 | [获取地址](services/beautycam.md#规则地址) · [查看规则](ruleset/BeautyCam.yaml) |
+| [企查查 / Qichacha](services/qichacha.md) | 仅 www.qcc.com：企查查官网及同主机公开企业信息、产品和政策入口，不代表完整 App 流量。 | [获取地址](services/qichacha.md#规则地址) · [查看规则](ruleset/Qichacha.yaml) |
 
 ### 教育
 
