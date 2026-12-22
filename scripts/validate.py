@@ -6402,6 +6402,7 @@ def validate_yuanfudao(root: Path = ROOT) -> None:
         controls=(
             "m.yuanfudao.com", "www.yuanfudaosuyang.com", "www.yuansouti.com", "banmaaike.com",
             "xiaoyuankousuan.com", "yfdpc.fbcontent.cn", "mkta.fbcontent.cn", "yuanfudao.com",
+            "www.ybccode.com", "www.haitunzixi.com", "apphub.fbcontent.cn", "itunes.apple.com",
         ),
     )
 

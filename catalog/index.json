@@ -2514,7 +2514,7 @@
       "category": "教育",
       "description": "仅 www.yuanfudao.com：猿辅导官网及同主机在线教育和集团产品介绍入口，不代表完整 App 流量。",
       "policyLabel": "公开入口：默认直连，可选代理",
-      "warning": "官网精确主机全部路径随组，包括集团多产品介绍及可能存在的账号、课程等路径，非主 App 专属主机。裸域 `yuanfudao.com` 初始请求保持原路由，跳转落地 www 后进入新组；另域商店隐私、素养课、斑马、小猿口算与素材独立匹配，`www.yuansouti.com` 仍走小猿搜题组，`www.yuanfudaosuyang.com` 仍走 Final。未登录、上课、报名、付款、下载或实测原生流量。 规则按主机匹配，不按 URL 路径或进程匹配；跨主机请求独立匹配，可能使用不同出口。[官方依据与范围](../research/Yuanfudao-routing.md)。",
+      "warning": "官网精确主机全部路径随组，包括集团多产品、同主机客户端下载介绍及可能存在的账号、课程等路径，非主 App 专属主机。裸域 `yuanfudao.com` 初始请求保持原路由，跳转落地 www 后进入新组；另域商店隐私、素养课、斑马、小猿口算、猿编程、海豚 AI 学、另域安装包与素材独立匹配，`itunes.apple.com` 仍走 Apple，`www.yuansouti.com` 仍走小猿搜题组，`www.yuanfudaosuyang.com` 仍走 Final。未登录、上课、报名、付款、下载或实测原生流量。 规则按主机匹配，不按 URL 路径或进程匹配；跨主机请求独立匹配，可能使用不同出口。[官方依据与范围](../research/Yuanfudao-routing.md)。",
       "path": "ruleset/Yuanfudao.yaml",
       "policy": "📚 猿辅导",
       "rawUrl": "https://raw.githubusercontent.com/BrownieCoder/proxy-rulesets/main/ruleset/Yuanfudao.yaml",
