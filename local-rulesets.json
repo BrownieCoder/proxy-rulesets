@@ -586,5 +586,9 @@
   "Meipian": {
     "path": "ruleset/Meipian.yaml",
     "behavior": "classical"
+  },
+  "Yuanfudao": {
+    "path": "ruleset/Yuanfudao.yaml",
+    "behavior": "classical"
   }
 }

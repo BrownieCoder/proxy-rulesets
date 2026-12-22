@@ -239,6 +239,7 @@
 | [驾考宝典 / Jiakaobaodian](services/jiakaobaodian.md) | 仅 www.jiakaobaodian.com：驾考宝典官网主机和同主机公开学习入口，不代表完整 App 流量。 | [获取地址](services/jiakaobaodian.md#规则地址) · [查看规则](ruleset/Jiakaobaodian.yaml) |
 | [小猿搜题 / Xiaoyuan Souti](services/xiaoyuan-souti.md) | 仅 www.yuansouti.com：小猿搜题官网及同主机公开介绍与历史协议入口，不代表完整 App 流量。 | [获取地址](services/xiaoyuan-souti.md#规则地址) · [查看规则](ruleset/XiaoyuanSouti.yaml) |
 | [学习强国 / Xuexi Qiangguo](services/xuexi-qiangguo.md) | 仅 www.xuexi.cn：学习强国官网及同主机内容入口，不代表完整 App 流量。 | [获取地址](services/xuexi-qiangguo.md#规则地址) · [查看规则](ruleset/XuexiQiangguo.yaml) |
+| [猿辅导 / Yuanfudao](services/yuanfudao.md) | 仅 www.yuanfudao.com：猿辅导官网及同主机在线教育和集团产品介绍入口，不代表完整 App 流量。 | [获取地址](services/yuanfudao.md#规则地址) · [查看规则](ruleset/Yuanfudao.yaml) |
 
 ### 安全与基础
 
