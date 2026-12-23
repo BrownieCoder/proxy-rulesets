@@ -1056,3 +1056,9 @@ rule-providers:
     url: https://raw.githubusercontent.com/BrownieCoder/proxy-rulesets/main/ruleset/Tianyancha.yaml
     interval: 86400
     path: ./ruleset-cache/Tianyancha.yaml
+  ChinaSouthern:
+    type: http
+    behavior: classical
+    url: https://raw.githubusercontent.com/BrownieCoder/proxy-rulesets/main/ruleset/ChinaSouthern.yaml
+    interval: 86400
+    path: ./ruleset-cache/ChinaSouthern.yaml
