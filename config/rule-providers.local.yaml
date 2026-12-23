@@ -700,6 +700,10 @@ rule-providers:
     type: file
     behavior: classical
     path: ./ruleset/ChinaEastern.yaml
+  Tianyancha:
+    type: file
+    behavior: classical
+    path: ./ruleset/Tianyancha.yaml
   ChinaSouthern:
     type: file
     behavior: classical

@@ -603,6 +603,10 @@
     "path": "ruleset/ChinaEastern.yaml",
     "behavior": "classical"
   },
+  "Tianyancha": {
+    "path": "ruleset/Tianyancha.yaml",
+    "behavior": "classical"
+  },
   "ChinaSouthern": {
     "path": "ruleset/ChinaSouthern.yaml",
     "behavior": "classical"
