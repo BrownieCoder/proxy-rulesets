@@ -6460,6 +6460,21 @@ def validate_china_eastern(root: Path = ROOT) -> None:
     )
 
 
+def validate_netease_yanxuan(root: Path = ROOT) -> None:
+    from public_app import validate_public_app
+
+    parse_policy_groups(root)
+    validate_public_app(
+        root, provider="NetEaseYanxuan", target="🛍️ 网易严选",
+        host="you.163.com",
+        controls=(
+            "m.you.163.com", "cs.you.163.com", "nos.netease.com", "yanxuan-item.nosdn.127.net",
+            "yanxuan-sdk.nosdn.127.net", "yanxuan-static.nosdn.127.net", "yanxuan.nosdn.127.net",
+            "res.wx.qq.com", "ucmp-static.sf-express.com", "163.com", "www.163.com", "music.163.com",
+        ),
+    )
+
+
 def validate_tree(root: Path = ROOT) -> int:
     sources = json.loads((root / "sources.json").read_text(encoding="utf-8"))
     local_sources = json.loads((root / "local-rulesets.json").read_text(encoding="utf-8"))
@@ -6648,6 +6663,7 @@ def validate_tree(root: Path = ROOT) -> int:
     validate_yuanfudao(root)
     validate_yiche(root)
     validate_china_eastern(root)
+    validate_netease_yanxuan(root)
     validate_policy_group_runtime_fields(root)
     from generate_catalog import generate
     generate(root)

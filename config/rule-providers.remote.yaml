@@ -1050,3 +1050,9 @@ rule-providers:
     url: https://raw.githubusercontent.com/BrownieCoder/proxy-rulesets/main/ruleset/ChinaEastern.yaml
     interval: 86400
     path: ./ruleset-cache/ChinaEastern.yaml
+  NetEaseYanxuan:
+    type: http
+    behavior: classical
+    url: https://raw.githubusercontent.com/BrownieCoder/proxy-rulesets/main/ruleset/NetEaseYanxuan.yaml
+    interval: 86400
+    path: ./ruleset-cache/NetEaseYanxuan.yaml

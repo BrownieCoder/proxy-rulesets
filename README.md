@@ -99,6 +99,7 @@
 | [转转 / Zhuanzhuan](services/zhuanzhuan.md) | 仅 www.zhuanzhuan.com：转转品牌官网和同主机的公开服务介绍，不代表完整 App 流量。 | [获取地址](services/zhuanzhuan.md#规则地址) · [查看规则](ruleset/Zhuanzhuan.yaml) |
 | [苏宁易购 / Suning](services/suning.md) | 仅 www.suning.com：苏宁易购官网与同主机的公开商城入口，不代表完整 App 流量。 | [获取地址](services/suning.md#规则地址) · [查看规则](ruleset/Suning.yaml) |
 | [1688 / Alibaba 1688](services/1688.md) | 仅 www.1688.com：1688 买家市场的官网主机及同机公开入口，不代表完整 App 流量。 | [获取地址](services/1688.md#规则地址) · [查看规则](ruleset/Alibaba1688.yaml) |
+| [网易严选 / NetEase Yanxuan](services/netease-yanxuan.md) | 仅 you.163.com：网易严选官方网页版及同主机公开商城入口，不代表完整 App 流量。 | [获取地址](services/netease-yanxuan.md#规则地址) · [查看规则](ruleset/NetEaseYanxuan.yaml) |
 
 ### 出行
 

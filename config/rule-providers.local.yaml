@@ -700,3 +700,7 @@ rule-providers:
     type: file
     behavior: classical
     path: ./ruleset/ChinaEastern.yaml
+  NetEaseYanxuan:
+    type: file
+    behavior: classical
+    path: ./ruleset/NetEaseYanxuan.yaml

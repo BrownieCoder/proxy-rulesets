@@ -1,0 +1,3 @@
+# 网易严选：仅公开入口的精确主机。
+payload:
+  - DOMAIN,you.163.com
