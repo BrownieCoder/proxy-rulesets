@@ -712,3 +712,7 @@ rule-providers:
     type: file
     behavior: classical
     path: ./ruleset/NetEaseYanxuan.yaml
+  Gaotu:
+    type: file
+    behavior: classical
+    path: ./ruleset/Gaotu.yaml

@@ -307,6 +307,8 @@ rules:
   - RULE-SET,ChinaSouthern,✈️ 中国南方航空
   # 网易严选：只纳入已核实的精确公开主机；安全与游戏优先。
   - RULE-SET,NetEaseYanxuan,🛍️ 网易严选
+  # 高途：只纳入已核实的精确公开主机；安全与游戏优先。
+  - RULE-SET,Gaotu,📚 高途
   # 精确 Siri/PCC/AI 扩展主机必须先于通用 Apple；复用已有 AI 策略。
   - RULE-SET,SiriAI,🤖 AI 服务
   - RULE-SET,Apple,🍎 Apple

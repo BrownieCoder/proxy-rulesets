@@ -6510,6 +6510,24 @@ def validate_netease_yanxuan(root: Path = ROOT) -> None:
     )
 
 
+def validate_gaotu(root: Path = ROOT) -> None:
+    from public_app import validate_public_app
+
+    parse_policy_groups(root)
+    validate_public_app(
+        root, provider="Gaotu", target="📚 高途",
+        host="www.gaotu.cn",
+        controls=(
+            "gaotu.cn", "interactive.gaotu.cn", "static.gaotu.cn", "m.gaotu.cn", "gongkao.gaotu.cn",
+            "kaoyan.gaotu.cn", "job.gaotu.cn", "gsx.investorroom.com", "i.gsxcdn.com",
+            "gtoss.gsxcdn.com", "www.wenzaizhibo.com", "cstaticdun.126.net", "g.alicdn.com",
+            "static.tongdun.net", "apps.apple.com",
+            "www.gtgz.cn", "suyang.gaotu.cn", "baoyan.gaotu.cn", "xinli.gaotu.cn", "liuxue.gaotu.cn",
+            "m.gtgz.cn", "m.naiyouxuexi.com", "m.gtqscz.com", "m.gtlxai.com",
+        ),
+    )
+
+
 def validate_tree(root: Path = ROOT) -> int:
     sources = json.loads((root / "sources.json").read_text(encoding="utf-8"))
     local_sources = json.loads((root / "local-rulesets.json").read_text(encoding="utf-8"))
@@ -6701,6 +6719,7 @@ def validate_tree(root: Path = ROOT) -> int:
     validate_tianyancha(root)
     validate_china_southern(root)
     validate_netease_yanxuan(root)
+    validate_gaotu(root)
     validate_policy_group_runtime_fields(root)
     from generate_catalog import generate
     generate(root)

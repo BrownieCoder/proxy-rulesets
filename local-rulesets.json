@@ -614,5 +614,9 @@
   "NetEaseYanxuan": {
     "path": "ruleset/NetEaseYanxuan.yaml",
     "behavior": "classical"
+  },
+  "Gaotu": {
+    "path": "ruleset/Gaotu.yaml",
+    "behavior": "classical"
   }
 }
