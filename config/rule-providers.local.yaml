@@ -700,3 +700,7 @@ rule-providers:
     type: file
     behavior: classical
     path: ./ruleset/ChinaEastern.yaml
+  ChinaSouthern:
+    type: file
+    behavior: classical
+    path: ./ruleset/ChinaSouthern.yaml

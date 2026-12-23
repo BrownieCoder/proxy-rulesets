@@ -2568,6 +2568,21 @@
       "ruleCount": 1
     },
     {
+      "id": "china-southern",
+      "provider": "ChinaSouthern",
+      "name": "中国南方航空 / China Southern Airlines",
+      "category": "出行",
+      "description": "仅 www.csair.com：中国南方航空官方网页版及同主机公开入口，不代表完整 App 流量。",
+      "policyLabel": "公开入口：默认直连，可选代理",
+      "warning": "官方精确主机全部路径随组，包括语言、地区及可能存在的账户、航班和航空业务入口。裸域 `csair.com` HTTPS 根页与 www 均返回 HTTP 200、无 Location，未执行客户端跳转逻辑，裸域仍走原路由。另域手机站、预订/登录、服务大厅、假期、明珠会员、商旅、反馈、客服、共享地图/CDN 独立匹配，`api.map.baidu.com` 仍走百度地图。仅查看公开页面与静态声明，未执行脚本、加载资源、登录、查航班、订票、值机、支付、下载或实测原生流量，不保证航空业务或地区功能可用。 规则按主机匹配，不按 URL 路径或进程匹配；跨主机请求独立匹配，可能使用不同出口。[官方依据与范围](../research/ChinaSouthern-routing.md)。",
+      "path": "ruleset/ChinaSouthern.yaml",
+      "policy": "✈️ 中国南方航空",
+      "rawUrl": "https://raw.githubusercontent.com/BrownieCoder/proxy-rulesets/main/ruleset/ChinaSouthern.yaml",
+      "sourceUrl": "https://github.com/BrownieCoder/proxy-rulesets/blob/main/ruleset/ChinaSouthern.yaml",
+      "page": "services/china-southern.md",
+      "ruleCount": 1
+    },
+    {
       "id": "privacy",
       "provider": "Privacy",
       "name": "隐私拦截",

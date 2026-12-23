@@ -602,5 +602,9 @@
   "ChinaEastern": {
     "path": "ruleset/ChinaEastern.yaml",
     "behavior": "classical"
+  },
+  "ChinaSouthern": {
+    "path": "ruleset/ChinaSouthern.yaml",
+    "behavior": "classical"
   }
 }

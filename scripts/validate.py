@@ -6460,6 +6460,21 @@ def validate_china_eastern(root: Path = ROOT) -> None:
     )
 
 
+def validate_china_southern(root: Path = ROOT) -> None:
+    from public_app import validate_public_app
+
+    parse_policy_groups(root)
+    validate_public_app(
+        root, provider="ChinaSouthern", target="✈️ 中国南方航空",
+        host="www.csair.com",
+        controls=(
+            "csair.com", "m.csair.com", "b2c.csair.com", "extra.csair.com", "trip.csair.com",
+            "skypearl.csair.com", "btrip.csair.com", "feedback.csair.com", "icc.csair.com",
+            "api.map.baidu.com", "g.alicdn.com", "o.alicdn.com",
+        ),
+    )
+
+
 def validate_tree(root: Path = ROOT) -> int:
     sources = json.loads((root / "sources.json").read_text(encoding="utf-8"))
     local_sources = json.loads((root / "local-rulesets.json").read_text(encoding="utf-8"))
@@ -6648,6 +6663,7 @@ def validate_tree(root: Path = ROOT) -> int:
     validate_yuanfudao(root)
     validate_yiche(root)
     validate_china_eastern(root)
+    validate_china_southern(root)
     validate_policy_group_runtime_fields(root)
     from generate_catalog import generate
     generate(root)
