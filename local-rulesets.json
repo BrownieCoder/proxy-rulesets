@@ -602,5 +602,9 @@
   "ChinaEastern": {
     "path": "ruleset/ChinaEastern.yaml",
     "behavior": "classical"
+  },
+  "Gaotu": {
+    "path": "ruleset/Gaotu.yaml",
+    "behavior": "classical"
   }
 }
