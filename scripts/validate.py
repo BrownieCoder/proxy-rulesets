@@ -6472,6 +6472,8 @@ def validate_gaotu(root: Path = ROOT) -> None:
             "kaoyan.gaotu.cn", "job.gaotu.cn", "gsx.investorroom.com", "i.gsxcdn.com",
             "gtoss.gsxcdn.com", "www.wenzaizhibo.com", "cstaticdun.126.net", "g.alicdn.com",
             "static.tongdun.net", "apps.apple.com",
+            "www.gtgz.cn", "suyang.gaotu.cn", "baoyan.gaotu.cn", "xinli.gaotu.cn", "liuxue.gaotu.cn",
+            "m.gtgz.cn", "m.naiyouxuexi.com", "m.gtqscz.com", "m.gtlxai.com",
         ),
     )
 
