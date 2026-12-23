@@ -99,6 +99,7 @@
 | [转转 / Zhuanzhuan](services/zhuanzhuan.md) | 仅 www.zhuanzhuan.com：转转品牌官网和同主机的公开服务介绍，不代表完整 App 流量。 | [获取地址](services/zhuanzhuan.md#规则地址) · [查看规则](ruleset/Zhuanzhuan.yaml) |
 | [苏宁易购 / Suning](services/suning.md) | 仅 www.suning.com：苏宁易购官网与同主机的公开商城入口，不代表完整 App 流量。 | [获取地址](services/suning.md#规则地址) · [查看规则](ruleset/Suning.yaml) |
 | [1688 / Alibaba 1688](services/1688.md) | 仅 www.1688.com：1688 买家市场的官网主机及同机公开入口，不代表完整 App 流量。 | [获取地址](services/1688.md#规则地址) · [查看规则](ruleset/Alibaba1688.yaml) |
+| [网易严选 / NetEase Yanxuan](services/netease-yanxuan.md) | 仅 you.163.com：网易严选官方网页版及同主机公开商城入口，不代表完整 App 流量。 | [获取地址](services/netease-yanxuan.md#规则地址) · [查看规则](ruleset/NetEaseYanxuan.yaml) |
 
 ### 出行
 
@@ -121,6 +122,7 @@
 | [马蜂窝 / Mafengwo](services/mafengwo.md) | 仅 www.mafengwo.cn：马蜂窝官网主机及同机公开入口，不代表完整 App 流量。 | [获取地址](services/mafengwo.md#规则地址) · [查看规则](ruleset/Mafengwo.yaml) |
 | [途牛旅游 / Tuniu](services/tuniu.md) | 仅 www.tuniu.com：途牛旅游官网主机和同主机公开路径，不代表完整 App 流量。 | [获取地址](services/tuniu.md#规则地址) · [查看规则](ruleset/Tuniu.yaml) |
 | [中国东方航空 / China Eastern Airlines](services/china-eastern.md) | 仅 www.ceair.com：中国东方航空官方商店开发者网站及同主机公开入口，不代表完整 App 流量。 | [获取地址](services/china-eastern.md#规则地址) · [查看规则](ruleset/ChinaEastern.yaml) |
+| [中国南方航空 / China Southern Airlines](services/china-southern.md) | 仅 www.csair.com：中国南方航空官方网页版及同主机公开入口，不代表完整 App 流量。 | [获取地址](services/china-southern.md#规则地址) · [查看规则](ruleset/ChinaSouthern.yaml) |
 
 ### 社交
 
@@ -230,6 +232,7 @@
 | [剪映 / Jianying](services/jianying.md) | 仅 www.capcut.cn：中国剪映官网及同主机移动、电脑和创作产品入口，不代表完整 App 流量。 | [获取地址](services/jianying.md#规则地址) · [查看规则](ruleset/Jianying.yaml) |
 | [美颜相机 / BeautyCam](services/beautycam.md) | 仅 www.meiyan.com：美颜相机品牌官网及同主机入口，不代表完整 App 流量。 | [获取地址](services/beautycam.md#规则地址) · [查看规则](ruleset/BeautyCam.yaml) |
 | [企查查 / Qichacha](services/qichacha.md) | 仅 www.qcc.com：企查查官网及同主机公开企业信息、产品和政策入口，不代表完整 App 流量。 | [获取地址](services/qichacha.md#规则地址) · [查看规则](ruleset/Qichacha.yaml) |
+| [天眼查 / Tianyancha](services/tianyancha.md) | 仅 www.tianyancha.com：天眼查官方网页版及同主机公开商业查询入口，不代表完整 App 流量。 | [获取地址](services/tianyancha.md#规则地址) · [查看规则](ruleset/Tianyancha.yaml) |
 
 ### 教育
 
