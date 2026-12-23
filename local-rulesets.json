@@ -610,5 +610,9 @@
   "ChinaSouthern": {
     "path": "ruleset/ChinaSouthern.yaml",
     "behavior": "classical"
+  },
+  "NetEaseYanxuan": {
+    "path": "ruleset/NetEaseYanxuan.yaml",
+    "behavior": "classical"
   }
 }
