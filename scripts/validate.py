@@ -6472,6 +6472,8 @@ def validate_tianyancha(root: Path = ROOT) -> None:
             "capi.tianyancha.com", "napi-huawei.tianyancha.com", "tyc-fe-cdn.tianyancha.com",
             "www.jindidata.com", "www.tianyanqifu.com", "www.qcc.com", "app.mokahr.com",
             "lbsyun.baidu.com", "sitemap.tianyancha.com",
+            "app.tianyancha.com", "mpro.tianyancha.com", "pro.tianyancha.com", "open.tianyancha.com",
+            "cache.tianyancha.com", "kfzhx.tianyancha.com",
         ),
     )
 
