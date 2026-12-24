@@ -618,5 +618,9 @@
   "Gaotu": {
     "path": "ruleset/Gaotu.yaml",
     "behavior": "classical"
+  },
+  "BTHHotels": {
+    "path": "ruleset/BTHHotels.yaml",
+    "behavior": "classical"
   }
 }
