@@ -618,5 +618,9 @@
   "Gaotu": {
     "path": "ruleset/Gaotu.yaml",
     "behavior": "classical"
+  },
+  "LiAuto": {
+    "path": "ruleset/LiAuto.yaml",
+    "behavior": "classical"
   }
 }
