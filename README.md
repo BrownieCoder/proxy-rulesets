@@ -123,6 +123,7 @@
 | [途牛旅游 / Tuniu](services/tuniu.md) | 仅 www.tuniu.com：途牛旅游官网主机和同主机公开路径，不代表完整 App 流量。 | [获取地址](services/tuniu.md#规则地址) · [查看规则](ruleset/Tuniu.yaml) |
 | [中国东方航空 / China Eastern Airlines](services/china-eastern.md) | 仅 www.ceair.com：中国东方航空官方商店开发者网站及同主机公开入口，不代表完整 App 流量。 | [获取地址](services/china-eastern.md#规则地址) · [查看规则](ruleset/ChinaEastern.yaml) |
 | [中国南方航空 / China Southern Airlines](services/china-southern.md) | 仅 www.csair.com：中国南方航空官方网页版及同主机公开入口，不代表完整 App 流量。 | [获取地址](services/china-southern.md#规则地址) · [查看规则](ruleset/ChinaSouthern.yaml) |
+| [海南航空 / Hainan Airlines](services/hainan-airlines.md) | 仅 www.hnair.com：海航官网及同主机航班和客户端介绍，不代表完整 App 流量。 | [获取地址](services/hainan-airlines.md#规则地址) · [查看规则](ruleset/HainanAirlines.yaml) |
 
 ### 社交
 

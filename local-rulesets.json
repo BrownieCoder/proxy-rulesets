@@ -618,5 +618,9 @@
   "Gaotu": {
     "path": "ruleset/Gaotu.yaml",
     "behavior": "classical"
+  },
+  "HainanAirlines": {
+    "path": "ruleset/HainanAirlines.yaml",
+    "behavior": "classical"
   }
 }

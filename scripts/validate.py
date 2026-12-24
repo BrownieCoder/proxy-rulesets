@@ -6528,6 +6528,23 @@ def validate_gaotu(root: Path = ROOT) -> None:
     )
 
 
+def validate_hainan_airlines(root: Path = ROOT) -> None:
+    from public_app import validate_public_app
+
+    parse_policy_groups(root)
+    validate_public_app(
+        root, provider="HainanAirlines", target="✈️ 海南航空",
+        host="www.hnair.com",
+        controls=(
+            "hnair.com", "ccgn.hnair.com", "csp.hnair.com", "dkh.hnair.com", "espb2b.hnair.com",
+            "ffp.hnair.com", "gt.hnair.com", "im.hnair.com", "m.hnair.com", "new.hnair.com",
+            "recruitment.hnair.com", "trip.hnair.com", "www.hainanairlines.com",
+            "www.hnacargo.com", "www.hongkongairlines.com", "www.tianjin-air.com", "wza.hnair.com",
+            "zzgq.hnair.com", "apps.apple.com",
+        ),
+    )
+
+
 def validate_tree(root: Path = ROOT) -> int:
     sources = json.loads((root / "sources.json").read_text(encoding="utf-8"))
     local_sources = json.loads((root / "local-rulesets.json").read_text(encoding="utf-8"))
@@ -6720,6 +6737,7 @@ def validate_tree(root: Path = ROOT) -> int:
     validate_china_southern(root)
     validate_netease_yanxuan(root)
     validate_gaotu(root)
+    validate_hainan_airlines(root)
     validate_policy_group_runtime_fields(root)
     from generate_catalog import generate
     generate(root)
