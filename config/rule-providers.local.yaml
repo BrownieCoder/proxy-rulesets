@@ -716,3 +716,7 @@ rule-providers:
     type: file
     behavior: classical
     path: ./ruleset/Gaotu.yaml
+  SpringAirlines:
+    type: file
+    behavior: classical
+    path: ./ruleset/SpringAirlines.yaml

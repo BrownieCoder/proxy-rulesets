@@ -618,5 +618,9 @@
   "Gaotu": {
     "path": "ruleset/Gaotu.yaml",
     "behavior": "classical"
+  },
+  "SpringAirlines": {
+    "path": "ruleset/SpringAirlines.yaml",
+    "behavior": "classical"
   }
 }
