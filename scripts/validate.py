@@ -6528,6 +6528,22 @@ def validate_gaotu(root: Path = ROOT) -> None:
     )
 
 
+def validate_xpeng(root: Path = ROOT) -> None:
+    from public_app import validate_public_app
+
+    parse_policy_groups(root)
+    validate_public_app(
+        root, provider="XPeng", target="🚗 小鹏汽车",
+        host="www.xiaopeng.com",
+        controls=(
+            "xiaopeng.com", "bbs.xiaopeng.com", "beian.miit.gov.cn", "cn.aridge.com",
+            "events.xiaopeng.com", "ir.xiaopeng.com", "s.xiaopeng.com", "security.xiaopeng.com",
+            "sip.xiaopeng.com", "store.xiaopeng.com", "vd.xiaopeng.com", "weibo.com",
+            "www.beian.gov.cn", "xiaopeng.jobs.feishu.cn", "xps01.xiaopeng.com", "apps.apple.com",
+        ),
+    )
+
+
 def validate_tree(root: Path = ROOT) -> int:
     sources = json.loads((root / "sources.json").read_text(encoding="utf-8"))
     local_sources = json.loads((root / "local-rulesets.json").read_text(encoding="utf-8"))
@@ -6720,6 +6736,7 @@ def validate_tree(root: Path = ROOT) -> int:
     validate_china_southern(root)
     validate_netease_yanxuan(root)
     validate_gaotu(root)
+    validate_xpeng(root)
     validate_policy_group_runtime_fields(root)
     from generate_catalog import generate
     generate(root)
