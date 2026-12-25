@@ -6528,6 +6528,24 @@ def validate_gaotu(root: Path = ROOT) -> None:
     )
 
 
+def validate_geely_auto(root: Path = ROOT) -> None:
+    from public_app import validate_public_app
+
+    parse_policy_groups(root)
+    validate_public_app(
+        root, provider="GeelyAuto", target="🚘 吉利汽车",
+        host="www.geely.com",
+        controls=(
+            "geely.com", "app.geely.com", "beian.miit.gov.cn", "binyue.geely.com",
+            "boyue.geely.com", "dh.geely.com", "dm30webimages.geely.com", "geely-h5.geely.com",
+            "haoyue.geely.com", "icon.geely.com", "job.geely.com", "preface.geely.com",
+            "webapi.amap.com", "weibo.com", "www.beian.gov.cn", "www.iautocloud.com.cn",
+            "xingyue.geely.com", "xy.geely.com", "zgh.com",
+            "geely-app-prod.oss-cn-hangzhou.aliyuncs.com", "apps.apple.com",
+        ),
+    )
+
+
 def validate_tree(root: Path = ROOT) -> int:
     sources = json.loads((root / "sources.json").read_text(encoding="utf-8"))
     local_sources = json.loads((root / "local-rulesets.json").read_text(encoding="utf-8"))
@@ -6720,6 +6738,7 @@ def validate_tree(root: Path = ROOT) -> int:
     validate_china_southern(root)
     validate_netease_yanxuan(root)
     validate_gaotu(root)
+    validate_geely_auto(root)
     validate_policy_group_runtime_fields(root)
     from generate_catalog import generate
     generate(root)
