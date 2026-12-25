@@ -2628,6 +2628,21 @@
       "ruleCount": 1
     },
     {
+      "id": "jiemian",
+      "provider": "Jiemian",
+      "name": "界面新闻 / Jiemian News",
+      "category": "生活服务",
+      "description": "仅 www.jiemian.com：界面新闻官网及同主机财经资讯公开入口，不代表完整 App 流量。",
+      "policyLabel": "公开入口：默认直连，可选代理",
+      "warning": "仅精确主机 `www.jiemian.com` 的全部路径随组，包括同主机财经栏目、原创内容及可能存在的搜索、用户和会员入口，并非原生 App 专属。裸域 `jiemian.com` 首跳保持原策略，重定向至 www 后才进入本组。另域消息、英文版、图片、站点素材、友链媒体、社交与备案入口保持独立匹配。`news.qq.com` 仍走腾讯新闻，`weibo.com` 仍走微博。未登录、进入具体业务、订阅、下单、支付、下载或实测原生流量，不保证内容或服务可用。 规则按主机匹配，不按 URL 路径或进程匹配；跨主机请求独立匹配，可能使用不同出口。[官方依据与范围](../research/Jiemian-routing.md)。",
+      "path": "ruleset/Jiemian.yaml",
+      "policy": "🗞️ 界面新闻",
+      "rawUrl": "https://raw.githubusercontent.com/BrownieCoder/proxy-rulesets/main/ruleset/Jiemian.yaml",
+      "sourceUrl": "https://github.com/BrownieCoder/proxy-rulesets/blob/main/ruleset/Jiemian.yaml",
+      "page": "services/jiemian.md",
+      "ruleCount": 1
+    },
+    {
       "id": "privacy",
       "provider": "Privacy",
       "name": "隐私拦截",
