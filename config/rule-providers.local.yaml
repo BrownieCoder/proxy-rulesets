@@ -716,3 +716,7 @@ rule-providers:
     type: file
     behavior: classical
     path: ./ruleset/Gaotu.yaml
+  LuckinCoffee:
+    type: file
+    behavior: classical
+    path: ./ruleset/LuckinCoffee.yaml
