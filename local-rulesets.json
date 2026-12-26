@@ -618,5 +618,9 @@
   "Gaotu": {
     "path": "ruleset/Gaotu.yaml",
     "behavior": "classical"
+  },
+  "SouthernWeekly": {
+    "path": "ruleset/SouthernWeekly.yaml",
+    "behavior": "classical"
   }
 }
