@@ -6528,6 +6528,24 @@ def validate_gaotu(root: Path = ROOT) -> None:
     )
 
 
+def validate_caixin(root: Path = ROOT) -> None:
+    from public_app import validate_public_app
+
+    parse_policy_groups(root)
+    validate_public_app(
+        root, provider="Caixin", target="📰 财新",
+        host="www.caixin.com",
+        controls=(
+            "caixin.com", "corp.caixin.com", "m.caixin.com", "m.corp.caixin.com",
+            "m.nei.caixin.com", "mobile.caixin.com", "download.caixin.com", "finance.caixin.com",
+            "economy.caixin.com", "stock.caixin.com", "blog.caixin.com", "en.caixin.com",
+            "weekly.caixin.com", "user.caixin.com", "mall.caixin.com", "img.caixin.com",
+            "files.caixin.com", "cxdata.caixin.com", "entities.caixin.com", "www.caixinglobal.com",
+            "caixindata.com",
+        ),
+    )
+
+
 def validate_tree(root: Path = ROOT) -> int:
     sources = json.loads((root / "sources.json").read_text(encoding="utf-8"))
     local_sources = json.loads((root / "local-rulesets.json").read_text(encoding="utf-8"))
@@ -6720,6 +6738,7 @@ def validate_tree(root: Path = ROOT) -> int:
     validate_china_southern(root)
     validate_netease_yanxuan(root)
     validate_gaotu(root)
+    validate_caixin(root)
     validate_policy_group_runtime_fields(root)
     from generate_catalog import generate
     generate(root)

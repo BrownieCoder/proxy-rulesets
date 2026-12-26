@@ -618,5 +618,9 @@
   "Gaotu": {
     "path": "ruleset/Gaotu.yaml",
     "behavior": "classical"
+  },
+  "Caixin": {
+    "path": "ruleset/Caixin.yaml",
+    "behavior": "classical"
   }
 }

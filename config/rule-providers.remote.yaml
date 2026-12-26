@@ -1074,3 +1074,9 @@ rule-providers:
     url: https://raw.githubusercontent.com/BrownieCoder/proxy-rulesets/main/ruleset/Gaotu.yaml
     interval: 86400
     path: ./ruleset-cache/Gaotu.yaml
+  Caixin:
+    type: http
+    behavior: classical
+    url: https://raw.githubusercontent.com/BrownieCoder/proxy-rulesets/main/ruleset/Caixin.yaml
+    interval: 86400
+    path: ./ruleset-cache/Caixin.yaml
