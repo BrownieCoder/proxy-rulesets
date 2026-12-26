@@ -181,6 +181,7 @@
 | [58同城 / 58 Tongcheng](services/58-tongcheng.md) | 仅 www.58.com：58同城官网初始请求和同主机城市目录，不代表完整 App 流量。 | [获取地址](services/58-tongcheng.md#规则地址) · [查看规则](ruleset/Tongcheng58.yaml) |
 | [人民日报 / People's Daily](services/people-daily.md) | 仅 www.peopleapp.com：人民日报公开门户和同主机新闻、报刊等入口，不代表完整 App 流量。 | [获取地址](services/people-daily.md#规则地址) · [查看规则](ruleset/PeopleDaily.yaml) |
 | [易车 / Yiche](services/yiche.md) | 仅 www.yiche.com：易车官网及同主机汽车资讯和产品入口，不代表完整 App 流量。 | [获取地址](services/yiche.md#规则地址) · [查看规则](ruleset/Yiche.yaml) |
+| [豆果美食 / Douguo](services/douguo.md) | 仅 www.douguo.com：豆果美食官网和同主机的菜谱、美食社区公开页面，不代表完整 App 流量。 | [获取地址](services/douguo.md#规则地址) · [查看规则](ruleset/Douguo.yaml) |
 
 ### 支付与其他
 

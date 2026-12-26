@@ -2628,6 +2628,21 @@
       "ruleCount": 1
     },
     {
+      "id": "douguo",
+      "provider": "Douguo",
+      "name": "豆果美食 / Douguo",
+      "category": "生活服务",
+      "description": "仅 www.douguo.com：豆果美食官网和同主机的菜谱、美食社区公开页面，不代表完整 App 流量。",
+      "policyLabel": "公开入口：默认直连，可选代理",
+      "warning": "官网同主机全部路径随组，包括菜谱、社区以及可能存在的用户、会员和订单路径。裸域 `douguo.com` 首跳沿用原策略，落地 www 后才进入新组；移动站、另域账号入口、静态资源和第三方链接各自选路。未登录、投稿、购买、下载或实测原生 App。 规则按主机匹配，不按 URL 路径或进程匹配；跨主机请求独立匹配，可能使用不同出口。[官方依据与范围](../research/Douguo-routing.md)。",
+      "path": "ruleset/Douguo.yaml",
+      "policy": "🥗 豆果美食",
+      "rawUrl": "https://raw.githubusercontent.com/BrownieCoder/proxy-rulesets/main/ruleset/Douguo.yaml",
+      "sourceUrl": "https://github.com/BrownieCoder/proxy-rulesets/blob/main/ruleset/Douguo.yaml",
+      "page": "services/douguo.md",
+      "ruleCount": 1
+    },
+    {
       "id": "privacy",
       "provider": "Privacy",
       "name": "隐私拦截",
