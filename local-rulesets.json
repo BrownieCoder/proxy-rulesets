@@ -618,5 +618,9 @@
   "Gaotu": {
     "path": "ruleset/Gaotu.yaml",
     "behavior": "classical"
+  },
+  "HuatuOnline": {
+    "path": "ruleset/HuatuOnline.yaml",
+    "behavior": "classical"
   }
 }
