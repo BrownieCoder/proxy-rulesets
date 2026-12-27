@@ -618,5 +618,9 @@
   "Gaotu": {
     "path": "ruleset/Gaotu.yaml",
     "behavior": "classical"
+  },
+  "Jike": {
+    "path": "ruleset/Jike.yaml",
+    "behavior": "classical"
   }
 }

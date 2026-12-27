@@ -716,3 +716,7 @@ rule-providers:
     type: file
     behavior: classical
     path: ./ruleset/Gaotu.yaml
+  Jike:
+    type: file
+    behavior: classical
+    path: ./ruleset/Jike.yaml
