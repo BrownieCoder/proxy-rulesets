@@ -6528,6 +6528,22 @@ def validate_gaotu(root: Path = ROOT) -> None:
     )
 
 
+def validate_fenbi(root: Path = ROOT) -> None:
+    from public_app import validate_public_app
+
+    parse_policy_groups(root)
+    validate_public_app(
+        root, provider="Fenbi", target="🖊️ 粉笔",
+        host="www.fenbi.com",
+        controls=(
+            "fenbi.com", "depot.fenbi.com", "ircn.fenbi.com", "spa.fenbi.com", "beijing.fenbi.com",
+            "shanghai.fenbi.com", "guangdong.fenbi.com", "jiangsu.fenbi.com", "zhejiang.fenbi.com",
+            "sichuan.fenbi.com", "fb.fbstatic.cn", "nodestatic.fbstatic.cn", "webapi.fenbi.com",
+            "keapi.fenbi.com", "weibo.com", "apps.apple.com",
+        ),
+    )
+
+
 def validate_tree(root: Path = ROOT) -> int:
     sources = json.loads((root / "sources.json").read_text(encoding="utf-8"))
     local_sources = json.loads((root / "local-rulesets.json").read_text(encoding="utf-8"))
@@ -6720,6 +6736,7 @@ def validate_tree(root: Path = ROOT) -> int:
     validate_china_southern(root)
     validate_netease_yanxuan(root)
     validate_gaotu(root)
+    validate_fenbi(root)
     validate_policy_group_runtime_fields(root)
     from generate_catalog import generate
     generate(root)

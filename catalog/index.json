@@ -2628,6 +2628,21 @@
       "ruleCount": 1
     },
     {
+      "id": "fenbi",
+      "provider": "Fenbi",
+      "name": "粉笔 / Fenbi",
+      "category": "教育",
+      "description": "仅 www.fenbi.com：粉笔教育官网及同主机多类考试介绍，不代表完整 App 流量。",
+      "policyLabel": "公开入口：默认直连，可选代理",
+      "warning": "`www.fenbi.com` 所有路径随组，覆盖同主机公考、事业单位、教师及其他考试产品介绍和可能存在的账户或课程入口。裸域、地区站、另域隐私、投资者、资源及接口声明保持原路由，`weibo.com` 仍走微博。未登录、做题、报名、上课、支付、下载或实测原生流量。 规则按主机匹配，不按 URL 路径或进程匹配；跨主机请求独立匹配，可能使用不同出口。[官方依据与范围](../research/Fenbi-routing.md)。",
+      "path": "ruleset/Fenbi.yaml",
+      "policy": "🖊️ 粉笔",
+      "rawUrl": "https://raw.githubusercontent.com/BrownieCoder/proxy-rulesets/main/ruleset/Fenbi.yaml",
+      "sourceUrl": "https://github.com/BrownieCoder/proxy-rulesets/blob/main/ruleset/Fenbi.yaml",
+      "page": "services/fenbi.md",
+      "ruleCount": 1
+    },
+    {
       "id": "privacy",
       "provider": "Privacy",
       "name": "隐私拦截",
