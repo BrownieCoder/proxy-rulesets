@@ -618,5 +618,9 @@
   "Gaotu": {
     "path": "ruleset/Gaotu.yaml",
     "behavior": "classical"
+  },
+  "MaiMemo": {
+    "path": "ruleset/MaiMemo.yaml",
+    "behavior": "classical"
   }
 }
