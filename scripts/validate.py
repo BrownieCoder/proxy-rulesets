@@ -6528,6 +6528,21 @@ def validate_gaotu(root: Path = ROOT) -> None:
     )
 
 
+def validate_shanbay(root: Path = ROOT) -> None:
+    from public_app import validate_public_app
+
+    parse_policy_groups(root)
+    validate_public_app(
+        root, provider="Shanbay", target="🐚 扇贝单词英语版",
+        host="web.shanbay.com",
+        controls=(
+            "shanbay.com", "www.shanbay.com", "assets.baydn.com", "assets0.baydn.com",
+            "media-image1.baydn.com", "apiv3.shanbay.com", "sa.shanbay.com", "sentry.17bdc.com",
+            "apps.apple.com",
+        ),
+    )
+
+
 def validate_tree(root: Path = ROOT) -> int:
     sources = json.loads((root / "sources.json").read_text(encoding="utf-8"))
     local_sources = json.loads((root / "local-rulesets.json").read_text(encoding="utf-8"))
@@ -6720,6 +6735,7 @@ def validate_tree(root: Path = ROOT) -> int:
     validate_china_southern(root)
     validate_netease_yanxuan(root)
     validate_gaotu(root)
+    validate_shanbay(root)
     validate_policy_group_runtime_fields(root)
     from generate_catalog import generate
     generate(root)

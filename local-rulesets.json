@@ -618,5 +618,9 @@
   "Gaotu": {
     "path": "ruleset/Gaotu.yaml",
     "behavior": "classical"
+  },
+  "Shanbay": {
+    "path": "ruleset/Shanbay.yaml",
+    "behavior": "classical"
   }
 }
