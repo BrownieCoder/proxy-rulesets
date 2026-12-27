@@ -6528,6 +6528,23 @@ def validate_gaotu(root: Path = ROOT) -> None:
     )
 
 
+def validate_guazi(root: Path = ROOT) -> None:
+    from public_app import validate_public_app
+
+    parse_policy_groups(root)
+    validate_public_app(
+        root, provider="Guazi", target="🚗 瓜子二手车",
+        host="www.guazi.com",
+        controls=(
+            "guazi.com", "m.guazi.com", "ar.guazi.com", "cs.guazi.com", "de.guazi.com",
+            "en.guazi.com", "es.guazi.com", "fr.guazi.com", "pl.guazi.com", "pt.guazi.com",
+            "ru.guazi.com", "hm.baidu.com", "image-pub.guazistatic.com",
+            "image-public.guazistatic.com", "sta.guazistatic.com", "zero-page.guazi.com",
+            "apps.apple.com",
+        ),
+    )
+
+
 def validate_tree(root: Path = ROOT) -> int:
     sources = json.loads((root / "sources.json").read_text(encoding="utf-8"))
     local_sources = json.loads((root / "local-rulesets.json").read_text(encoding="utf-8"))
@@ -6720,6 +6737,7 @@ def validate_tree(root: Path = ROOT) -> int:
     validate_china_southern(root)
     validate_netease_yanxuan(root)
     validate_gaotu(root)
+    validate_guazi(root)
     validate_policy_group_runtime_fields(root)
     from generate_catalog import generate
     generate(root)
