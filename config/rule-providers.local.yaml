@@ -724,3 +724,7 @@ rule-providers:
     type: file
     behavior: classical
     path: ./ruleset/BTHHotels.yaml
+  HainanAirlines:
+    type: file
+    behavior: classical
+    path: ./ruleset/HainanAirlines.yaml
