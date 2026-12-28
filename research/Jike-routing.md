@@ -13,9 +13,17 @@
 
 ## 作用与边界
 
-仅 www 官网全部路径随组，包括同主机的产品介绍和可能存在的下载、账号及内容入口。裸域 `okjike.com` 单独返回首页，保持原路由；另域网页版、移动端、协议、资源、第三方社交及表单主机独立匹配。未登录、查看用户动态、发帖、下载或实测原生 App。 规则按主机匹配，不按 URL 路径或进程匹配；跨主机请求独立匹配，可能使用不同出口。
+仅 www 官网全部路径随组，包括同主机的产品介绍和可能存在的下载、账号及内容入口。裸域 `okjike.com` 单独返回首页，保持原路由；另域网页版、移动端、协议、资源、第三方社交及表单主机独立匹配。未登录、查看用户动态、发帖、下载或实测原生 App。 招聘入口与第三方举报链接不随官网组，跨主机后独立匹配。 规则按主机匹配，不按 URL 路径或进程匹配；跨主机请求独立匹配，可能使用不同出口。
 
 基线离线首匹配为 `ChinaMax → 🇨🇳 China-Global`。新增规则位于隐私与劫持拦截、游戏和既有 App 之后，SiriAI 及通用规则之前；保留原有游戏回退和末尾 MATCH。只做离线域名首匹配验证，不包含真实 DNS、GeoIP、UDP 或设备端抓包。
+
+### 另域入口与静态证据
+
+2026-12-28 · [即刻官网](https://www.okjike.com/)。官网静态锚点中，“加入即刻”指向 fcncu101lzhf.jobs.feishu.cn，页脚上海市互联网违法和不良信息举报中心链接另指 www.shjbzx.cn。只核对 href，未进入招聘、提交简历或填写举报表单。
+
+新增排除对照（2 项）：下列结果以本 PR 原始提交与共同基线分别核对，两者一致，并非将这些主机加入分流。
+
+- `ChinaMax → 🇨🇳 China-Global`：`fcncu101lzhf.jobs.feishu.cn`、`www.shjbzx.cn`。
 
 以下为本 PR 单独对比该基线的排除结果；其他独立规则后续可能改变它们的首匹配。本组不接管这些主机。
 
@@ -29,4 +37,4 @@
 
 ## English scope
 
-All paths on `www.okjike.com` are covered, including product and possible download, account or content pages. The bare host served its own homepage without an HTTP redirect and keeps its original route. Separate web, mobile, policy, asset, social and form hosts match independently. No sign-in, user feeds, posting, downloads or native traffic were tested. Matching is by exact host, not by URL path or process. Cross-host requests are routed independently. The default is DIRECT; neither native App coverage nor service availability is guaranteed.
+All paths on `www.okjike.com` are covered, including product and possible download, account or content pages. The bare host served its own homepage without an HTTP redirect and keeps its original route. Separate web, mobile, policy, asset, social and form hosts match independently. No sign-in, user feeds, posting, downloads or native traffic were tested. The recruiting and third-party reporting links use separate hosts and are not covered by this group. Only static links were inspected; no résumé or report was submitted. Matching is by exact host, not by URL path or process. Cross-host requests are routed independently. The default is DIRECT; neither native App coverage nor service availability is guaranteed.
