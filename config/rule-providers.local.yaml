@@ -716,6 +716,90 @@ rule-providers:
     type: file
     behavior: classical
     path: ./ruleset/Gaotu.yaml
+  ZTO:
+    type: file
+    behavior: classical
+    path: ./ruleset/ZTO.yaml
+  BTHHotels:
+    type: file
+    behavior: classical
+    path: ./ruleset/BTHHotels.yaml
+  HainanAirlines:
+    type: file
+    behavior: classical
+    path: ./ruleset/HainanAirlines.yaml
+  SpringAirlines:
+    type: file
+    behavior: classical
+    path: ./ruleset/SpringAirlines.yaml
+  XPeng:
+    type: file
+    behavior: classical
+    path: ./ruleset/XPeng.yaml
+  LiAuto:
+    type: file
+    behavior: classical
+    path: ./ruleset/LiAuto.yaml
+  Yunmanman:
+    type: file
+    behavior: classical
+    path: ./ruleset/Yunmanman.yaml
+  GeelyAuto:
+    type: file
+    behavior: classical
+    path: ./ruleset/GeelyAuto.yaml
+  LuckinCoffee:
+    type: file
+    behavior: classical
+    path: ./ruleset/LuckinCoffee.yaml
+  SichuanAirlines:
+    type: file
+    behavior: classical
+    path: ./ruleset/SichuanAirlines.yaml
+  ThePaper:
+    type: file
+    behavior: classical
+    path: ./ruleset/ThePaper.yaml
+  Jiemian:
+    type: file
+    behavior: classical
+    path: ./ruleset/Jiemian.yaml
+  SouthernWeekly:
+    type: file
+    behavior: classical
+    path: ./ruleset/SouthernWeekly.yaml
+  CailianPress:
+    type: file
+    behavior: classical
+    path: ./ruleset/CailianPress.yaml
+  Yicai:
+    type: file
+    behavior: classical
+    path: ./ruleset/Yicai.yaml
+  Tonghuashun:
+    type: file
+    behavior: classical
+    path: ./ruleset/Tonghuashun.yaml
+  Caixin:
+    type: file
+    behavior: classical
+    path: ./ruleset/Caixin.yaml
+  Douguo:
+    type: file
+    behavior: classical
+    path: ./ruleset/Douguo.yaml
+  Guazi:
+    type: file
+    behavior: classical
+    path: ./ruleset/Guazi.yaml
+  Jike:
+    type: file
+    behavior: classical
+    path: ./ruleset/Jike.yaml
+  Shanbay:
+    type: file
+    behavior: classical
+    path: ./ruleset/Shanbay.yaml
   MaiMemo:
     type: file
     behavior: classical
