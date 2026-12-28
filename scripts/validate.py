@@ -6540,6 +6540,7 @@ def validate_xpeng(root: Path = ROOT) -> None:
             "events.xiaopeng.com", "ir.xiaopeng.com", "s.xiaopeng.com", "security.xiaopeng.com",
             "sip.xiaopeng.com", "store.xiaopeng.com", "vd.xiaopeng.com", "weibo.com",
             "www.beian.gov.cn", "xiaopeng.jobs.feishu.cn", "xps01.xiaopeng.com", "apps.apple.com",
+            "xps11.xiaopeng.com",
         ),
     )
 

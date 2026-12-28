@@ -19,7 +19,7 @@ https://raw.githubusercontent.com/BrownieCoder/proxy-rulesets/main/ruleset/XPeng
 
 推荐：**公开入口：默认直连，可选代理**。现有规则目标：`🚗 小鹏汽车`。共 **1 条**规则。
 
-官网精确主机全部路径随组，非原生 App 专属。裸域 `xiaopeng.com` 首跳保持原路由，落地 www 后进入新组。同主机其他车型以及预约路径也随组；另域社区、商城、投资者、活动与商店隐私入口、素材和招聘保持原路由。未预约试驾、选购、登录、充电、支付或操作车辆。未下载客户端或实测原生流量，不保证业务可用。 规则按主机匹配，不按 URL 路径或进程匹配；跨主机请求独立匹配，可能使用不同出口。[官方依据与范围](../research/XPeng-routing.md)。
+官网精确主机全部路径随组，非原生 App 专属。裸域 `xiaopeng.com` 首跳保持原路由，落地 www 后进入新组。同主机其他车型以及预约路径也随组；另域社区、商城、投资者、活动与商店隐私入口、素材和招聘保持原路由。未预约试驾、选购、登录、充电、支付或操作车辆。未下载客户端或实测原生流量，不保证业务可用。 试驾链接 `https://xiaopeng.com/appointment.html` 初始请求仍走 ChinaMax；301 跳至 `https://www.xiaopeng.com/appointment.html` 后才进入小鹏组。隐私页另域图片 xps11.xiaopeng.com 独立选路。 规则按主机匹配，不按 URL 路径或进程匹配；跨主机请求独立匹配，可能使用不同出口。[官方依据与范围](../research/XPeng-routing.md)。
 
 单个文件不包含完整分流方案中的前置保护和补充规则；组合使用时参考[有序规则](../config/rules.yaml)与[高级说明](../docs/advanced.md)。
 
