@@ -734,5 +734,9 @@
   "JiaxiaoYidiantong": {
     "path": "ruleset/JiaxiaoYidiantong.yaml",
     "behavior": "classical"
+  },
+  "Liulishuo": {
+    "path": "ruleset/Liulishuo.yaml",
+    "behavior": "classical"
   }
 }

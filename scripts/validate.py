@@ -7026,6 +7026,23 @@ def validate_jiaxiao_yidiantong(root: Path = ROOT) -> None:
     )
 
 
+def validate_liulishuo(root: Path = ROOT) -> None:
+    from public_app import validate_public_app
+
+    parse_policy_groups(root)
+    validate_public_app(
+        root, provider="Liulishuo", target="🗣️ 流利说·英语",
+        host="www.liulishuo.com",
+        controls=(
+            "liulishuo.com", "hybrid.liulishuo.com", "cdn.llscdn.com", "faas.llscdn.com",
+            "terms.liulishuo.com", "xiezuo.liulishuo.com", "weibo.com", "www.12377.cn",
+            "www.shjbzx.cn", "apps.apple.com", "cc-b.llscdn.com",
+            "m.liulishuo.com", "lls-payment.liulishuo.com", "pt.liulishuo.com",
+            "www.google-analytics.com", "static.hotjar.com",
+        ),
+    )
+
+
 def validate_tree(root: Path = ROOT) -> int:
     sources = json.loads((root / "sources.json").read_text(encoding="utf-8"))
     local_sources = json.loads((root / "local-rulesets.json").read_text(encoding="utf-8"))
@@ -7247,6 +7264,7 @@ def validate_tree(root: Path = ROOT) -> int:
     validate_xuetangx(root)
     validate_yangcong(root)
     validate_jiaxiao_yidiantong(root)
+    validate_liulishuo(root)
     validate_policy_group_runtime_fields(root)
     from generate_catalog import generate
     generate(root)

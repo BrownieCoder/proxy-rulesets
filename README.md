@@ -276,6 +276,7 @@
 | [学堂在线 / XuetangX](services/xuetangx.md) | 仅 www.xuetangx.com：学堂在线官网及同主机 App 下载介绍，不代表完整 App 流量。 | [获取地址](services/xuetangx.md#规则地址) · [查看规则](ruleset/XuetangX.yaml) |
 | [洋葱学园 / Yangcong Academy](services/yangcong.md) | 仅 yangcongxueyuan.com：洋葱学园官网及同主机多产品公开介绍，不代表完整 App 流量。 | [获取地址](services/yangcong.md#规则地址) · [查看规则](ruleset/Yangcong.yaml) |
 | [驾校一点通 / Jiaxiao Yidiantong](services/jiaxiao-yidiantong.md) | 仅 www.jxedt.com：驾校一点通官网及同主机驾考公开介绍，不代表完整 App 流量。 | [获取地址](services/jiaxiao-yidiantong.md#规则地址) · [查看规则](ruleset/JiaxiaoYidiantong.yaml) |
+| [流利说·英语 / Liulishuo English](services/liulishuo.md) | 仅 www.liulishuo.com：流利说·英语官网及同主机多产品介绍，不代表完整 App 流量。 | [获取地址](services/liulishuo.md#规则地址) · [查看规则](ruleset/Liulishuo.yaml) |
 
 ### 安全与基础
 
