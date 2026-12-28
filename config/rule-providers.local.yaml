@@ -776,3 +776,7 @@ rule-providers:
     type: file
     behavior: classical
     path: ./ruleset/Yicai.yaml
+  Tonghuashun:
+    type: file
+    behavior: classical
+    path: ./ruleset/Tonghuashun.yaml

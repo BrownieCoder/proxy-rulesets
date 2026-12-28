@@ -6786,6 +6786,25 @@ def validate_yicai(root: Path = ROOT) -> None:
     )
 
 
+def validate_tonghuashun(root: Path = ROOT) -> None:
+    from public_app import validate_public_app
+
+    parse_policy_groups(root)
+    validate_public_app(
+        root, provider="Tonghuashun", target="📈 同花顺",
+        host="m.10jqka.com.cn",
+        controls=(
+            "10jqka.com.cn", "www.10jqka.com.cn", "upass.10jqka.com.cn", "vote.10jqka.com.cn",
+            "t.10jqka.com.cn", "data.hexin.cn", "i.thsi.cn", "s.thsi.cn",
+            "thsf2e-etf-fund-catch.ai.yingfund.com", "ozone.10jqka.com.cn", "stock.10jqka.com.cn",
+            "fund.10jqka.com.cn", "goodsfu.10jqka.com.cn", "news.10jqka.com.cn",
+            "download.10jqka.com.cn", "job.10jqka.com.cn", "u.thsi.cn",
+            "itunes.apple.com", "a.myapp.com", "a.app.qq.com", "comment.10jqka.com.cn",
+            "hm.baidu.com",
+        ),
+    )
+
+
 def validate_tree(root: Path = ROOT) -> int:
     sources = json.loads((root / "sources.json").read_text(encoding="utf-8"))
     local_sources = json.loads((root / "local-rulesets.json").read_text(encoding="utf-8"))
@@ -6993,6 +7012,7 @@ def validate_tree(root: Path = ROOT) -> int:
     validate_southern_weekly(root)
     validate_cailian_press(root)
     validate_yicai(root)
+    validate_tonghuashun(root)
     validate_policy_group_runtime_fields(root)
     from generate_catalog import generate
     generate(root)

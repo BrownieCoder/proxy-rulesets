@@ -678,5 +678,9 @@
   "Yicai": {
     "path": "ruleset/Yicai.yaml",
     "behavior": "classical"
+  },
+  "Tonghuashun": {
+    "path": "ruleset/Tonghuashun.yaml",
+    "behavior": "classical"
   }
 }
