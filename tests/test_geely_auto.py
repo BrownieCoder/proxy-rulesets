@@ -15,5 +15,6 @@ class GeelyAutoContract(contract.PublicAppContract):
         "icon.geely.com", "job.geely.com", "preface.geely.com", "webapi.amap.com", "weibo.com",
         "www.beian.gov.cn", "www.iautocloud.com.cn", "xingyue.geely.com", "xy.geely.com",
         "zgh.com", "geely-app-prod.oss-cn-hangzhou.aliyuncs.com", "apps.apple.com",
+        "cpo.geely.com", "ubpdata.geely.com",
     )
     gate = staticmethod(validate_geely_auto)
