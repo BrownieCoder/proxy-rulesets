@@ -15,5 +15,7 @@ class HainanAirlinesContract(contract.PublicAppContract):
         "recruitment.hnair.com", "trip.hnair.com", "www.hainanairlines.com", "www.hnacargo.com",
         "www.hongkongairlines.com", "www.tianjin-air.com", "wza.hnair.com", "zzgq.hnair.com",
         "apps.apple.com",
+        "search.hnair.com", "www.wepoints.com.cn", "www.jdair.net", "www.luckyair.net",
+        "www.westair.cn", "www.fuzhou-air.cn",
     )
     gate = staticmethod(validate_hainan_airlines)

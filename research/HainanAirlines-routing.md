@@ -14,9 +14,17 @@
 
 ## 作用与边界
 
-官网精确主机全部路径随组，非原生 App 专属。裸域 `hnair.com` 保持独立匹配，未确认跳转。同主机的机票、值机与其他航司相关介绍也随组；其他航司的官网、另域移动版、会员、旅行、客服、货运及招聘等入口独立匹配。未查航班、登录、订票、值机或支付。未下载客户端或实测原生流量，不保证业务可用。 规则按主机匹配，不按 URL 路径或进程匹配；跨主机请求独立匹配，可能使用不同出口。
+官网精确主机全部路径随组，非原生 App 专属。裸域 `hnair.com` 保持独立匹配，未确认跳转。同主机的机票、值机与其他航司相关介绍也随组；其他航司的官网、另域移动版、会员、旅行、客服、货运及招聘等入口独立匹配。未查航班、登录、订票、值机或支付。未下载客户端或实测原生流量，不保证业务可用。 官网内的搜索入口随组，另域表单提交、积分商城及其他航司链接独立选路。 规则按主机匹配，不按 URL 路径或进程匹配；跨主机请求独立匹配，可能使用不同出口。
 
 基线离线首匹配为 `ChinaMax → 🇨🇳 China-Global`。新增规则位于隐私与劫持拦截、游戏和既有 App 之后，SiriAI 及通用规则之前；保留原有游戏回退和末尾 MATCH。只做离线域名首匹配验证，不包含真实 DNS、GeoIP、UDP 或设备端抓包。
+
+### 另域入口与静态证据
+
+2026-12-28 · [海南航空官网](https://www.hnair.com/)。首页搜索表单的 `action` 指向 search.hnair.com，积分商城链接指向 www.wepoints.com.cn；航司导航还列出 www.jdair.net、www.luckyair.net、www.westair.cn 和 www.fuzhou-air.cn。仅查看表单与链接，未提交搜索或进入商城、购票。
+
+新增排除对照（6 项）：下列结果以本 PR 原始提交与共同基线分别核对，两者一致，并非将这些主机加入分流。
+
+- `ChinaMax → 🇨🇳 China-Global`：`search.hnair.com`、`www.wepoints.com.cn`、`www.jdair.net`、`www.luckyair.net`、`www.westair.cn`、`www.fuzhou-air.cn`。
 
 以下为本 PR 单独对比该基线的排除结果；其他独立规则后续可能改变它们的首匹配。本组不接管这些主机。
 
@@ -27,4 +35,4 @@
 
 ## English scope
 
-Only the exact `www.hnair.com` website host is covered across all paths, not the entire native App. The bare host retains its route; no redirect was confirmed. The Hainan Airlines web host includes on-host flight, check-in and group-carrier content. Other airlines’ websites and separate mobile, loyalty, travel, service, cargo and recruitment hosts retain their routes. Flight search, sign-in, booking, check-in and payment were not tested. No client download or native traffic was tested. Matching is by exact host, not by URL path or process. Cross-host requests are routed independently. The default is DIRECT; neither native App coverage nor service availability is guaranteed.
+Only the exact `www.hnair.com` website host is covered across all paths, not the entire native App. The bare host retains its route; no redirect was confirmed. The Hainan Airlines web host includes on-host flight, check-in and group-carrier content. Other airlines’ websites and separate mobile, loyalty, travel, service, cargo and recruitment hosts retain their routes. Flight search, sign-in, booking, check-in and payment were not tested. No client download or native traffic was tested. The on-site search entry matches this group. Its off-host form destination, loyalty store and other airlines’ links retain their own routes. No form submission, redemption or booking was tested. Matching is by exact host, not by URL path or process. Cross-host requests are routed independently. The default is DIRECT; neither native App coverage nor service availability is guaranteed.
