@@ -19,7 +19,7 @@ https://raw.githubusercontent.com/BrownieCoder/proxy-rulesets/main/ruleset/NetEa
 
 推荐：**公开入口：默认直连，可选代理**。现有规则目标：`🎥 网易公开课`。共 **1 条**规则。
 
-`open.163.com` 全部路径随组，包括同主机多类课程、公开介绍和可能存在的账号或直播入口。另域隐私、移动版、会员、搜索、资源、网易云课堂和外部教育站各按原规则匹配，`music.163.com`、`you.163.com`、`www.zhihu.com` 保持网易云音乐、网易严选、知乎。未登录、播放、报名、付费、下载或实测原生流量。 规则按主机匹配，不按 URL 路径或进程匹配；跨主机请求独立匹配，可能使用不同出口。[官方依据与范围](../research/NetEaseOpenCourses-routing.md)。
+`open.163.com` 全部路径随组，包括同主机多类课程、公开介绍和可能存在的账号或直播入口。另域隐私、移动版、会员、搜索、资源、网易云课堂和外部教育站各按原规则匹配，`music.163.com`、`you.163.com`、`www.zhihu.com` 保持网易云音乐、网易严选、知乎。未登录、播放、报名、付费、下载或实测原生流量。 另域注册、账号组件和图片各自选路。`study.163.com`、`www.xuetangx.com` 在本 PR 单独验证时走 ChinaMax；同时启用 #198、#199 时分别进入网易云课堂、学堂在线组，仍不由公开课组接管。 规则按主机匹配，不按 URL 路径或进程匹配；跨主机请求独立匹配，可能使用不同出口。[官方依据与范围](../research/NetEaseOpenCourses-routing.md)。
 
 单个文件不包含完整分流方案中的前置保护和补充规则；组合使用时参考[有序规则](../config/rules.yaml)与[高级说明](../docs/advanced.md)。
 

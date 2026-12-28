@@ -15,5 +15,6 @@ class NetEaseOpenCoursesContract(contract.PublicAppContract):
         "m.open.163.com", "so.open.163.com", "v.163.com", "yuedu.163.com", "cidian.youdao.com",
         "fanyi.youdao.com", "www.xuetangx.com", "www.zhihu.com", "study.163.com", "music.163.com",
         "you.163.com", "apps.apple.com",
+        "zc.reg.163.com", "urswebzj.nosdn.127.net", "cms-bucket.ws.126.net",
     )
     gate = staticmethod(validate_netease_open_courses)
