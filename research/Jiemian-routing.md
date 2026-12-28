@@ -14,9 +14,21 @@
 
 ## 作用与边界
 
-仅精确主机 `www.jiemian.com` 的全部路径随组，包括同主机财经栏目、原创内容及可能存在的搜索、用户和会员入口，并非原生 App 专属。裸域 `jiemian.com` 首跳保持原策略，重定向至 www 后才进入本组。另域消息、英文版、图片、站点素材、友链媒体、社交与备案入口保持独立匹配。`news.qq.com` 仍走腾讯新闻，`weibo.com` 仍走微博。未登录、进入具体业务、订阅、下单、支付、下载或实测原生流量，不保证内容或服务可用。 规则按主机匹配，不按 URL 路径或进程匹配；跨主机请求独立匹配，可能使用不同出口。
+仅精确主机 `www.jiemian.com` 的全部路径随组，包括同主机财经栏目、原创内容及可能存在的搜索、用户和会员入口，并非原生 App 专属。裸域 `jiemian.com` 首跳保持原策略，重定向至 www 后才进入本组。另域消息、英文版、图片、站点素材、友链媒体、社交与备案入口保持独立匹配。`news.qq.com` 仍走腾讯新闻，`weibo.com` 仍走微博。未登录、进入具体业务、订阅、下单、支付、下载或实测原生流量，不保证内容或服务可用。 账号入口与其他资讯站独立选路，东方财富、今日头条仍各走原组。`www.cls.cn` 在本 PR 单独验证时保持 ChinaMax；与 #186 同时启用时由财联社组接管，不进入界面组。 规则按主机匹配，不按 URL 路径或进程匹配；跨主机请求独立匹配，可能使用不同出口。
 
 基线离线首匹配为 `ChinaMax → 🇨🇳 China-Global`。新增规则位于隐私与劫持拦截、游戏和既有 App 之后，SiriAI 及通用规则之前；保留原有游戏回退和末尾 MATCH。只做离线域名首匹配验证，不包含真实 DNS、GeoIP、UDP 或设备端抓包。
+
+### 另域入口与静态证据
+
+2026-12-28 · [界面新闻官网](https://www.jiemian.com/)。官网内联 `passport_url` 声明 passport.jiemian.com，实际导航另列 www.eastmoney.com、www.toutiao.com、www.cls.cn。后者也是 [财联社独立候选](https://github.com/BrownieCoder/proxy-rulesets/pull/186) 的精确入口。仅核对静态地址，未登录。
+
+新增排除对照（4 项）：下列结果以本 PR 原始提交与共同基线分别核对，两者一致，并非将这些主机加入分流。
+
+- `ChinaMax → 🇨🇳 China-Global`：`passport.jiemian.com`、`www.cls.cn`。
+- `EastMoney → 📈 东方财富`：`www.eastmoney.com`。
+- `Toutiao → 📰 今日头条`：`www.toutiao.com`。
+
+交叉核验（无合并）：`www.cls.cn` → #186 `📈 财联社`。仅在对应精确策略同时存在时才进入该组。当前排除断言只要求不进入本组，后续集成应以当时的 main 为准。
 
 以下为本 PR 单独对比该基线的排除结果；其他独立规则后续可能改变它们的首匹配。本组不接管这些主机。
 
@@ -28,4 +40,4 @@
 
 ## English scope
 
-Only the exact public host `www.jiemian.com` and all its paths are covered, including financial sections, original reporting and possible search, account and membership pages; it is not App-exclusive. The bare host retains its route before redirecting to www. Separate message, English-language, image, site-asset, external media, social and registration hosts keep their existing routes. `news.qq.com` and `weibo.com` retain Tencent News and Weibo respectively. No sign-in, business transactions, subscriptions, orders, payments, downloads or native App traffic were tested. Matching is by exact host, not by URL path or process. Cross-host requests are routed independently. The default is DIRECT; neither native App coverage nor service availability is guaranteed.
+Only the exact public host `www.jiemian.com` and all its paths are covered, including financial sections, original reporting and possible search, account and membership pages; it is not App-exclusive. The bare host retains its route before redirecting to www. Separate message, English-language, image, site-asset, external media, social and registration hosts keep their existing routes. `news.qq.com` and `weibo.com` retain Tencent News and Weibo respectively. No sign-in, business transactions, subscriptions, orders, payments, downloads or native App traffic were tested. Sign-in and news links match independently. East Money and Toutiao keep their groups. `www.cls.cn` retains ChinaMax in this PR alone and goes to the Cailian Press group when #186 is also enabled, never Jiemian. No sign-in was attempted. Matching is by exact host, not by URL path or process. Cross-host requests are routed independently. The default is DIRECT; neither native App coverage nor service availability is guaranteed.
