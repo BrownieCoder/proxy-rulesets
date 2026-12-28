@@ -6528,6 +6528,22 @@ def validate_gaotu(root: Path = ROOT) -> None:
     )
 
 
+def validate_netease_cloud_classroom(root: Path = ROOT) -> None:
+    from public_app import validate_public_app
+
+    parse_policy_groups(root)
+    validate_public_app(
+        root, provider="NetEaseCloudClassroom", target="🎓 网易云课堂",
+        host="study.163.com",
+        controls=(
+            "163.com", "www.163.com", "mooc.study.163.com", "chat.study.163.com", "ai.youdao.com",
+            "edu-cms.nosdn.127.net", "edu-image.nosdn.127.net", "icon.nosdn.127.net",
+            "s2.stu.126.net", "s.stu.126.net", "mc.stu.126.net", "itunes.apple.com", "weibo.com",
+            "www.icourse163.org", "open.163.com", "music.163.com", "you.163.com", "apps.apple.com",
+        ),
+    )
+
+
 def validate_tree(root: Path = ROOT) -> int:
     sources = json.loads((root / "sources.json").read_text(encoding="utf-8"))
     local_sources = json.loads((root / "local-rulesets.json").read_text(encoding="utf-8"))
@@ -6720,6 +6736,7 @@ def validate_tree(root: Path = ROOT) -> int:
     validate_china_southern(root)
     validate_netease_yanxuan(root)
     validate_gaotu(root)
+    validate_netease_cloud_classroom(root)
     validate_policy_group_runtime_fields(root)
     from generate_catalog import generate
     generate(root)
