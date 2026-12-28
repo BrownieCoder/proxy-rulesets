@@ -816,3 +816,7 @@ rule-providers:
     type: file
     behavior: classical
     path: ./ruleset/NetEaseOpenCourses.yaml
+  NetEaseCloudClassroom:
+    type: file
+    behavior: classical
+    path: ./ruleset/NetEaseCloudClassroom.yaml

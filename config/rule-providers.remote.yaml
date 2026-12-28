@@ -1224,3 +1224,9 @@ rule-providers:
     url: https://raw.githubusercontent.com/BrownieCoder/proxy-rulesets/main/ruleset/NetEaseOpenCourses.yaml
     interval: 86400
     path: ./ruleset-cache/NetEaseOpenCourses.yaml
+  NetEaseCloudClassroom:
+    type: http
+    behavior: classical
+    url: https://raw.githubusercontent.com/BrownieCoder/proxy-rulesets/main/ruleset/NetEaseCloudClassroom.yaml
+    interval: 86400
+    path: ./ruleset-cache/NetEaseCloudClassroom.yaml
