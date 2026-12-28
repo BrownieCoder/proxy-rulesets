@@ -18,3 +18,23 @@ class TonghuashunContract(contract.PublicAppContract):
         "itunes.apple.com", "a.myapp.com", "a.app.qq.com", "comment.10jqka.com.cn", "hm.baidu.com",
     )
     gate = staticmethod(validate_tonghuashun)
+
+    def _assert_store_first_match(self):
+        ordered, models = self._current_model()
+        self.assertEqual(self._route("itunes.apple.com", ordered, models), ("Apple", "🍎 Apple"))
+
+    def test_store_keeps_apple_provider_and_policy(self):
+        self._assert_store_first_match()
+
+    def test_store_detects_an_earlier_direct_override(self):
+        marker = "  - RULE-SET,Apple,🍎 Apple\n"
+        source = self.read(contract.ROUTES)
+        self.assertEqual(source.count(marker), 1)
+        # Only change the disposable fixture. Skipping Tonghuashun alone cannot detect this.
+        override = "  - DOMAIN,itunes.apple.com,DIRECT\n"
+        self.write(contract.ROUTES, source.replace(marker, override + marker))
+        ordered, models = self._current_model()
+        self.assertEqual(self._route("itunes.apple.com", ordered, models),
+                         ("DOMAIN,itunes.apple.com", "DIRECT"))
+        with self.assertRaises(AssertionError):
+            self._assert_store_first_match()
