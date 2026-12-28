@@ -6539,6 +6539,8 @@ def validate_liulishuo(root: Path = ROOT) -> None:
             "liulishuo.com", "hybrid.liulishuo.com", "cdn.llscdn.com", "faas.llscdn.com",
             "terms.liulishuo.com", "xiezuo.liulishuo.com", "weibo.com", "www.12377.cn",
             "www.shjbzx.cn", "apps.apple.com", "cc-b.llscdn.com",
+            "m.liulishuo.com", "lls-payment.liulishuo.com", "pt.liulishuo.com",
+            "www.google-analytics.com", "static.hotjar.com",
         ),
     )
 

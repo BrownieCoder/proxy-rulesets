@@ -1581,7 +1581,7 @@
     "category": "教育",
     "description": "仅 www.liulishuo.com：流利说·英语官网及同主机多产品介绍，不代表完整 App 流量。",
     "policyLabel": "公开入口：默认直连，可选代理",
-    "warning": "`www.liulishuo.com` 全部路径随组，包含同主机多款语言产品、企业培训及可能存在的账号或学习入口，不专属于单款 App。裸域未见服务端跳转，另域隐私、条款、写作、资源和外部网站分别匹配，`weibo.com` 仍走微博。未登录、录音、评测、上课、购买、下载或实测原生流量。 规则按主机匹配，不按 URL 路径或进程匹配；跨主机请求独立匹配，可能使用不同出口。[官方依据与范围](../research/Liulishuo-routing.md)。"
+    "warning": "`www.liulishuo.com` 全部路径随组，包含同主机多款语言产品、企业培训及可能存在的账号或学习入口，不专属于单款 App。裸域根页的 HTTP 首次响应未见服务端跳转，另域隐私、条款、写作、资源和外部网站分别匹配，`weibo.com` 仍走微博。未登录、录音、评测、上课、购买、下载或实测原生流量。 HTTP 200 且无 Location 仅说明没有服务端跳转。若 Android、iPhone 或 mobile 条件触发 `location.replace`，www 首请求进入流利说组，保留原路径和查询串的移动落地 m.liulishuo.com 及裸域仍走 ChinaMax。二维码另域独立匹配，www 声明的两项统计主机仍被 Privacy 拒绝。 规则按主机匹配，不按 URL 路径或进程匹配；跨主机请求独立匹配，可能使用不同出口。[官方依据与范围](../research/Liulishuo-routing.md)。"
   },
   {
     "id": "privacy",

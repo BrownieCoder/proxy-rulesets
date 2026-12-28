@@ -13,9 +13,18 @@
 
 ## 作用与边界
 
-`www.liulishuo.com` 全部路径随组，包含同主机多款语言产品、企业培训及可能存在的账号或学习入口，不专属于单款 App。裸域未见服务端跳转，另域隐私、条款、写作、资源和外部网站分别匹配，`weibo.com` 仍走微博。未登录、录音、评测、上课、购买、下载或实测原生流量。 规则按主机匹配，不按 URL 路径或进程匹配；跨主机请求独立匹配，可能使用不同出口。
+`www.liulishuo.com` 全部路径随组，包含同主机多款语言产品、企业培训及可能存在的账号或学习入口，不专属于单款 App。裸域根页的 HTTP 首次响应未见服务端跳转，另域隐私、条款、写作、资源和外部网站分别匹配，`weibo.com` 仍走微博。未登录、录音、评测、上课、购买、下载或实测原生流量。 HTTP 200 且无 Location 仅说明没有服务端跳转。若 Android、iPhone 或 mobile 条件触发 `location.replace`，www 首请求进入流利说组，保留原路径和查询串的移动落地 m.liulishuo.com 及裸域仍走 ChinaMax。二维码另域独立匹配，www 声明的两项统计主机仍被 Privacy 拒绝。 规则按主机匹配，不按 URL 路径或进程匹配；跨主机请求独立匹配，可能使用不同出口。
 
 基线离线首匹配为 `ChinaMax → 🇨🇳 China-Global`。新增规则位于隐私与劫持拦截、游戏和既有 App 之后，SiriAI 及通用规则之前；保留原有游戏回退和末尾 MATCH。只做离线域名首匹配验证，不包含真实 DNS、GeoIP、UDP 或设备端抓包。
+
+### 另域入口与静态证据
+
+2026-12-28 · [流利说 www 首页](https://www.liulishuo.com/)、[裸域首页](https://liulishuo.com/)。www 与裸域首页的首次 HTTP 响应均为 200、无 Location。两页内联代码若检测到 Android、iPhone 或 mobile 标识，会通过 `location.replace` 指向 m.liulishuo.com，并拼接原路径与查询串；仅检查代码，未执行跳转。裸域二维码静态声明另指 lls-payment.liulishuo.com、pt.liulishuo.com；www 页另列 www.google-analytics.com、static.hotjar.com 统计脚本。未扫码、支付或加载脚本。
+
+新增排除对照（5 项）：下列结果以本 PR 原始提交与共同基线分别核对，两者一致，并非将这些主机加入分流。
+
+- `ChinaMax → 🇨🇳 China-Global`：`m.liulishuo.com`、`lls-payment.liulishuo.com`、`pt.liulishuo.com`。
+- `Privacy → REJECT`：`www.google-analytics.com`、`static.hotjar.com`。
 
 以下为本 PR 单独对比该基线的排除结果；其他独立规则后续可能改变它们的首匹配。本组不接管这些主机。
 
@@ -27,4 +36,4 @@
 
 ## English scope
 
-All paths on `www.liulishuo.com` match, including other language products, corporate learning and possible account or study pages. The bare host did not redirect. Separate privacy, terms, writing, resource and external hosts retain their routes, including Weibo for `weibo.com`. No sign-in, audio recording, assessments, classes, purchases, downloads or native traffic tested. Matching is by exact host, not by URL path or process. Cross-host requests are routed independently. The default is DIRECT; neither native App coverage nor service availability is guaranteed.
+All paths on `www.liulishuo.com` match, including other language products, corporate learning and possible account or study pages. The initial bare-host HTTP response did not redirect. Separate privacy, terms, writing, resource and external hosts retain their routes, including Weibo for `weibo.com`. No sign-in, audio recording, assessments, classes, purchases, downloads or native traffic tested. HTTP 200 without Location describes the server response only. If the Android, iPhone or mobile branch runs, `location.replace` targets m.liulishuo.com with the original path and query. The www request matches Liulishuo; the mobile destination and bare host retain ChinaMax. QR destinations route separately and Privacy rejects both declared analytics hosts. No scripts, QR scans or payments were executed. Matching is by exact host, not by URL path or process. Cross-host requests are routed independently. The default is DIRECT; neither native App coverage nor service availability is guaranteed.
