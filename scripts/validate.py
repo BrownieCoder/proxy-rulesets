@@ -6542,6 +6542,7 @@ def validate_caixin(root: Path = ROOT) -> None:
             "weekly.caixin.com", "user.caixin.com", "mall.caixin.com", "img.caixin.com",
             "files.caixin.com", "cxdata.caixin.com", "entities.caixin.com", "www.caixinglobal.com",
             "caixindata.com",
+            "gateway.caixin.com", "tjs.sjs.sinajs.cn", "dup.baidustatic.com",
         ),
     )
 

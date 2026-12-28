@@ -15,5 +15,6 @@ class CaixinContract(contract.PublicAppContract):
         "stock.caixin.com", "blog.caixin.com", "en.caixin.com", "weekly.caixin.com",
         "user.caixin.com", "mall.caixin.com", "img.caixin.com", "files.caixin.com",
         "cxdata.caixin.com", "entities.caixin.com", "www.caixinglobal.com", "caixindata.com",
+        "gateway.caixin.com", "tjs.sjs.sinajs.cn", "dup.baidustatic.com",
     )
     gate = staticmethod(validate_caixin)
