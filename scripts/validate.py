@@ -6528,6 +6528,302 @@ def validate_gaotu(root: Path = ROOT) -> None:
     )
 
 
+def validate_zto(root: Path = ROOT) -> None:
+    from public_app import validate_public_app
+
+    parse_policy_groups(root)
+    validate_public_app(
+        root, provider="ZTO", target="📦 中通快递",
+        host="www.zto.com",
+        controls=(
+            "zto.com", "api.map.baidu.com", "beian.miit.gov.cn", "cdn.dingxiang-inc.com",
+            "en.zto.com", "fscdn.zto.com", "hm.baidu.com", "res.wx.qq.com", "tuxi.com",
+            "www.zto-airlines.com", "www.zto56.com", "www.ztocc.com", "www.ztocwst.com",
+            "www.ztofinance.com", "www.ztoglobal.com", "www.ztopay.com.cn", "ztozy.com",
+            "yundadan-im-extend.zto.com", "apps.apple.com",
+            "hdgateway.zto.com", "mapi.zto.com", "fs.zto.com", "file-storage.gw.zt-express.com",
+            "my.zto.com", "official-pc-web.ztosys.com", "official-usercenter-web.ztosys.com",
+        ),
+    )
+
+
+def validate_bth_hotels(root: Path = ROOT) -> None:
+    from public_app import validate_public_app
+
+    parse_policy_groups(root)
+    validate_public_app(
+        root, provider="BTHHotels", target="🏨 首旅如家",
+        host="www.bthhotels.com",
+        controls=(
+            "bthhotels.com", "activity.bthhotels.com", "api.map.baidu.com", "beian.miit.gov.cn",
+            "eps.bthhotels.com", "ir.bthhotels.com", "login2.bthhotels.com", "s22.cnzz.com",
+            "sl-xcx-front.homeinns.com", "webapi.amap.com", "webimgs.bthhotels.com",
+            "www.beian.gov.cn", "app.homeinns.com", "apps.apple.com",
+            "www.google-analytics.com", "hm.baidu.com",
+        ),
+    )
+
+
+def validate_hainan_airlines(root: Path = ROOT) -> None:
+    from public_app import validate_public_app
+
+    parse_policy_groups(root)
+    validate_public_app(
+        root, provider="HainanAirlines", target="✈️ 海南航空",
+        host="www.hnair.com",
+        controls=(
+            "hnair.com", "ccgn.hnair.com", "csp.hnair.com", "dkh.hnair.com", "espb2b.hnair.com",
+            "ffp.hnair.com", "gt.hnair.com", "im.hnair.com", "m.hnair.com", "new.hnair.com",
+            "recruitment.hnair.com", "trip.hnair.com", "www.hainanairlines.com",
+            "www.hnacargo.com", "www.hongkongairlines.com", "www.tianjin-air.com", "wza.hnair.com",
+            "zzgq.hnair.com", "apps.apple.com",
+            "search.hnair.com", "www.wepoints.com.cn", "www.jdair.net", "www.luckyair.net",
+            "www.westair.cn", "www.fuzhou-air.cn",
+        ),
+    )
+
+
+def validate_spring_airlines(root: Path = ROOT) -> None:
+    from public_app import validate_public_app
+
+    parse_policy_groups(root)
+    validate_public_app(
+        root, provider="SpringAirlines", target="✈️ 春秋航空",
+        host="www.ch.com",
+        controls=(
+            "ch.com", "account.ch.com", "ajax.springairlines.com", "appmedia.springairlines.com",
+            "ask.ch.com", "b2b.ch.com", "castatic.fengkongcloud.cn", "en.ch.com", "flights.ch.com",
+            "gds-openapi.springairlines.com", "help.ch.com", "hk.ch.com", "job.ch.com",
+            "jp.ch.com", "kr.ch.com", "media.springairlines.com", "money.ch.com", "news.ch.com",
+            "pages.ch.com", "static.geetest.com", "th.ch.com", "trip.ch.com", "apps.apple.com",
+            "passport.ch.com", "cms.ch.com", "www.springtour.com",
+        ),
+    )
+
+
+def validate_xpeng(root: Path = ROOT) -> None:
+    from public_app import validate_public_app
+
+    parse_policy_groups(root)
+    validate_public_app(
+        root, provider="XPeng", target="🚗 小鹏汽车",
+        host="www.xiaopeng.com",
+        controls=(
+            "xiaopeng.com", "bbs.xiaopeng.com", "beian.miit.gov.cn", "cn.aridge.com",
+            "events.xiaopeng.com", "ir.xiaopeng.com", "s.xiaopeng.com", "security.xiaopeng.com",
+            "sip.xiaopeng.com", "store.xiaopeng.com", "vd.xiaopeng.com", "weibo.com",
+            "www.beian.gov.cn", "xiaopeng.jobs.feishu.cn", "xps01.xiaopeng.com", "apps.apple.com",
+            "xps11.xiaopeng.com",
+        ),
+    )
+
+
+def validate_li_auto(root: Path = ROOT) -> None:
+    from public_app import validate_public_app
+
+    parse_policy_groups(root)
+    validate_public_app(
+        root, provider="LiAuto", target="🚙 理想汽车",
+        host="www.lixiang.com",
+        controls=(
+            "lixiang.com", "beian.miit.gov.cn", "ir.lixiang.com", "p.ampmake.com", "s.ampmake.com",
+            "weibo.com", "www.beian.gov.cn", "apps.apple.com",
+            "api-web.lixiang.com", "live-status.ampmake.com",
+        ),
+    )
+
+
+def validate_yunmanman(root: Path = ROOT) -> None:
+    from public_app import validate_public_app
+
+    parse_policy_groups(root)
+    validate_public_app(
+        root, provider="Yunmanman", target="🚚 运满满货主",
+        host="www.ymm56.com",
+        controls=(
+            "ymm56.com", "beian.miit.gov.cn", "imagecdn.ymm56.com", "jobs.fulltruckalliance.com",
+            "m.ymm56.com", "qiye.ymm56.com", "static.ymm56.com", "www.12377.cn",
+            "www.beian.gov.cn", "www.fulltruckalliance.com", "www.ymm-ccl.com", "static.56qq.com",
+            "apps.apple.com",
+            "mbd.baidu.com", "haokan.baidu.com", "v.qq.com", "image.ymm56.com",
+            "ymm.oss-cn-hangzhou.aliyuncs.com", "maliang.ymm56.com",
+        ),
+    )
+
+
+def validate_geely_auto(root: Path = ROOT) -> None:
+    from public_app import validate_public_app
+
+    parse_policy_groups(root)
+    validate_public_app(
+        root, provider="GeelyAuto", target="🚘 吉利汽车",
+        host="www.geely.com",
+        controls=(
+            "geely.com", "app.geely.com", "beian.miit.gov.cn", "binyue.geely.com",
+            "boyue.geely.com", "dh.geely.com", "dm30webimages.geely.com", "geely-h5.geely.com",
+            "haoyue.geely.com", "icon.geely.com", "job.geely.com", "preface.geely.com",
+            "webapi.amap.com", "weibo.com", "www.beian.gov.cn", "www.iautocloud.com.cn",
+            "xingyue.geely.com", "xy.geely.com", "zgh.com",
+            "geely-app-prod.oss-cn-hangzhou.aliyuncs.com", "apps.apple.com",
+            "cpo.geely.com", "ubpdata.geely.com",
+        ),
+    )
+
+
+def validate_luckin_coffee(root: Path = ROOT) -> None:
+    from public_app import validate_public_app
+
+    parse_policy_groups(root)
+    validate_public_app(
+        root, provider="LuckinCoffee", target="☕ 瑞幸咖啡",
+        host="www.lkcoffee.com",
+        controls=(
+            "lkcoffee.com", "beian.miit.gov.cn", "corp.lkcoffee.com", "investor.lkcoffee.com",
+            "s2.luckincoffeecdn.com", "unpkg.luckincoffeecdn.com", "www.beian.gov.cn",
+            "m.lkcoffee.com", "apps.apple.com",
+            "wap.luckincoffeecdn.com", "res.wx.qq.com", "hm.baidu.com",
+        ),
+    )
+
+
+def validate_sichuan_airlines(root: Path = ROOT) -> None:
+    from public_app import validate_public_app
+
+    parse_policy_groups(root)
+    validate_public_app(
+        root, provider="SichuanAirlines", target="✈️ 四川航空",
+        host="www.sichuanair.com",
+        controls=(
+            "sichuanair.com", "app.gpticket.org", "beian.miit.gov.cn", "bid.sichuanair.com",
+            "flights.sichuanair.com", "news.sichuanair.com", "s.sichuanair.com",
+            "salg-sichuanair.com", "serviceapp.sichuanair.com", "shop40741053.m.youzan.com",
+            "vip.sichuanair.com", "weibo.com", "www.beian.gov.cn", "zhaopin.sichuanair.com",
+            "m.sichuanair.com", "apps.apple.com",
+            "global.sichuanair.com", "rcs.sichuanair.com",
+        ),
+    )
+
+
+def validate_the_paper(root: Path = ROOT) -> None:
+    from public_app import validate_public_app
+
+    parse_policy_groups(root)
+    validate_public_app(
+        root, provider="ThePaper", target="📰 澎湃新闻",
+        host="www.thepaper.cn",
+        controls=(
+            "thepaper.cn", "m.thepaper.cn", "imgpai.thepaper.cn", "apps.apple.com", "o.alicdn.com",
+            "v.yunaq.com", "www.sixthtone.com", "www.pai-tech.net", "www.ipshanghai.cn",
+            "www.douyin.com", "weibo.com", "beian.miit.gov.cn",
+            "audios.thepaper.cn", "cloudvideo.thepaper.cn", "app.thepaper.cn", "image.thepaper.cn",
+            "hm.baidu.com",
+        ),
+    )
+
+
+def validate_jiemian(root: Path = ROOT) -> None:
+    from public_app import validate_public_app
+
+    parse_policy_groups(root)
+    validate_public_app(
+        root, provider="Jiemian", target="🗞️ 界面新闻",
+        host="www.jiemian.com",
+        controls=(
+            "jiemian.com", "a.jiemian.com", "en.jiemian.com", "img.jiemian.com", "res.jiemian.com",
+            "news.qq.com", "news.sohu.com", "news.baidu.com", "wallstreetcn.com", "36kr.com",
+            "weibo.com", "www.12377.cn", "beian.miit.gov.cn",
+            "passport.jiemian.com", "www.eastmoney.com", "www.toutiao.com", "www.cls.cn",
+        ),
+    )
+
+
+def validate_southern_weekly(root: Path = ROOT) -> None:
+    from public_app import validate_public_app
+
+    parse_policy_groups(root)
+    validate_public_app(
+        root, provider="SouthernWeekly", target="🗞️ 南方周末",
+        host="www.infzm.com",
+        controls=(
+            "infzm.com", "csr.infzm.com", "images.infzm.com", "passport.infzm.com",
+            "www.nfpeople.com", "www.oeeee.com", "www.southcn.com", "at.alicdn.com",
+            "s96.cnzz.com", "weibo.com", "www.21jingji.com", "beian.miit.gov.cn",
+            "static.nfzmy.com", "open.weixin.qq.com", "connect.qq.com", "open.weibo.com",
+            "developer.umeng.com",
+        ),
+    )
+
+
+def validate_cailian_press(root: Path = ROOT) -> None:
+    from public_app import validate_public_app
+
+    parse_policy_groups(root)
+    validate_public_app(
+        root, provider="CailianPress", target="📈 财联社",
+        host="www.cls.cn",
+        controls=(
+            "cls.cn", "image.cls.cn", "cdnjs.cls.cn", "wwwjs.cls.cn", "fisbaobei.ifcert.cn",
+            "www.zhipin.com", "www.shjbzx.cn", "beian.miit.gov.cn", "www.beian.gov.cn",
+            "open.weixin.qq.com", "m.weibo.cn", "developer.huawei.com",
+            "m.cls.cn", "iav.cailianpress.com", "api3.cls.cn", "img.cls.cn",
+            "image.cailianpress.com",
+        ),
+    )
+
+
+def validate_yicai(root: Path = ROOT) -> None:
+    from public_app import validate_public_app
+
+    parse_policy_groups(root)
+    validate_public_app(
+        root, provider="Yicai", target="📈 第一财经",
+        host="www.yicai.com",
+        controls=(
+            "yicai.com", "m.yicai.com", "imgcdn.yicai.com", "liuyan.www.gov.cn", "o.alicdn.com",
+            "www.googletagmanager.com", "developer.umeng.com", "www.zhihu.com", "apps.apple.com",
+            "audiocdn.yicai.com", "vms1.yicai.com", "ycalvod.yicai.com", "wenhai.yicai.com",
+        ),
+    )
+
+
+def validate_tonghuashun(root: Path = ROOT) -> None:
+    from public_app import validate_public_app
+
+    parse_policy_groups(root)
+    validate_public_app(
+        root, provider="Tonghuashun", target="📈 同花顺",
+        host="m.10jqka.com.cn",
+        controls=(
+            "10jqka.com.cn", "www.10jqka.com.cn", "upass.10jqka.com.cn", "vote.10jqka.com.cn",
+            "t.10jqka.com.cn", "data.hexin.cn", "i.thsi.cn", "s.thsi.cn",
+            "thsf2e-etf-fund-catch.ai.yingfund.com", "ozone.10jqka.com.cn", "stock.10jqka.com.cn",
+            "fund.10jqka.com.cn", "goodsfu.10jqka.com.cn", "news.10jqka.com.cn",
+            "download.10jqka.com.cn", "job.10jqka.com.cn", "u.thsi.cn",
+            "itunes.apple.com", "a.myapp.com", "a.app.qq.com", "comment.10jqka.com.cn",
+            "hm.baidu.com",
+        ),
+    )
+
+
+def validate_caixin(root: Path = ROOT) -> None:
+    from public_app import validate_public_app
+
+    parse_policy_groups(root)
+    validate_public_app(
+        root, provider="Caixin", target="📰 财新",
+        host="www.caixin.com",
+        controls=(
+            "caixin.com", "corp.caixin.com", "m.caixin.com", "m.corp.caixin.com",
+            "m.nei.caixin.com", "mobile.caixin.com", "download.caixin.com", "finance.caixin.com",
+            "economy.caixin.com", "stock.caixin.com", "blog.caixin.com", "en.caixin.com",
+            "weekly.caixin.com", "user.caixin.com", "mall.caixin.com", "img.caixin.com",
+            "files.caixin.com", "cxdata.caixin.com", "entities.caixin.com", "www.caixinglobal.com",
+            "caixindata.com",
+            "gateway.caixin.com", "tjs.sjs.sinajs.cn", "dup.baidustatic.com",
+        ),
+    )
+
+
 def validate_douguo(root: Path = ROOT) -> None:
     from public_app import validate_public_app
 
@@ -6736,6 +7032,23 @@ def validate_tree(root: Path = ROOT) -> int:
     validate_china_southern(root)
     validate_netease_yanxuan(root)
     validate_gaotu(root)
+    validate_zto(root)
+    validate_bth_hotels(root)
+    validate_hainan_airlines(root)
+    validate_spring_airlines(root)
+    validate_xpeng(root)
+    validate_li_auto(root)
+    validate_yunmanman(root)
+    validate_geely_auto(root)
+    validate_luckin_coffee(root)
+    validate_sichuan_airlines(root)
+    validate_the_paper(root)
+    validate_jiemian(root)
+    validate_southern_weekly(root)
+    validate_cailian_press(root)
+    validate_yicai(root)
+    validate_tonghuashun(root)
+    validate_caixin(root)
     validate_douguo(root)
     validate_policy_group_runtime_fields(root)
     from generate_catalog import generate
