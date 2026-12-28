@@ -6541,6 +6541,7 @@ def validate_sichuan_airlines(root: Path = ROOT) -> None:
             "salg-sichuanair.com", "serviceapp.sichuanair.com", "shop40741053.m.youzan.com",
             "vip.sichuanair.com", "weibo.com", "www.beian.gov.cn", "zhaopin.sichuanair.com",
             "m.sichuanair.com", "apps.apple.com",
+            "global.sichuanair.com", "rcs.sichuanair.com",
         ),
     )
 

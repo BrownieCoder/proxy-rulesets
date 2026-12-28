@@ -14,9 +14,17 @@
 
 ## 作用与边界
 
-官网精确主机全部路径随组，非原生 App 专属。裸域 `sichuanair.com` 保持独立匹配，未确认跳转。同主机所有语言、机票、值机及政策介绍路径随组；另域移动隐私、会员、航班、服务、招聘、招标与第三方链接独立匹配。未查航班、登录、订票、值机、支付或提交表单。未下载客户端或实测原生流量，不保证业务可用。 规则按主机匹配，不按 URL 路径或进程匹配；跨主机请求独立匹配，可能使用不同出口。
+官网精确主机全部路径随组，非原生 App 专属。裸域 `sichuanair.com` 保持独立匹配，未确认跳转。同主机所有语言、机票、值机及政策介绍路径随组；另域移动隐私、会员、航班、服务、招聘、招标与第三方链接独立匹配。未查航班、登录、订票、值机、支付或提交表单。未下载客户端或实测原生流量，不保证业务可用。 `www.sichuanair.com/about-privacy.html` 属于同主机范围；海外官网及另域风控声明各自选路。既有会员主机仍独立匹配。 规则按主机匹配，不按 URL 路径或进程匹配；跨主机请求独立匹配，可能使用不同出口。
 
 基线离线首匹配为 `ChinaMax → 🇨🇳 China-Global`。新增规则位于隐私与劫持拦截、游戏和既有 App 之后，SiriAI 及通用规则之前；保留原有游戏回退和末尾 MATCH。只做离线域名首匹配验证，不包含真实 DNS、GeoIP、UDP 或设备端抓包。
+
+### 另域入口与静态证据
+
+2026-12-28 · [四川航空公开政策](https://www.sichuanair.com/about-privacy.html)、[四川航空官网](https://www.sichuanair.com/)。[川航公开政策 PDF，第 1 页](https://www.sichuanair.com/3utcms/webfile/pdf/202604.pdf#page=1) 在适用范围中明确写出海外官网 global.sichuanair.com。另核对官网政策入口，本次静态 HTML 未直接定位该域名；以独立可读的政策原文为据。官网首页风控配置声明 rcs.sichuanair.com，未请求相关服务。
+
+新增排除对照（2 项）：下列结果以本 PR 原始提交与共同基线分别核对，两者一致，并非将这些主机加入分流。
+
+- `ChinaMax → 🇨🇳 China-Global`：`global.sichuanair.com`、`rcs.sichuanair.com`。
 
 以下为本 PR 单独对比该基线的排除结果；其他独立规则后续可能改变它们的首匹配。本组不接管这些主机。
 
@@ -28,4 +36,4 @@
 
 ## English scope
 
-Only the exact `www.sichuanair.com` website host is covered across all paths, not the entire native App. The bare host retains its route; no redirect was confirmed. All paths on the Sichuan Airlines website, including locale, ticket, check-in and policy pages, follow the group. Separate mobile privacy, loyalty, flight, service, recruiting, tender and third-party hosts retain their routes. Flight searches, sign-in, booking, check-in, payment and form submission were not tested. No client download or native traffic was tested. Matching is by exact host, not by URL path or process. Cross-host requests are routed independently. The default is DIRECT; neither native App coverage nor service availability is guaranteed.
+Only the exact `www.sichuanair.com` website host is covered across all paths, not the entire native App. The bare host retains its route; no redirect was confirmed. All paths on the Sichuan Airlines website, including locale, ticket, check-in and policy pages, follow the group. Separate mobile privacy, loyalty, flight, service, recruiting, tender and third-party hosts retain their routes. Flight searches, sign-in, booking, check-in, payment and form submission were not tested. No client download or native traffic was tested. The on-host `/about-privacy.html` entry matches this group. The overseas website listed in the official policy document, separate risk-control declaration and loyalty site retain their routes. No risk check or airline transaction was performed. Matching is by exact host, not by URL path or process. Cross-host requests are routed independently. The default is DIRECT; neither native App coverage nor service availability is guaranteed.

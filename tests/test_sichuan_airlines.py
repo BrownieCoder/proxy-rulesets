@@ -15,5 +15,6 @@ class SichuanAirlinesContract(contract.PublicAppContract):
         "serviceapp.sichuanair.com", "shop40741053.m.youzan.com", "vip.sichuanair.com",
         "weibo.com", "www.beian.gov.cn", "zhaopin.sichuanair.com", "m.sichuanair.com",
         "apps.apple.com",
+        "global.sichuanair.com", "rcs.sichuanair.com",
     )
     gate = staticmethod(validate_sichuan_airlines)
