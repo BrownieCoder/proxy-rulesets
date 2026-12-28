@@ -1,0 +1,3 @@
+# 南方周末：仅公开入口的精确主机。
+payload:
+  - DOMAIN,www.infzm.com

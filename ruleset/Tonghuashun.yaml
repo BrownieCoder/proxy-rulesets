@@ -1,0 +1,3 @@
+# 同花顺：仅公开入口的精确主机。
+payload:
+  - DOMAIN,m.10jqka.com.cn
