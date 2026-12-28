@@ -19,7 +19,7 @@ https://raw.githubusercontent.com/BrownieCoder/proxy-rulesets/main/ruleset/MaiMe
 
 推荐：**公开入口：默认直连，可选代理**。现有规则目标：`🧠 墨墨背单词`。共 **1 条**规则。
 
-`www.maimemo.com` 全部路径随组，包括政策、学习介绍及可能存在的账号、词库、测试与购买入口。裸域本次无跳转，另域公开链接、接口声明和安装资源均独立匹配，`itunes.apple.com` 保持 Apple。未登录、测词、查询词库、调用接口、购买、下载或实测原生流量。 规则按主机匹配，不按 URL 路径或进程匹配；跨主机请求独立匹配，可能使用不同出口。[官方依据与范围](../research/MaiMemo-routing.md)。
+`www.maimemo.com` 全部路径随组，包括政策、学习介绍及可能存在的账号、词库、测试与购买入口。裸域本次无跳转，另域公开链接、接口声明和安装资源均独立匹配，`itunes.apple.com` 保持 Apple。未登录、测词、查询词库、调用接口、购买、下载或实测原生流量。 同主机 `/pages/openapi-demo/` 开放接口演示页随组；另域帮助、开放平台、账号签发与图片资源分别选路。 规则按主机匹配，不按 URL 路径或进程匹配；跨主机请求独立匹配，可能使用不同出口。[官方依据与范围](../research/MaiMemo-routing.md)。
 
 单个文件不包含完整分流方案中的前置保护和补充规则；组合使用时参考[有序规则](../config/rules.yaml)与[高级说明](../docs/advanced.md)。
 

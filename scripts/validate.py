@@ -6538,6 +6538,8 @@ def validate_maimemo(root: Path = ROOT) -> None:
         controls=(
             "maimemo.com", "app.eduyun.cn", "tc-apis.maimemo.com", "cdn-by.maimemo.com",
             "itunes.apple.com", "api.maimemo.com", "apps.apple.com",
+            "memodocs.maimemo.com", "open.maimemo.com", "accounts.maimemo.com",
+            "memodocs-files.maimemo.com",
         ),
     )
 
