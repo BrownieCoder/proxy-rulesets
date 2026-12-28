@@ -690,5 +690,9 @@
   "Douguo": {
     "path": "ruleset/Douguo.yaml",
     "behavior": "classical"
+  },
+  "Guazi": {
+    "path": "ruleset/Guazi.yaml",
+    "behavior": "classical"
   }
 }

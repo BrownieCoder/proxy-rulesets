@@ -1182,3 +1182,9 @@ rule-providers:
     url: https://raw.githubusercontent.com/BrownieCoder/proxy-rulesets/main/ruleset/Douguo.yaml
     interval: 86400
     path: ./ruleset-cache/Douguo.yaml
+  Guazi:
+    type: http
+    behavior: classical
+    url: https://raw.githubusercontent.com/BrownieCoder/proxy-rulesets/main/ruleset/Guazi.yaml
+    interval: 86400
+    path: ./ruleset-cache/Guazi.yaml
