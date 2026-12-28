@@ -14,9 +14,17 @@
 
 ## 作用与边界
 
-官网精确主机全部路径随组，非原生 App 专属。裸域 `ch.com` 首跳保持原路由，落地 www 后进入新组。同主机隐私政策、下载介绍和可能的票务路径也随组。另域账号、航班、客服、国际语言站、企业业务、静态素材及共享验证主机独立匹配。未查航班、登录、预约、订票、值机或支付。未下载客户端或实测原生流量，不保证业务可用。 规则按主机匹配，不按 URL 路径或进程匹配；跨主机请求独立匹配，可能使用不同出口。
+官网精确主机全部路径随组，非原生 App 专属。裸域 `ch.com` 首跳保持原路由，落地 www 后进入新组。同主机隐私政策、下载介绍和可能的票务路径也随组。另域账号、航班、客服、国际语言站、企业业务、静态素材及共享验证主机独立匹配。未查航班、登录、预约、订票、值机或支付。未下载客户端或实测原生流量，不保证业务可用。 同主机 `/privacy` 随组，另域登录状态检查框架及关联政策导航独立匹配。 规则按主机匹配，不按 URL 路径或进程匹配；跨主机请求独立匹配，可能使用不同出口。
 
 基线离线首匹配为 `ChinaMax → 🇨🇳 China-Global`。新增规则位于隐私与劫持拦截、游戏和既有 App 之后，SiriAI 及通用规则之前；保留原有游戏回退和末尾 MATCH。只做离线域名首匹配验证，不包含真实 DNS、GeoIP、UDP 或设备端抓包。
+
+### 另域入口与静态证据
+
+2026-12-28 · [春秋航空官网](https://www.ch.com/)、[同主机隐私入口](https://www.ch.com/privacy)。首页和同主机 `/privacy` 页静态声明的 `LoginCheckerIframe` 指向 `passport.ch.com/Default/NoForceLogin`，与既有账号对照不同；隐私页另列 cms.ch.com、www.springtour.com 链接。未执行脚本、加载框架或检查登录状态。
+
+新增排除对照（3 项）：下列结果以本 PR 原始提交与共同基线分别核对，两者一致，并非将这些主机加入分流。
+
+- `ChinaMax → 🇨🇳 China-Global`：`passport.ch.com`、`cms.ch.com`、`www.springtour.com`。
 
 以下为本 PR 单独对比该基线的排除结果；其他独立规则后续可能改变它们的首匹配。本组不接管这些主机。
 
@@ -27,4 +35,4 @@
 
 ## English scope
 
-Only the exact `www.ch.com` website host is covered across all paths, not the entire native App. The bare host retains its route before the redirect lands on www. On-host privacy, download-information and possible ticketing paths are included. Separate account, flight, help, regional, business, media and shared verification hosts retain their routes. No flight search, sign-in, reservation, ticket purchase, check-in or payment was tested. No client download or native traffic was tested. Matching is by exact host, not by URL path or process. Cross-host requests are routed independently. The default is DIRECT; neither native App coverage nor service availability is guaranteed.
+Only the exact `www.ch.com` website host is covered across all paths, not the entire native App. The bare host retains its route before the redirect lands on www. On-host privacy, download-information and possible ticketing paths are included. Separate account, flight, help, regional, business, media and shared verification hosts retain their routes. No flight search, sign-in, reservation, ticket purchase, check-in or payment was tested. No client download or native traffic was tested. The on-host `/privacy` page matches this group. The off-host login-status iframe and related policy links route separately. No script or iframe was run. Matching is by exact host, not by URL path or process. Cross-host requests are routed independently. The default is DIRECT; neither native App coverage nor service availability is guaranteed.

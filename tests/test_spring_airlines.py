@@ -15,5 +15,6 @@ class SpringAirlinesContract(contract.PublicAppContract):
         "gds-openapi.springairlines.com", "help.ch.com", "hk.ch.com", "job.ch.com", "jp.ch.com",
         "kr.ch.com", "media.springairlines.com", "money.ch.com", "news.ch.com", "pages.ch.com",
         "static.geetest.com", "th.ch.com", "trip.ch.com", "apps.apple.com",
+        "passport.ch.com", "cms.ch.com", "www.springtour.com",
     )
     gate = staticmethod(validate_spring_airlines)
