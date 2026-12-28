@@ -19,7 +19,7 @@ https://raw.githubusercontent.com/BrownieCoder/proxy-rulesets/main/ruleset/Caili
 
 推荐：**公开入口：默认直连，可选代理**。现有规则目标：`📈 财联社`。共 **1 条**规则。
 
-仅精确主机 `www.cls.cn` 的全部路径随组，包括同主机财经资讯及可能存在的电报、行情、用户和会员入口，并非原生 App 专属。裸域 `cls.cn` 首跳保持原策略，重定向至 www 后才进入本组。另域隐私、共享资源、招聘、备案、举报与第三方平台入口保持独立匹配。`www.zhipin.com` 仍走 BOSS 直聘，`fisbaobei.ifcert.cn` 仍由 Privacy 拒绝。未登录、进入具体业务、订阅、下单、支付、下载或实测原生流量，不保证内容或服务可用。 规则按主机匹配，不按 URL 路径或进程匹配；跨主机请求独立匹配，可能使用不同出口。[官方依据与范围](../research/CailianPress-routing.md)。
+仅精确主机 `www.cls.cn` 的全部路径随组，包括同主机财经资讯及可能存在的电报、行情、用户和会员入口，并非原生 App 专属。裸域 `cls.cn` 首跳保持原策略，重定向至 www 后才进入本组。另域隐私、共享资源、招聘、备案、举报与第三方平台入口保持独立匹配。`www.zhipin.com` 仍走 BOSS 直聘，`fisbaobei.ifcert.cn` 仍由 Privacy 拒绝。未登录、进入具体业务、订阅、下单、支付、下载或实测原生流量，不保证内容或服务可用。 www 主机随组，另域移动站、跳转、活动和图片入口保持独立匹配，`img.cls.cn` 与 `image.cls.cn` 是不同主机。 规则按主机匹配，不按 URL 路径或进程匹配；跨主机请求独立匹配，可能使用不同出口。[官方依据与范围](../research/CailianPress-routing.md)。
 
 单个文件不包含完整分流方案中的前置保护和补充规则；组合使用时参考[有序规则](../config/rules.yaml)与[高级说明](../docs/advanced.md)。
 
