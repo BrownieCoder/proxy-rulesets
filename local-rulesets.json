@@ -658,5 +658,9 @@
   "SichuanAirlines": {
     "path": "ruleset/SichuanAirlines.yaml",
     "behavior": "classical"
+  },
+  "ThePaper": {
+    "path": "ruleset/ThePaper.yaml",
+    "behavior": "classical"
   }
 }

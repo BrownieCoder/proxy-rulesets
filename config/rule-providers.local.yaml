@@ -756,3 +756,7 @@ rule-providers:
     type: file
     behavior: classical
     path: ./ruleset/SichuanAirlines.yaml
+  ThePaper:
+    type: file
+    behavior: classical
+    path: ./ruleset/ThePaper.yaml

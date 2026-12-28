@@ -6704,6 +6704,23 @@ def validate_sichuan_airlines(root: Path = ROOT) -> None:
     )
 
 
+def validate_the_paper(root: Path = ROOT) -> None:
+    from public_app import validate_public_app
+
+    parse_policy_groups(root)
+    validate_public_app(
+        root, provider="ThePaper", target="📰 澎湃新闻",
+        host="www.thepaper.cn",
+        controls=(
+            "thepaper.cn", "m.thepaper.cn", "imgpai.thepaper.cn", "apps.apple.com", "o.alicdn.com",
+            "v.yunaq.com", "www.sixthtone.com", "www.pai-tech.net", "www.ipshanghai.cn",
+            "www.douyin.com", "weibo.com", "beian.miit.gov.cn",
+            "audios.thepaper.cn", "cloudvideo.thepaper.cn", "app.thepaper.cn", "image.thepaper.cn",
+            "hm.baidu.com",
+        ),
+    )
+
+
 def validate_tree(root: Path = ROOT) -> int:
     sources = json.loads((root / "sources.json").read_text(encoding="utf-8"))
     local_sources = json.loads((root / "local-rulesets.json").read_text(encoding="utf-8"))
@@ -6906,6 +6923,7 @@ def validate_tree(root: Path = ROOT) -> int:
     validate_geely_auto(root)
     validate_luckin_coffee(root)
     validate_sichuan_airlines(root)
+    validate_the_paper(root)
     validate_policy_group_runtime_fields(root)
     from generate_catalog import generate
     generate(root)
