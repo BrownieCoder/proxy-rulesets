@@ -15,5 +15,6 @@ class TonghuashunContract(contract.PublicAppContract):
         "thsf2e-etf-fund-catch.ai.yingfund.com", "ozone.10jqka.com.cn", "stock.10jqka.com.cn",
         "fund.10jqka.com.cn", "goodsfu.10jqka.com.cn", "news.10jqka.com.cn",
         "download.10jqka.com.cn", "job.10jqka.com.cn", "u.thsi.cn",
+        "itunes.apple.com", "a.myapp.com", "a.app.qq.com", "comment.10jqka.com.cn", "hm.baidu.com",
     )
     gate = staticmethod(validate_tonghuashun)

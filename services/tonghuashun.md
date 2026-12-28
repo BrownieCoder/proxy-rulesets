@@ -19,7 +19,7 @@ https://raw.githubusercontent.com/BrownieCoder/proxy-rulesets/main/ruleset/Tongh
 
 推荐：**公开入口：默认直连，可选代理**。现有规则目标：`📈 同花顺`。共 **1 条**规则。
 
-仅精确主机 `m.10jqka.com.cn` 的全部路径随组，包括同主机行情与财经资讯及可能存在的登录、交易或产品路径，非交易接口专属主机，并非原生 App 专属。裸域 `10jqka.com.cn` 本次 HTTPS 301 落地电脑版 www，首跳与落地均不进入移动组。另域桌面站、登录、反馈、政策、证券、基金、期货、资讯、下载、招聘及静态资源入口保持独立匹配。`thsf2e-etf-fund-catch.ai.yingfund.com` 仍走 Final，不推断该声明主机用途。未登录、进入具体业务、订阅、下单、支付、下载或实测原生流量，不保证内容或服务可用。 规则按主机匹配，不按 URL 路径或进程匹配；跨主机请求独立匹配，可能使用不同出口。[官方依据与范围](../research/Tonghuashun-routing.md)。
+仅精确主机 `m.10jqka.com.cn` 的全部路径随组，包括同主机行情与财经资讯及可能存在的登录、交易或产品路径，非交易接口专属主机，并非原生 App 专属。裸域 `10jqka.com.cn` 本次 HTTPS 301 落地电脑版 www，首跳与落地均不进入移动组。另域桌面站、登录、反馈、政策、证券、基金、期货、资讯、下载、招聘及静态资源入口保持独立匹配。`thsf2e-etf-fund-catch.ai.yingfund.com` 仍走 Final，不推断该声明主机用途。未登录、进入具体业务、订阅、下单、支付、下载或实测原生流量，不保证内容或服务可用。 移动官网随组；另域商店、评论及统计声明分别选路。itunes.apple.com 保持 Apple，hm.baidu.com 保持 Privacy 拒绝，静态声明不等于实际下载。 规则按主机匹配，不按 URL 路径或进程匹配；跨主机请求独立匹配，可能使用不同出口。[官方依据与范围](../research/Tonghuashun-routing.md)。
 
 单个文件不包含完整分流方案中的前置保护和补充规则；组合使用时参考[有序规则](../config/rules.yaml)与[高级说明](../docs/advanced.md)。
 
