@@ -1575,6 +1575,168 @@
     "warning": "官网精确主机全部路径随组，包括集团多产品、下载介绍及可能存在的账号、课程和选课入口，非主 App 专属主机。HTTPS 裸域 `gaotu.cn` 本次返回自身主页、无跳转；HTTP 裸域返回 308，跳转落地 HTTPS www 后进入新组。另域帮助、关联方目录、移动站、公考、考研、招聘、投资者、CDN、验证码/风控及客户端下载安装资源独立匹配，`gsx.investorroom.com` 仍走 Final、`apps.apple.com` 仍走 Apple。仅查看公开页面及静态声明，未加载资源、执行脚本、登录、上课、报名、支付、下载或实测原生流量，不保证教育业务可用。 同主机集团产品介绍仍随组；另域集团产品入口及关联方另域隐私政策链接保持独立匹配，其中 `m.gtqscz.com`、`m.gtlxai.com` 仍走 Final。仅核对官方静态链接和目录，未进入链接目标或课程。 规则按主机匹配，不按 URL 路径或进程匹配；跨主机请求独立匹配，可能使用不同出口。[官方依据与范围](../research/Gaotu-routing.md)。"
   },
   {
+    "id": "zto",
+    "provider": "ZTO",
+    "name": "中通快递 / ZTO Express",
+    "category": "生活服务",
+    "description": "仅 www.zto.com：官网与同主机物流服务和 App 介绍，不代表完整 App 流量。",
+    "policyLabel": "公开入口：默认直连，可选代理",
+    "warning": "官网精确主机全部路径随组，非原生 App 专属。裸域 `zto.com` 首跳保持原路由，落地 www 后进入新组。另域英文站、集团其他业务、静态资源、开发者隐私政策及共享地图与微信资源独立匹配。未输入运单号、查询包裹、寄件、登录或支付。未下载客户端或实测原生流量，不保证业务可用。 官网组不接管另域网关、上传及旧个人中心（ChinaMax）。另域官网与用户中心前端仍走 Final，可能与前者使用不同出口。 规则按主机匹配，不按 URL 路径或进程匹配；跨主机请求独立匹配，可能使用不同出口。[官方依据与范围](../research/ZTO-routing.md)。"
+  },
+  {
+    "id": "bth-hotels",
+    "provider": "BTHHotels",
+    "name": "首旅如家 / BTG Homeinns",
+    "category": "出行",
+    "description": "仅 www.bthhotels.com：集团酒店官网及同主机 App 下载介绍和多品牌酒店入口，不代表完整 App 流量。",
+    "policyLabel": "公开入口：默认直连，可选代理",
+    "warning": "官网精确主机全部路径随组，非原生 App 专属。裸域 `bthhotels.com` 首跳保持原路由，落地 www 后进入新组。集团同主机各酒店品牌均会随组；另域账号、活动、投资者、移动站、政策、地图和资源主机独立匹配。未查询房态、登录、预订或支付。未下载客户端或实测原生流量，不保证业务可用。 官网默认直连不覆盖另域统计资源：www.google-analytics.com 与 hm.baidu.com 仍先由 Privacy 拒绝。 规则按主机匹配，不按 URL 路径或进程匹配；跨主机请求独立匹配，可能使用不同出口。[官方依据与范围](../research/BTHHotels-routing.md)。"
+  },
+  {
+    "id": "hainan-airlines",
+    "provider": "HainanAirlines",
+    "name": "海南航空 / Hainan Airlines",
+    "category": "出行",
+    "description": "仅 www.hnair.com：海航官网及同主机航班和客户端介绍，不代表完整 App 流量。",
+    "policyLabel": "公开入口：默认直连，可选代理",
+    "warning": "官网精确主机全部路径随组，非原生 App 专属。裸域 `hnair.com` 保持独立匹配，未确认跳转。同主机的机票、值机与其他航司相关介绍也随组；其他航司的官网、另域移动版、会员、旅行、客服、货运及招聘等入口独立匹配。未查航班、登录、订票、值机或支付。未下载客户端或实测原生流量，不保证业务可用。 官网内的搜索入口随组，另域表单提交、积分商城及其他航司链接独立选路。 规则按主机匹配，不按 URL 路径或进程匹配；跨主机请求独立匹配，可能使用不同出口。[官方依据与范围](../research/HainanAirlines-routing.md)。"
+  },
+  {
+    "id": "spring-airlines",
+    "provider": "SpringAirlines",
+    "name": "春秋航空 / Spring Airlines",
+    "category": "出行",
+    "description": "仅 www.ch.com：春秋航空官网、同主机机票入口及公开政策，不代表完整 App 流量。",
+    "policyLabel": "公开入口：默认直连，可选代理",
+    "warning": "官网精确主机全部路径随组，非原生 App 专属。裸域 `ch.com` 首跳保持原路由，落地 www 后进入新组。同主机隐私政策、下载介绍和可能的票务路径也随组。另域账号、航班、客服、国际语言站、企业业务、静态素材及共享验证主机独立匹配。未查航班、登录、预约、订票、值机或支付。未下载客户端或实测原生流量，不保证业务可用。 同主机 `/privacy` 随组，另域登录状态检查框架及关联政策导航独立匹配。 规则按主机匹配，不按 URL 路径或进程匹配；跨主机请求独立匹配，可能使用不同出口。[官方依据与范围](../research/SpringAirlines-routing.md)。"
+  },
+  {
+    "id": "xpeng",
+    "provider": "XPeng",
+    "name": "小鹏汽车 / XPENG",
+    "category": "出行",
+    "description": "仅 www.xiaopeng.com：小鹏官网、同主机车型与 App 介绍，不代表完整 App 流量。",
+    "policyLabel": "公开入口：默认直连，可选代理",
+    "warning": "官网精确主机全部路径随组，非原生 App 专属。裸域 `xiaopeng.com` 首跳保持原路由，落地 www 后进入新组。同主机其他车型以及预约路径也随组；另域社区、商城、投资者、活动与商店隐私入口、素材和招聘保持原路由。未预约试驾、选购、登录、充电、支付或操作车辆。未下载客户端或实测原生流量，不保证业务可用。 试驾链接 `https://xiaopeng.com/appointment.html` 初始请求仍走 ChinaMax；301 跳至 `https://www.xiaopeng.com/appointment.html` 后才进入小鹏组。隐私页另域图片 xps11.xiaopeng.com 独立选路。 规则按主机匹配，不按 URL 路径或进程匹配；跨主机请求独立匹配，可能使用不同出口。[官方依据与范围](../research/XPeng-routing.md)。"
+  },
+  {
+    "id": "li-auto",
+    "provider": "LiAuto",
+    "name": "理想汽车 / Li Auto",
+    "category": "出行",
+    "description": "仅 www.lixiang.com：理想汽车官网、同主机车型与 App 介绍，不代表完整 App 流量。",
+    "policyLabel": "公开入口：默认直连，可选代理",
+    "warning": "官网精确主机全部路径随组，非原生 App 专属。裸域 `lixiang.com` 首跳保持原路由，落地 www 后进入新组。同主机车型、隐私政策及可能存在的预约路径也随组。另域投资者、素材、微博与备案入口独立匹配；未下单、登录、预约、支付、充电或控制车辆。未下载客户端或实测原生流量，不保证业务可用。 同主机官网与隐私协议随组，另域接口和直播状态资源分别选路。 规则按主机匹配，不按 URL 路径或进程匹配；跨主机请求独立匹配，可能使用不同出口。[官方依据与范围](../research/LiAuto-routing.md)。"
+  },
+  {
+    "id": "yunmanman",
+    "provider": "Yunmanman",
+    "name": "运满满货主 / Yunmanman Shipper",
+    "category": "生活服务",
+    "description": "仅 www.ymm56.com：运满满官网及同主机货主版和司机版介绍，不代表完整 App 流量。",
+    "policyLabel": "公开入口：默认直连，可选代理",
+    "warning": "官网精确主机全部路径随组，非原生 App 专属。裸域 `ymm56.com` 首跳保持原路由，落地 www 后进入新组。官网并非仅供货主，司机版等同主机路径也随组。另域移动、企业服务、集团、招聘、静态资源与隐私政策独立匹配。未找车、发布货源、查询订单、登录或支付。未下载客户端或实测原生流量，不保证业务可用。 同主机媒体页随组；百度外链、好看视频和腾讯视频分别保持 ChinaMax、好看视频和腾讯视频策略。另域素材与预取提示不由本组接管。 规则按主机匹配，不按 URL 路径或进程匹配；跨主机请求独立匹配，可能使用不同出口。[官方依据与范围](../research/Yunmanman-routing.md)。"
+  },
+  {
+    "id": "geely-auto",
+    "provider": "GeelyAuto",
+    "name": "吉利汽车 / Geely Auto",
+    "category": "出行",
+    "description": "仅 www.geely.com：吉利汽车官网及同主机车型、App 下载介绍，不代表完整 App 流量。",
+    "policyLabel": "公开入口：默认直连，可选代理",
+    "warning": "官网精确主机全部路径随组，非原生 App 专属。裸域 `geely.com` 首跳保持原路由，落地 www 后进入新组。同主机多车型、品牌与可能的购车入口均随组。另域车型站、集团、App 下载、招聘、隐私、素材及地图主机独立匹配。未试驾、登录、下单、支付或操作车辆。未下载客户端或实测原生流量，不保证业务可用。 官网服务页随组，另域认证二手车入口和统计配置主机独立匹配。 规则按主机匹配，不按 URL 路径或进程匹配；跨主机请求独立匹配，可能使用不同出口。[官方依据与范围](../research/GeelyAuto-routing.md)。"
+  },
+  {
+    "id": "luckin-coffee",
+    "provider": "LuckinCoffee",
+    "name": "瑞幸咖啡 / Luckin Coffee",
+    "category": "生活服务",
+    "description": "仅 www.lkcoffee.com：瑞幸咖啡中文官网及同主机 App 和合作业务介绍，不代表完整 App 流量。",
+    "policyLabel": "公开入口：默认直连，可选代理",
+    "warning": "官网精确主机全部路径随组，非原生 App 专属。`lkcoffee.com` HTTPS 根页独立返回 200、无跳转，保持原路由。同主机加盟、合作伙伴及不同语言介绍随组；另域移动隐私、企业、投资者与 CDN 保持独立匹配。未登录、浏览门店、下单、支付或提交加盟资料。未下载客户端或实测原生流量，不保证业务可用。 `m.lkcoffee.com/` 首跳走 ChinaMax，302 落地 `www.lkcoffee.com/` 才进入瑞幸组；同一移动主机的 `/appClient/helpCenter/privacyAgreement` 直接返回 200，仍走 ChinaMax。另域脚本独立选路，hm.baidu.com 仍被 Privacy 拒绝。 规则按主机匹配，不按 URL 路径或进程匹配；跨主机请求独立匹配，可能使用不同出口。[官方依据与范围](../research/LuckinCoffee-routing.md)。"
+  },
+  {
+    "id": "sichuan-airlines",
+    "provider": "SichuanAirlines",
+    "name": "四川航空 / Sichuan Airlines",
+    "category": "出行",
+    "description": "仅 www.sichuanair.com：四川航空官网、同主机机票及手机客户端介绍，不代表完整 App 流量。",
+    "policyLabel": "公开入口：默认直连，可选代理",
+    "warning": "官网精确主机全部路径随组，非原生 App 专属。裸域 `sichuanair.com` 保持独立匹配，未确认跳转。同主机所有语言、机票、值机及政策介绍路径随组；另域移动隐私、会员、航班、服务、招聘、招标与第三方链接独立匹配。未查航班、登录、订票、值机、支付或提交表单。未下载客户端或实测原生流量，不保证业务可用。 `www.sichuanair.com/about-privacy.html` 属于同主机范围；海外官网及另域风控声明各自选路。既有会员主机仍独立匹配。 规则按主机匹配，不按 URL 路径或进程匹配；跨主机请求独立匹配，可能使用不同出口。[官方依据与范围](../research/SichuanAirlines-routing.md)。"
+  },
+  {
+    "id": "the-paper",
+    "provider": "ThePaper",
+    "name": "澎湃新闻 / The Paper",
+    "category": "生活服务",
+    "description": "仅 www.thepaper.cn：澎湃新闻官网与同主机客户端公开介绍，不代表完整 App 流量。",
+    "policyLabel": "公开入口：默认直连，可选代理",
+    "warning": "仅精确主机 `www.thepaper.cn` 的全部路径随组，包括同主机时政与思想栏目、客户端介绍及可能存在的互动、账户和订阅路径，并非原生 App 专属。裸域 `thepaper.cn` 首跳保持原策略，重定向至 www 后才进入本组。另域移动版、图片、应用商店、关联媒体、外部社交、备案及第三方资源入口保持独立匹配。`www.sixthtone.com`、`www.pai-tech.net` 保持 Final，`apps.apple.com` 保持 Apple，`www.douyin.com`、`weibo.com` 仍走抖音、微博。未登录、进入具体业务、订阅、下单、支付、下载或实测原生流量，不保证内容或服务可用。 同主机文章页随组，另域音视频、客户端与图片独立匹配；hm.baidu.com 仍由 Privacy 拒绝。 规则按主机匹配，不按 URL 路径或进程匹配；跨主机请求独立匹配，可能使用不同出口。[官方依据与范围](../research/ThePaper-routing.md)。"
+  },
+  {
+    "id": "jiemian",
+    "provider": "Jiemian",
+    "name": "界面新闻 / Jiemian News",
+    "category": "生活服务",
+    "description": "仅 www.jiemian.com：界面新闻官网及同主机财经资讯公开入口，不代表完整 App 流量。",
+    "policyLabel": "公开入口：默认直连，可选代理",
+    "warning": "仅精确主机 `www.jiemian.com` 的全部路径随组，包括同主机财经栏目、原创内容及可能存在的搜索、用户和会员入口，并非原生 App 专属。裸域 `jiemian.com` 首跳保持原策略，重定向至 www 后才进入本组。另域消息、英文版、图片、站点素材、友链媒体、社交与备案入口保持独立匹配。`news.qq.com` 仍走腾讯新闻，`weibo.com` 仍走微博。未登录、进入具体业务、订阅、下单、支付、下载或实测原生流量，不保证内容或服务可用。 账号入口与其他资讯站独立选路，东方财富、今日头条仍各走原组。`www.cls.cn` 在本 PR 单独验证时保持 ChinaMax；与 #186 同时启用时由财联社组接管，不进入界面组。 规则按主机匹配，不按 URL 路径或进程匹配；跨主机请求独立匹配，可能使用不同出口。[官方依据与范围](../research/Jiemian-routing.md)。"
+  },
+  {
+    "id": "southern-weekly",
+    "provider": "SouthernWeekly",
+    "name": "南方周末 / Southern Weekly",
+    "category": "生活服务",
+    "description": "仅 www.infzm.com：南方周末官网及同主机公开内容入口，不代表完整 App 流量。",
+    "policyLabel": "公开入口：默认直连，可选代理",
+    "warning": "仅精确主机 `www.infzm.com` 的全部路径随组，包括同主机新闻、客户端政策及可能存在的账号、订阅和付费内容路径，并非原生 App 专属。`infzm.com` 裸域为另域品牌入口，初始请求保持原策略；本次未成功取得裸域根页响应，不推断其跳转。另域登录、品牌、善择云平台、图片资源、其他媒体和社交入口保持独立匹配。`weibo.com` 仍走微博，`s96.cnzz.com` 仍走 Final。未登录、进入具体业务、订阅、下单、支付、下载或实测原生流量，不保证内容或服务可用。 同主机隐私入口随组；另域稿件传播统计政策与第三方说明链接保持独立匹配，不代表实测 SDK 流量。 规则按主机匹配，不按 URL 路径或进程匹配；跨主机请求独立匹配，可能使用不同出口。[官方依据与范围](../research/SouthernWeekly-routing.md)。"
+  },
+  {
+    "id": "cailian-press",
+    "provider": "CailianPress",
+    "name": "财联社 / Cailian Press",
+    "category": "生活服务",
+    "description": "仅 www.cls.cn：财联社官网及同主机财经快讯公开入口，不代表完整 App 流量。",
+    "policyLabel": "公开入口：默认直连，可选代理",
+    "warning": "仅精确主机 `www.cls.cn` 的全部路径随组，包括同主机财经资讯及可能存在的电报、行情、用户和会员入口，并非原生 App 专属。裸域 `cls.cn` 首跳保持原策略，重定向至 www 后才进入本组。另域隐私、共享资源、招聘、备案、举报与第三方平台入口保持独立匹配。`www.zhipin.com` 仍走 BOSS 直聘，`fisbaobei.ifcert.cn` 仍由 Privacy 拒绝。未登录、进入具体业务、订阅、下单、支付、下载或实测原生流量，不保证内容或服务可用。 www 主机随组，另域移动站、跳转、活动和图片入口保持独立匹配，`img.cls.cn` 与 `image.cls.cn` 是不同主机。 规则按主机匹配，不按 URL 路径或进程匹配；跨主机请求独立匹配，可能使用不同出口。[官方依据与范围](../research/CailianPress-routing.md)。"
+  },
+  {
+    "id": "yicai",
+    "provider": "Yicai",
+    "name": "第一财经 / Yicai",
+    "category": "生活服务",
+    "description": "仅 www.yicai.com：第一财经官网及同主机新闻与栏目公开入口，不代表完整 App 流量。",
+    "policyLabel": "公开入口：默认直连，可选代理",
+    "warning": "仅精确主机 `www.yicai.com` 的全部路径随组，包括同主机新闻、直播介绍和可能存在的账户、订阅或付费内容入口，并非原生 App 专属。裸域 `yicai.com` 首跳保持原策略，重定向至 www 后才进入本组（仅确认 HTTP 裸域）。另域移动版及政策、素材、公共留言、标签与第三方政策/商店入口保持独立匹配。`www.googletagmanager.com` 仍由 Privacy 拒绝，`www.zhihu.com` 仍走知乎，`apps.apple.com` 仍走 Apple。未登录、进入具体业务、订阅、下单、支付、下载或实测原生流量，不保证内容或服务可用。 同主机直播或内容入口随组；另域音视频与智能体服务分别匹配。 规则按主机匹配，不按 URL 路径或进程匹配；跨主机请求独立匹配，可能使用不同出口。[官方依据与范围](../research/Yicai-routing.md)。"
+  },
+  {
+    "id": "tonghuashun",
+    "provider": "Tonghuashun",
+    "name": "同花顺 / Tonghuashun",
+    "category": "支付与其他",
+    "description": "仅 m.10jqka.com.cn：同花顺 App 开发者网站指向的移动财经公开入口，不代表完整 App 流量。",
+    "policyLabel": "公开入口：默认直连，可选代理",
+    "warning": "仅精确主机 `m.10jqka.com.cn` 的全部路径随组，包括同主机行情与财经资讯及可能存在的登录、交易或产品路径，非交易接口专属主机，并非原生 App 专属。裸域 `10jqka.com.cn` 本次 HTTPS 301 落地电脑版 www，首跳与落地均不进入移动组。另域桌面站、登录、反馈、政策、证券、基金、期货、资讯、下载、招聘及静态资源入口保持独立匹配。`thsf2e-etf-fund-catch.ai.yingfund.com` 仍走 Final，不推断该声明主机用途。未登录、进入具体业务、订阅、下单、支付、下载或实测原生流量，不保证内容或服务可用。 移动官网随组；另域商店、评论及统计声明分别选路。itunes.apple.com 保持 Apple，hm.baidu.com 保持 Privacy 拒绝，静态声明不等于实际下载。 规则按主机匹配，不按 URL 路径或进程匹配；跨主机请求独立匹配，可能使用不同出口。[官方依据与范围](../research/Tonghuashun-routing.md)。"
+  },
+  {
+    "id": "caixin",
+    "provider": "Caixin",
+    "name": "财新 / Caixin",
+    "category": "生活服务",
+    "description": "仅 www.caixin.com：财新网主页与同主机公共入口，不代表完整 App 流量。",
+    "policyLabel": "公开入口：默认直连，可选代理",
+    "warning": "仅精确主机 `www.caixin.com` 的全部路径随组，包括同主机资讯导航以及可能存在的订阅、会员和付费文章路径，并非原生 App 专属。裸域 `caixin.com` 首跳保持原策略，重定向至 www 后才进入本组。另域移动版、机构和政策、应用下载、专业频道、博客、英文站、订阅、账号、商城、图片、文件及数据服务入口保持独立匹配。`www.caixinglobal.com`、`caixindata.com` 仍走 Final。未登录、进入具体业务、订阅、下单、支付、下载或实测原生流量，不保证内容或服务可用。 仅同主机内容随组；另域网关和社交脚本独立匹配，广告主机 dup.baidustatic.com 仍由 Privacy 拒绝。 规则按主机匹配，不按 URL 路径或进程匹配；跨主机请求独立匹配，可能使用不同出口。[官方依据与范围](../research/Caixin-routing.md)。"
+  },
+  {
+    "id": "douguo",
+    "provider": "Douguo",
+    "name": "豆果美食 / Douguo",
+    "category": "生活服务",
+    "description": "仅 www.douguo.com：豆果美食官网和同主机的菜谱、美食社区公开页面，不代表完整 App 流量。",
+    "policyLabel": "公开入口：默认直连，可选代理",
+    "warning": "官网同主机全部路径随组，包括菜谱、社区以及可能存在的用户、会员和订单路径。裸域 `douguo.com` 首跳沿用原策略，落地 www 后才进入新组；移动站、另域账号入口、静态资源和第三方链接各自选路。未登录、投稿、购买、下载或实测原生 App。 统计域 hm.baidu.com 和 HTTPS 推送域 zz.bdstatic.com 保持 Privacy 拒绝，HTTP 推送域 push.zhanzhang.baidu.com 保留 ChinaMax。协议影响脚本选择的主机，不是本规则的匹配条件。 规则按主机匹配，不按 URL 路径或进程匹配；跨主机请求独立匹配，可能使用不同出口。[官方依据与范围](../research/Douguo-routing.md)。"
+  },
+  {
     "id": "guazi",
     "provider": "Guazi",
     "name": "瓜子二手车 / Guazi",
