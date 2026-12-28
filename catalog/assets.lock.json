@@ -875,6 +875,141 @@
       "rulesSha256": "e217f6819b1f62043f101a188e6d0e631c85486c5ba480957d5d8aceecae35f7",
       "ruleCount": 1
     },
+    "ruleset/ZTO.yaml": {
+      "sha256": "96b96514b9bc5eb2b1a4668b7df74d979cce8c5eccf789ec001f4042aa12f241",
+      "rulesSha256": "9609e1a9b640c5c72c5e9898e8fe09177f193096ac7c3800390895a3b319f894",
+      "ruleCount": 1
+    },
+    "ruleset/BTHHotels.yaml": {
+      "sha256": "a885fcdc2a94db7f702bb6188b0ec20afd7cdc36584afbb882f839f685cb5136",
+      "rulesSha256": "1c1b7a88ab8f3f8125162015f94ffde26ef97fe735d4cc6ed8e15d987287867d",
+      "ruleCount": 1
+    },
+    "ruleset/HainanAirlines.yaml": {
+      "sha256": "52979c1de9b6f6599ff8b5f438dc0401cb737690710514c4bac02eb5ca5bd5e9",
+      "rulesSha256": "dcbbfabff755dd5ad5800b5a1cf9f002faef1b1fc3e12699e9c697ed59862b9c",
+      "ruleCount": 1
+    },
+    "ruleset/SpringAirlines.yaml": {
+      "sha256": "5302e3d7f936eace8da7800847d7dcdd56dcf914945e8a18d264311d48aa69c3",
+      "rulesSha256": "dbd8abd7a8a3f006a9631be4e888a78e3849e5390beffcefee08b876866b47f9",
+      "ruleCount": 1
+    },
+    "ruleset/XPeng.yaml": {
+      "sha256": "b4938c85079625cc0164f8a7b6569aee1162b58e49f99cbdb96267f8815eb268",
+      "rulesSha256": "4ca50ee62ce896ff6dd9720c88bfa0111e811b51100a9c66729f991ea4dd7d88",
+      "ruleCount": 1
+    },
+    "ruleset/LiAuto.yaml": {
+      "sha256": "36b4a0f468c8d50c07fd97418bb2de02167856e4f85999d1240423cb6e17af92",
+      "rulesSha256": "b33359059572652bc83c0291f9cfaf41a430b9b2b862126460496996a5975785",
+      "ruleCount": 1
+    },
+    "ruleset/Yunmanman.yaml": {
+      "sha256": "71214b1bd6a3de557b1208e6497466922b1892d6624fc45b55b99793f4cad661",
+      "rulesSha256": "8159cdad17554bcc6f15400b182bd5741dc24d46fa78ebc2b3deea36dec9d92b",
+      "ruleCount": 1
+    },
+    "ruleset/GeelyAuto.yaml": {
+      "sha256": "8b3b302b569009ac56b8b33ed834139f43ad02434b7a63e6b83afb5fabeedcd4",
+      "rulesSha256": "2a00b3f3a54a736fed2e0ce88767b409b810db36ba131653eec28ecd4b020b54",
+      "ruleCount": 1
+    },
+    "ruleset/LuckinCoffee.yaml": {
+      "sha256": "f5ae357ad35bc8670348523e11a8a74a2c150ec3d2b9bbb80f48a8c472ccb741",
+      "rulesSha256": "05f79ad3527453df3a460f602e3ba1910386e8a8b5a9aec296ab1513c042bcf0",
+      "ruleCount": 1
+    },
+    "ruleset/SichuanAirlines.yaml": {
+      "sha256": "93f63f5d112cbc779fb865aa4df76a10ee0d45435b802e09ae66ac5c97be2eb3",
+      "rulesSha256": "8c19889d3bff52f528250db7bc6dc68ded6ccfff40ecc7993047e2a5dffb1925",
+      "ruleCount": 1
+    },
+    "ruleset/ThePaper.yaml": {
+      "sha256": "cca447b0c0641b00de22a957f38a32e452ffc5bc7f860e81d54fc378d8fc599f",
+      "rulesSha256": "cb8aeb3b18713a87fa5d6609dfa0adce66fb24a51ac1add054395602be93713e",
+      "ruleCount": 1
+    },
+    "ruleset/Jiemian.yaml": {
+      "sha256": "09b21838c610c102c28144591c32a261bcfbe5ebf6b382bc702062a20afc31a1",
+      "rulesSha256": "b9266804cb802a7b998d80ee6f2082a65fbbcce947a5e4851f7b8d59568d29f4",
+      "ruleCount": 1
+    },
+    "ruleset/SouthernWeekly.yaml": {
+      "sha256": "e46429e2f257c0c0cae4d6c200f329f7f9d5675048e09190a2318228aab0be72",
+      "rulesSha256": "e9552987a383ae716c439aa67fa5219fed8a4a0834d6e20078c749c4808f4302",
+      "ruleCount": 1
+    },
+    "ruleset/CailianPress.yaml": {
+      "sha256": "078e0d2e157a87ddcea09eaa0075e6f4cb0ad599db321b6c3a7b1c0a89f4b97c",
+      "rulesSha256": "6e2fb3f6affa14af96827c514b329804204c220250eead93fbb5ef69eef90161",
+      "ruleCount": 1
+    },
+    "ruleset/Yicai.yaml": {
+      "sha256": "7f340099b269ae37d9948b8c70a1aa998fc93409dcf7374d7d8e90e6e29150f7",
+      "rulesSha256": "5824a61e02cbd7b984a69ed8f2da1fc63ab3a37b93de7cd32ccdecfb24fc2815",
+      "ruleCount": 1
+    },
+    "ruleset/Tonghuashun.yaml": {
+      "sha256": "31960ef448035b4f6f96ff5b68762cfbe3f50e5e10e7295dd188fc721bf73efc",
+      "rulesSha256": "7a7f303464d9750f4dd8ffebc036b2092a0ad8bb1babfc0b2793a325104e6310",
+      "ruleCount": 1
+    },
+    "ruleset/Caixin.yaml": {
+      "sha256": "918dc09f96dde2c5e5561012a70e4cd225e266d311d970a5e517d00449104eb5",
+      "rulesSha256": "801b9792141a15a33bee2c7ed0e61213973ed0f80bfb3783f0f65827375cc1d9",
+      "ruleCount": 1
+    },
+    "ruleset/Douguo.yaml": {
+      "sha256": "4e5d39d6ec7cb3dbc73f5ee4ea05bfa65d46ded88ec1abfa32e5a3583bde40c9",
+      "rulesSha256": "75ef71dc1f7adb951a11e6e8a6f8218a6f34fda9919bf98df559daba5f0df876",
+      "ruleCount": 1
+    },
+    "ruleset/Guazi.yaml": {
+      "sha256": "ff783322cde37cc2aa38abe46104aee58ab3e70705ca9653b880921f1982b48e",
+      "rulesSha256": "036c928114fa8e9036ec4d3fa6fe42a03d56e964b3c4af1d08636cd3483d4426",
+      "ruleCount": 1
+    },
+    "ruleset/Jike.yaml": {
+      "sha256": "28fe6ee394595e690e88a77d4abe557154acb65d66aeed7bd13828c3db517bfd",
+      "rulesSha256": "e44fe2a4fc3d49bebdab69923cda03013b51201c8b9eee8d87e3d00bc4a59df7",
+      "ruleCount": 1
+    },
+    "ruleset/Shanbay.yaml": {
+      "sha256": "331793af237c998e2dec80dae49a4b38844f8b8053bb0b7ae2c6231a9622750f",
+      "rulesSha256": "dbd44f96e71b831aed590fd0f07e21a01f11924b21ba0365529374a426920443",
+      "ruleCount": 1
+    },
+    "ruleset/MaiMemo.yaml": {
+      "sha256": "87d2641a65d287aad7908e5e20b6d7be3ab1667a9a2428b3ac1e188c32bde175",
+      "rulesSha256": "db4e7efee6276c6a4875d722d9f0be4d397cec8dc23dca4d77efafa579f666ef",
+      "ruleCount": 1
+    },
+    "ruleset/Fenbi.yaml": {
+      "sha256": "c481d99711576665623de347405415182793e0f91329bb63208b46f0b36d0f88",
+      "rulesSha256": "6472e2f894b4fa1a725912df81face67550c08d552aec595575a6ea1a07b9abd",
+      "ruleCount": 1
+    },
+    "ruleset/HuatuOnline.yaml": {
+      "sha256": "877d6017e86d89cb118f3f0e58fd447db2e8d31a34c9cc701d566502fd142aee",
+      "rulesSha256": "06e6aaa779628c2e66e3a4fa2f7f2b96afa94c847593bc991f49ffa93fafb919",
+      "ruleCount": 1
+    },
+    "ruleset/NetEaseOpenCourses.yaml": {
+      "sha256": "bb00fd47697db9fff4b5951cc5d0f53180837a3908f6b6936c2babefb7bab1ed",
+      "rulesSha256": "a9ac2d3903305ba078283e237cd6077f47258c58593813cf7691d4debe257af9",
+      "ruleCount": 1
+    },
+    "ruleset/NetEaseCloudClassroom.yaml": {
+      "sha256": "c7d8ae19b485e5fd53c9022299a1423b69800e59ee7d45fc9a0f56d089298e24",
+      "rulesSha256": "5d272cd599ecaac79874262ed50b637a887962dc9ee403b059ae6f8db7e2485e",
+      "ruleCount": 1
+    },
+    "ruleset/XuetangX.yaml": {
+      "sha256": "612b506e434be525b58d939d4cdcf323066c225c6c2e419bc8cc2f0ec3f3728b",
+      "rulesSha256": "8cecf84e4dfbaa07e53e6816c5c01271ad4def86bece473d15550b757b500424",
+      "ruleCount": 1
+    },
     "ruleset/Yangcong.yaml": {
       "sha256": "09405c0253a9ec94da305fe44265ac0f7fe5b066c6a1386c713bbf420243e40c",
       "rulesSha256": "ffbc344568930b342854773b62786c00ac99d7a744fdb1e0a0b1a731fad71f15",
@@ -901,10 +1036,10 @@
       "ruleCount": 142
     }
   },
-  "readmeCatalogSha256": "0e4e5cca1f53a93a9ac3a61aa93dfa488486dbed1f195296e915048dadaa8124",
+  "readmeCatalogSha256": "32fb9bb1d3ca506e5cb6f7a17c31228bd82931bbe4fc20cc45edfbadc400ad40",
   "artifacts": {
-    "config/rule-providers.local.yaml": "d986d11271b0f556a3f7cdc1efce3415ffa866ff89567eaf35d2f63c75fa5539",
-    "config/rule-providers.remote.yaml": "8c7ffee5cfa8a3cf511fa5bdd475f3b9cb538ecbded27af64dd3ae06ca5303b3",
+    "config/rule-providers.local.yaml": "d33c43eef4cd75ee2e79cb6fc56d20d9a9d80585b08c6d410ff3f2a89a06b676",
+    "config/rule-providers.remote.yaml": "86604d095e1e2ba90913bcf957be1b71612e461da756787dd9e037f013ade18d",
     "services/siri-ai.md": "ce89c6c56fc80f0be2fbc42f4958f4350878118d2bd776178472411296e03f51",
     "services/openai.md": "8fdd689c9dd39faa2b2c666c2323c81ab711a8186b4441417d8a424f3e52f59f",
     "services/claude.md": "a09a8ef15d9028416b219c549bce86557eed0eaa2edf1d4e8679766306a46867",
@@ -1080,11 +1215,38 @@
     "services/china-southern.md": "b3fda4c5409889e7e42b35e6f96660e05ac915d31e9cdf9e87bbe327bbe392c8",
     "services/netease-yanxuan.md": "73bd5bcd4f354753131e751db154faca373e5e4d660652030132a9d3b607afba",
     "services/gaotu.md": "9650979762bea7591f019cb27af859db74476dab042b6a89292235abcf47874b",
+    "services/zto.md": "139b7a2f05cdab38b3331d24668d031559a3267e1be7ab374392eca60f337e64",
+    "services/bth-hotels.md": "995843b7e14a6ed24d2bbc4452c9232f7f27068224c7abbd336c5285417c6919",
+    "services/hainan-airlines.md": "92e73fe066e379ec019e512ff548f824664ce4b5a7ff53eb9af79f633cf489f4",
+    "services/spring-airlines.md": "ca528f7bcae83e0decb890dbe058460ee99b3a4b6fcccd9656b8b399a96c4c19",
+    "services/xpeng.md": "d94962f367a00d15079d1ffbcd7614d35b7166ae56ecb7541dfc2e34c41629a6",
+    "services/li-auto.md": "6b36167ca5c62a72017f76a6f3d2d501aff64379a399f29862e0dab24b5aec83",
+    "services/yunmanman.md": "057be0b18a0f6bf06ae86724778dce189206661ed4923ac94c4b3214f71fcdb0",
+    "services/geely-auto.md": "2931b1f4005c8bfdb390c4cd5d89f20be6f827ac0385488f51e71fad0c755a73",
+    "services/luckin-coffee.md": "2bb39aa24198136c3483f5aec4765d75d54b2bdb6e0fd0121cb02607e730f2ba",
+    "services/sichuan-airlines.md": "9cb0c4750386d4958f64ca130ccd0f63f22112238091d900474e0dc9c6b27df3",
+    "services/the-paper.md": "6199730526705aa61d0f3edf4cd7aae8272d12b10c0070d257ca84a4b2f7f454",
+    "services/jiemian.md": "03a712987db5e64345a6924bb621d414bcd1babff5ba85794b10e0b59a9ab0b4",
+    "services/southern-weekly.md": "ce0e69ba0fd9c7870fa17b4f614557f8bed38e09140c88cad7e667d304fc0185",
+    "services/cailian-press.md": "b354dfc0353f0894447382750cd2587b9a2f411732aa5c76956cb2ac3021d3cd",
+    "services/yicai.md": "2d2f04b63735a8768eadfda3663c66433d8490e3f95a1335dad77c86d461320e",
+    "services/tonghuashun.md": "35bbc650ede7afc2e93c53fe9aa00da6b2a4cabcfd500e539f93e003ca5a3da6",
+    "services/caixin.md": "3b433388c99c3984b83b7f9006e9fe4d00bd92dd770d50d4bd167564e7ed4483",
+    "services/douguo.md": "0ce62eb03a22ec3075fb96778a4583ad035f74ded0adb0273c17a35667758e6d",
+    "services/guazi.md": "e9115fc42302a8e77739cd18ec1a66f4610b35a6a1e362e6d1c875fc3fe199b6",
+    "services/jike.md": "ab275530e8645991731f8843ff82a0d0afaa217af2820547e1fbaf916a650133",
+    "services/shanbay.md": "359d364cb75eb50e3945d3c08c058138f4a89d3608bb5c5367870658aab556ec",
+    "services/maimemo.md": "7d867eaa4ca097e2770125712eced46d0370074ad09ae06e00fa8ae358dd97d9",
+    "services/fenbi.md": "f3941a35331faf3c4f0037791dc8d1329db5e3130de5ad1c9247b6030b362938",
+    "services/huatu-online.md": "142b710bb8ca846a801b7d19aeaa627b2a0fee574a224415cecd52ac8206d06d",
+    "services/netease-open-courses.md": "6e8b5e5eb7121b7d36017e9d907fca61322dffe5da1009afa77ce9766bf8114f",
+    "services/netease-cloud-classroom.md": "318a248e01117892aee2957019e304f98ef8e3abca2cbfa49775fa961fc019d7",
+    "services/xuetangx.md": "f2f33aaea21e3dcf1e4cf32b0260bab17c4b83aa324d1c4589d6a62c3b467f5d",
     "services/yangcong.md": "42002886b14d5ba590a5d2154bc2a021dd9314b4e453082937ba7de50539f696",
     "services/privacy.md": "677ec7910c10d5cb900992d78ba004f672d8f9479589da491ac8f8c7ad266d39",
     "services/hijacking.md": "294b35a9c87f5cc35f823b0e27f7a9d6b630ce89de2dd700c87f06fdc94a2c6b",
     "services/china-max.md": "6643add76f147982fc7eeb99de07c76ed94db354f765715c02ad8f8e099ecf9d",
     "services/lan.md": "d1f6618a4aff08dcbe661249968b8cc0468049a6dd378868570632dbcbb73653",
-    "catalog/index.json": "f2442f9350f4f98c4ca7917e35ef55017c0cd0a78049183fd53de9bf97073e53"
+    "catalog/index.json": "df30edfff6d2f253f112bdceda16e0d639a48b9649c85356c7255a52ff0f2e06"
   }
 }
