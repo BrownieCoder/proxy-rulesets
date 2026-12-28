@@ -14,9 +14,17 @@
 
 ## 作用与边界
 
-官网精确主机全部路径随组，非原生 App 专属。裸域 `lixiang.com` 首跳保持原路由，落地 www 后进入新组。同主机车型、隐私政策及可能存在的预约路径也随组。另域投资者、素材、微博与备案入口独立匹配；未下单、登录、预约、支付、充电或控制车辆。未下载客户端或实测原生流量，不保证业务可用。 规则按主机匹配，不按 URL 路径或进程匹配；跨主机请求独立匹配，可能使用不同出口。
+官网精确主机全部路径随组，非原生 App 专属。裸域 `lixiang.com` 首跳保持原路由，落地 www 后进入新组。同主机车型、隐私政策及可能存在的预约路径也随组。另域投资者、素材、微博与备案入口独立匹配；未下单、登录、预约、支付、充电或控制车辆。未下载客户端或实测原生流量，不保证业务可用。 同主机官网与隐私协议随组，另域接口和直播状态资源分别选路。 规则按主机匹配，不按 URL 路径或进程匹配；跨主机请求独立匹配，可能使用不同出口。
 
 基线离线首匹配为 `ChinaMax → 🇨🇳 China-Global`。新增规则位于隐私与劫持拦截、游戏和既有 App 之后，SiriAI 及通用规则之前；保留原有游戏回退和末尾 MATCH。只做离线域名首匹配验证，不包含真实 DNS、GeoIP、UDP 或设备端抓包。
+
+### 另域入口与静态证据
+
+2026-12-28 · [理想汽车官网](https://www.lixiang.com/)、[官方隐私入口](https://www.lixiang.com/agreement/privacy.html)。首页和同主机 `/agreement/privacy.html` 的生产 `apiPrefix` 声明 api-web.lixiang.com；首页的 CDN 与直播状态配置另列 live-status.ampmake.com。仅核对静态字段，未调用接口或播放直播。
+
+新增排除对照（2 项）：下列结果以本 PR 原始提交与共同基线分别核对，两者一致，并非将这些主机加入分流。
+
+- `ChinaMax → 🇨🇳 China-Global`：`api-web.lixiang.com`、`live-status.ampmake.com`。
 
 以下为本 PR 单独对比该基线的排除结果；其他独立规则后续可能改变它们的首匹配。本组不接管这些主机。
 
@@ -28,4 +36,4 @@
 
 ## English scope
 
-Only the exact `www.lixiang.com` website host is covered across all paths, not the entire native App. The bare host retains its route before the redirect lands on www. The Li Auto site includes all on-host model, privacy and possible appointment pages. Separate investor, asset, Weibo and registration hosts keep their routes. No order, sign-in, appointment, payment, charging or vehicle controls were tested. No client download or native traffic was tested. Matching is by exact host, not by URL path or process. Cross-host requests are routed independently. The default is DIRECT; neither native App coverage nor service availability is guaranteed.
+Only the exact `www.lixiang.com` website host is covered across all paths, not the entire native App. The bare host retains its route before the redirect lands on www. The Li Auto site includes all on-host model, privacy and possible appointment pages. Separate investor, asset, Weibo and registration hosts keep their routes. No order, sign-in, appointment, payment, charging or vehicle controls were tested. No client download or native traffic was tested. The site and its on-host privacy agreement match this group. Separate API and live-status hosts retain their routes. Only static configuration was checked; no API or stream was used. Matching is by exact host, not by URL path or process. Cross-host requests are routed independently. The default is DIRECT; neither native App coverage nor service availability is guaranteed.

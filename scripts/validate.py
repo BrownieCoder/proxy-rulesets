@@ -6538,6 +6538,7 @@ def validate_li_auto(root: Path = ROOT) -> None:
         controls=(
             "lixiang.com", "beian.miit.gov.cn", "ir.lixiang.com", "p.ampmake.com", "s.ampmake.com",
             "weibo.com", "www.beian.gov.cn", "apps.apple.com",
+            "api-web.lixiang.com", "live-status.ampmake.com",
         ),
     )
 
