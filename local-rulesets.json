@@ -618,5 +618,9 @@
   "Gaotu": {
     "path": "ruleset/Gaotu.yaml",
     "behavior": "classical"
+  },
+  "ZTO": {
+    "path": "ruleset/ZTO.yaml",
+    "behavior": "classical"
   }
 }
