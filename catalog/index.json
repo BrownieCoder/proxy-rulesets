@@ -2634,7 +2634,7 @@
       "category": "生活服务",
       "description": "仅 www.yicai.com：第一财经官网及同主机新闻与栏目公开入口，不代表完整 App 流量。",
       "policyLabel": "公开入口：默认直连，可选代理",
-      "warning": "仅精确主机 `www.yicai.com` 的全部路径随组，包括同主机新闻、直播介绍和可能存在的账户、订阅或付费内容入口，并非原生 App 专属。裸域 `yicai.com` 首跳保持原策略，重定向至 www 后才进入本组（仅确认 HTTP 裸域）。另域移动版及政策、素材、公共留言、标签与第三方政策/商店入口保持独立匹配。`www.googletagmanager.com` 仍由 Privacy 拒绝，`www.zhihu.com` 仍走知乎，`apps.apple.com` 仍走 Apple。未登录、进入具体业务、订阅、下单、支付、下载或实测原生流量，不保证内容或服务可用。 规则按主机匹配，不按 URL 路径或进程匹配；跨主机请求独立匹配，可能使用不同出口。[官方依据与范围](../research/Yicai-routing.md)。",
+      "warning": "仅精确主机 `www.yicai.com` 的全部路径随组，包括同主机新闻、直播介绍和可能存在的账户、订阅或付费内容入口，并非原生 App 专属。裸域 `yicai.com` 首跳保持原策略，重定向至 www 后才进入本组（仅确认 HTTP 裸域）。另域移动版及政策、素材、公共留言、标签与第三方政策/商店入口保持独立匹配。`www.googletagmanager.com` 仍由 Privacy 拒绝，`www.zhihu.com` 仍走知乎，`apps.apple.com` 仍走 Apple。未登录、进入具体业务、订阅、下单、支付、下载或实测原生流量，不保证内容或服务可用。 同主机直播或内容入口随组；另域音视频与智能体服务分别匹配。 规则按主机匹配，不按 URL 路径或进程匹配；跨主机请求独立匹配，可能使用不同出口。[官方依据与范围](../research/Yicai-routing.md)。",
       "path": "ruleset/Yicai.yaml",
       "policy": "📈 第一财经",
       "rawUrl": "https://raw.githubusercontent.com/BrownieCoder/proxy-rulesets/main/ruleset/Yicai.yaml",

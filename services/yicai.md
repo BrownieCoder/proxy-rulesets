@@ -19,7 +19,7 @@ https://raw.githubusercontent.com/BrownieCoder/proxy-rulesets/main/ruleset/Yicai
 
 推荐：**公开入口：默认直连，可选代理**。现有规则目标：`📈 第一财经`。共 **1 条**规则。
 
-仅精确主机 `www.yicai.com` 的全部路径随组，包括同主机新闻、直播介绍和可能存在的账户、订阅或付费内容入口，并非原生 App 专属。裸域 `yicai.com` 首跳保持原策略，重定向至 www 后才进入本组（仅确认 HTTP 裸域）。另域移动版及政策、素材、公共留言、标签与第三方政策/商店入口保持独立匹配。`www.googletagmanager.com` 仍由 Privacy 拒绝，`www.zhihu.com` 仍走知乎，`apps.apple.com` 仍走 Apple。未登录、进入具体业务、订阅、下单、支付、下载或实测原生流量，不保证内容或服务可用。 规则按主机匹配，不按 URL 路径或进程匹配；跨主机请求独立匹配，可能使用不同出口。[官方依据与范围](../research/Yicai-routing.md)。
+仅精确主机 `www.yicai.com` 的全部路径随组，包括同主机新闻、直播介绍和可能存在的账户、订阅或付费内容入口，并非原生 App 专属。裸域 `yicai.com` 首跳保持原策略，重定向至 www 后才进入本组（仅确认 HTTP 裸域）。另域移动版及政策、素材、公共留言、标签与第三方政策/商店入口保持独立匹配。`www.googletagmanager.com` 仍由 Privacy 拒绝，`www.zhihu.com` 仍走知乎，`apps.apple.com` 仍走 Apple。未登录、进入具体业务、订阅、下单、支付、下载或实测原生流量，不保证内容或服务可用。 同主机直播或内容入口随组；另域音视频与智能体服务分别匹配。 规则按主机匹配，不按 URL 路径或进程匹配；跨主机请求独立匹配，可能使用不同出口。[官方依据与范围](../research/Yicai-routing.md)。
 
 单个文件不包含完整分流方案中的前置保护和补充规则；组合使用时参考[有序规则](../config/rules.yaml)与[高级说明](../docs/advanced.md)。
 

@@ -6538,6 +6538,7 @@ def validate_yicai(root: Path = ROOT) -> None:
         controls=(
             "yicai.com", "m.yicai.com", "imgcdn.yicai.com", "liuyan.www.gov.cn", "o.alicdn.com",
             "www.googletagmanager.com", "developer.umeng.com", "www.zhihu.com", "apps.apple.com",
+            "audiocdn.yicai.com", "vms1.yicai.com", "ycalvod.yicai.com", "wenhai.yicai.com",
         ),
     )
 
