@@ -6539,6 +6539,7 @@ def validate_luckin_coffee(root: Path = ROOT) -> None:
             "lkcoffee.com", "beian.miit.gov.cn", "corp.lkcoffee.com", "investor.lkcoffee.com",
             "s2.luckincoffeecdn.com", "unpkg.luckincoffeecdn.com", "www.beian.gov.cn",
             "m.lkcoffee.com", "apps.apple.com",
+            "wap.luckincoffeecdn.com", "res.wx.qq.com", "hm.baidu.com",
         ),
     )
 

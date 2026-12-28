@@ -14,9 +14,18 @@
 
 ## 作用与边界
 
-官网精确主机全部路径随组，非原生 App 专属。`lkcoffee.com` HTTPS 根页独立返回 200、无跳转，保持原路由。同主机加盟、合作伙伴及不同语言介绍随组；另域移动隐私、企业、投资者与 CDN 保持独立匹配。未登录、浏览门店、下单、支付或提交加盟资料。未下载客户端或实测原生流量，不保证业务可用。 规则按主机匹配，不按 URL 路径或进程匹配；跨主机请求独立匹配，可能使用不同出口。
+官网精确主机全部路径随组，非原生 App 专属。`lkcoffee.com` HTTPS 根页独立返回 200、无跳转，保持原路由。同主机加盟、合作伙伴及不同语言介绍随组；另域移动隐私、企业、投资者与 CDN 保持独立匹配。未登录、浏览门店、下单、支付或提交加盟资料。未下载客户端或实测原生流量，不保证业务可用。 `m.lkcoffee.com/` 首跳走 ChinaMax，302 落地 `www.lkcoffee.com/` 才进入瑞幸组；同一移动主机的 `/appClient/helpCenter/privacyAgreement` 直接返回 200，仍走 ChinaMax。另域脚本独立选路，hm.baidu.com 仍被 Privacy 拒绝。 规则按主机匹配，不按 URL 路径或进程匹配；跨主机请求独立匹配，可能使用不同出口。
 
 基线离线首匹配为 `ChinaMax → 🇨🇳 China-Global`。新增规则位于隐私与劫持拦截、游戏和既有 App 之后，SiriAI 及通用规则之前；保留原有游戏回退和末尾 MATCH。只做离线域名首匹配验证，不包含真实 DNS、GeoIP、UDP 或设备端抓包。
+
+### 另域入口与静态证据
+
+2026-12-28 · [移动首页](https://m.lkcoffee.com/)、[商店所列隐私页](https://m.lkcoffee.com/appClient/helpCenter/privacyAgreement)。匿名 HTTPS GET 移动根页返回 302，指向 [www 首页](https://www.lkcoffee.com/)；另行访问落地页返回 200。同一移动主机的 `/appClient/helpCenter/privacyAgreement` 返回 200、无 Location。政策页的脚本声明涉及 wap.luckincoffeecdn.com、res.wx.qq.com，DNS 预取提示含 hm.baidu.com；未执行脚本或请求这些资源。
+
+新增排除对照（3 项）：下列结果以本 PR 原始提交与共同基线分别核对，两者一致，并非将这些主机加入分流。
+
+- `ChinaMax → 🇨🇳 China-Global`：`wap.luckincoffeecdn.com`、`res.wx.qq.com`。
+- `Privacy → REJECT`：`hm.baidu.com`。
 
 以下为本 PR 单独对比该基线的排除结果；其他独立规则后续可能改变它们的首匹配。本组不接管这些主机。
 
@@ -27,4 +36,4 @@
 
 ## English scope
 
-Only the exact `www.lkcoffee.com` website host is covered across all paths, not the entire native App. The separate bare HTTPS host returned 200 without a redirect and retains its route. The Chinese Luckin Coffee website also includes on-host franchise, partner and other locale content. Separate mobile privacy, corporate, investor and CDN hosts retain their routes. No sign-in, store lookup, order, payment or franchise application was attempted. No client download or native traffic was tested. Matching is by exact host, not by URL path or process. Cross-host requests are routed independently. The default is DIRECT; neither native App coverage nor service availability is guaranteed.
+Only the exact `www.lkcoffee.com` website host is covered across all paths, not the entire native App. The separate bare HTTPS host returned 200 without a redirect and retains its route. The Chinese Luckin Coffee website also includes on-host franchise, partner and other locale content. Separate mobile privacy, corporate, investor and CDN hosts retain their routes. No sign-in, store lookup, order, payment or franchise application was attempted. No client download or native traffic was tested. `m.lkcoffee.com/` first matches ChinaMax and returns 302 to `www.lkcoffee.com/`, which enters Luckin Coffee. On that same mobile host, `/appClient/helpCenter/privacyAgreement` returned 200 without redirect and stays on ChinaMax. Separate scripts retain their routes and Privacy still rejects hm.baidu.com. No scripts were executed. Matching is by exact host, not by URL path or process. Cross-host requests are routed independently. The default is DIRECT; neither native App coverage nor service availability is guaranteed.
