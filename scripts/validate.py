@@ -6528,6 +6528,23 @@ def validate_gaotu(root: Path = ROOT) -> None:
     )
 
 
+def validate_jiaxiao_yidiantong(root: Path = ROOT) -> None:
+    from public_app import validate_public_app
+
+    parse_policy_groups(root)
+    validate_public_app(
+        root, provider="JiaxiaoYidiantong", target="🚘 驾校一点通",
+        host="www.jxedt.com",
+        controls=(
+            "jxedt.com", "muses.jxedt.com", "api.jxedt.com", "jiaxiao.jxedt.com", "jxt.jxedt.com",
+            "jxtweb.jxedt.com", "m.jxedt.com", "mnks.jxedt.com", "user.jxedt.com",
+            "zgzks.jxedt.com", "img.58cdn.com.cn", "j1.58cdn.com.cn", "j2.58cdn.com.cn",
+            "jxedt.oss-cn-beijing.aliyuncs.com", "tracklog.58.com", "www.dongchedi.com",
+            "apps.apple.com",
+        ),
+    )
+
+
 def validate_tree(root: Path = ROOT) -> int:
     sources = json.loads((root / "sources.json").read_text(encoding="utf-8"))
     local_sources = json.loads((root / "local-rulesets.json").read_text(encoding="utf-8"))
@@ -6720,6 +6737,7 @@ def validate_tree(root: Path = ROOT) -> int:
     validate_china_southern(root)
     validate_netease_yanxuan(root)
     validate_gaotu(root)
+    validate_jiaxiao_yidiantong(root)
     validate_policy_group_runtime_fields(root)
     from generate_catalog import generate
     generate(root)

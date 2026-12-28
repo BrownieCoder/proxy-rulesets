@@ -247,6 +247,7 @@
 | [学习强国 / Xuexi Qiangguo](services/xuexi-qiangguo.md) | 仅 www.xuexi.cn：学习强国官网及同主机内容入口，不代表完整 App 流量。 | [获取地址](services/xuexi-qiangguo.md#规则地址) · [查看规则](ruleset/XuexiQiangguo.yaml) |
 | [猿辅导 / Yuanfudao](services/yuanfudao.md) | 仅 www.yuanfudao.com：猿辅导官网及同主机在线教育和集团产品介绍入口，不代表完整 App 流量。 | [获取地址](services/yuanfudao.md#规则地址) · [查看规则](ruleset/Yuanfudao.yaml) |
 | [高途 / Gaotu](services/gaotu.md) | 仅 www.gaotu.cn：高途官网及同主机高途 App 和集团产品公开入口，不代表完整 App 流量。 | [获取地址](services/gaotu.md#规则地址) · [查看规则](ruleset/Gaotu.yaml) |
+| [驾校一点通 / Jiaxiao Yidiantong](services/jiaxiao-yidiantong.md) | 仅 www.jxedt.com：驾校一点通官网及同主机驾考公开介绍，不代表完整 App 流量。 | [获取地址](services/jiaxiao-yidiantong.md#规则地址) · [查看规则](ruleset/JiaxiaoYidiantong.yaml) |
 
 ### 安全与基础
 
