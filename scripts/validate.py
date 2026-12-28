@@ -6540,6 +6540,7 @@ def validate_bth_hotels(root: Path = ROOT) -> None:
             "eps.bthhotels.com", "ir.bthhotels.com", "login2.bthhotels.com", "s22.cnzz.com",
             "sl-xcx-front.homeinns.com", "webapi.amap.com", "webimgs.bthhotels.com",
             "www.beian.gov.cn", "app.homeinns.com", "apps.apple.com",
+            "www.google-analytics.com", "hm.baidu.com",
         ),
     )
 
