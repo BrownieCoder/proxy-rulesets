@@ -14,5 +14,6 @@ class GuaziContract(contract.PublicAppContract):
         "es.guazi.com", "fr.guazi.com", "pl.guazi.com", "pt.guazi.com", "ru.guazi.com",
         "hm.baidu.com", "image-pub.guazistatic.com", "image-public.guazistatic.com",
         "sta.guazistatic.com", "zero-page.guazi.com", "apps.apple.com",
+        "lf1-cdn-tos.bytegoofy.com", "zhanzhang.baidu.com",
     )
     gate = staticmethod(validate_guazi)
