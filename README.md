@@ -269,6 +269,7 @@
 | [高途 / Gaotu](services/gaotu.md) | 仅 www.gaotu.cn：高途官网及同主机高途 App 和集团产品公开入口，不代表完整 App 流量。 | [获取地址](services/gaotu.md#规则地址) · [查看规则](ruleset/Gaotu.yaml) |
 | [扇贝单词英语版 / Shanbay Vocabulary](services/shanbay.md) | 仅 web.shanbay.com：扇贝英语官网的扇贝单词英语版介绍与学习入口，不代表完整 App 流量。 | [获取地址](services/shanbay.md#规则地址) · [查看规则](ruleset/Shanbay.yaml) |
 | [墨墨背单词 / MaiMemo](services/maimemo.md) | 仅 www.maimemo.com：墨墨背单词官网及同主机公开政策与产品介绍，不代表完整 App 流量。 | [获取地址](services/maimemo.md#规则地址) · [查看规则](ruleset/MaiMemo.yaml) |
+| [粉笔 / Fenbi](services/fenbi.md) | 仅 www.fenbi.com：粉笔教育官网及同主机多类考试介绍，不代表完整 App 流量。 | [获取地址](services/fenbi.md#规则地址) · [查看规则](ruleset/Fenbi.yaml) |
 
 ### 安全与基础
 

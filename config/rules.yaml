@@ -353,6 +353,8 @@ rules:
   - RULE-SET,Shanbay,🐚 扇贝单词英语版
   # 墨墨背单词：只纳入已核实的精确公开主机；安全与游戏优先。
   - RULE-SET,MaiMemo,🧠 墨墨背单词
+  # 粉笔：只纳入已核实的精确公开主机；安全与游戏优先。
+  - RULE-SET,Fenbi,🖊️ 粉笔
   # 精确 Siri/PCC/AI 扩展主机必须先于通用 Apple；复用已有 AI 策略。
   - RULE-SET,SiriAI,🤖 AI 服务
   - RULE-SET,Apple,🍎 Apple

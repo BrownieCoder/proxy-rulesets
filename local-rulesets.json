@@ -706,5 +706,9 @@
   "MaiMemo": {
     "path": "ruleset/MaiMemo.yaml",
     "behavior": "classical"
+  },
+  "Fenbi": {
+    "path": "ruleset/Fenbi.yaml",
+    "behavior": "classical"
   }
 }

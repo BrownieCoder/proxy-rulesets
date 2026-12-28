@@ -1206,3 +1206,9 @@ rule-providers:
     url: https://raw.githubusercontent.com/BrownieCoder/proxy-rulesets/main/ruleset/MaiMemo.yaml
     interval: 86400
     path: ./ruleset-cache/MaiMemo.yaml
+  Fenbi:
+    type: http
+    behavior: classical
+    url: https://raw.githubusercontent.com/BrownieCoder/proxy-rulesets/main/ruleset/Fenbi.yaml
+    interval: 86400
+    path: ./ruleset-cache/Fenbi.yaml
