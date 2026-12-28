@@ -634,5 +634,9 @@
   "SpringAirlines": {
     "path": "ruleset/SpringAirlines.yaml",
     "behavior": "classical"
+  },
+  "XPeng": {
+    "path": "ruleset/XPeng.yaml",
+    "behavior": "classical"
   }
 }

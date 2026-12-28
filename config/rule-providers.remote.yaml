@@ -1098,3 +1098,9 @@ rule-providers:
     url: https://raw.githubusercontent.com/BrownieCoder/proxy-rulesets/main/ruleset/SpringAirlines.yaml
     interval: 86400
     path: ./ruleset-cache/SpringAirlines.yaml
+  XPeng:
+    type: http
+    behavior: classical
+    url: https://raw.githubusercontent.com/BrownieCoder/proxy-rulesets/main/ruleset/XPeng.yaml
+    interval: 86400
+    path: ./ruleset-cache/XPeng.yaml

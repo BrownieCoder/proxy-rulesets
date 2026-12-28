@@ -1611,6 +1611,15 @@
     "warning": "官网精确主机全部路径随组，非原生 App 专属。裸域 `ch.com` 首跳保持原路由，落地 www 后进入新组。同主机隐私政策、下载介绍和可能的票务路径也随组。另域账号、航班、客服、国际语言站、企业业务、静态素材及共享验证主机独立匹配。未查航班、登录、预约、订票、值机或支付。未下载客户端或实测原生流量，不保证业务可用。 同主机 `/privacy` 随组，另域登录状态检查框架及关联政策导航独立匹配。 规则按主机匹配，不按 URL 路径或进程匹配；跨主机请求独立匹配，可能使用不同出口。[官方依据与范围](../research/SpringAirlines-routing.md)。"
   },
   {
+    "id": "xpeng",
+    "provider": "XPeng",
+    "name": "小鹏汽车 / XPENG",
+    "category": "出行",
+    "description": "仅 www.xiaopeng.com：小鹏官网、同主机车型与 App 介绍，不代表完整 App 流量。",
+    "policyLabel": "公开入口：默认直连，可选代理",
+    "warning": "官网精确主机全部路径随组，非原生 App 专属。裸域 `xiaopeng.com` 首跳保持原路由，落地 www 后进入新组。同主机其他车型以及预约路径也随组；另域社区、商城、投资者、活动与商店隐私入口、素材和招聘保持原路由。未预约试驾、选购、登录、充电、支付或操作车辆。未下载客户端或实测原生流量，不保证业务可用。 试驾链接 `https://xiaopeng.com/appointment.html` 初始请求仍走 ChinaMax；301 跳至 `https://www.xiaopeng.com/appointment.html` 后才进入小鹏组。隐私页另域图片 xps11.xiaopeng.com 独立选路。 规则按主机匹配，不按 URL 路径或进程匹配；跨主机请求独立匹配，可能使用不同出口。[官方依据与范围](../research/XPeng-routing.md)。"
+  },
+  {
     "id": "privacy",
     "provider": "Privacy",
     "name": "隐私拦截",
