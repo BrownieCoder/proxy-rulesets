@@ -740,3 +740,7 @@ rule-providers:
     type: file
     behavior: classical
     path: ./ruleset/LiAuto.yaml
+  Yunmanman:
+    type: file
+    behavior: classical
+    path: ./ruleset/Yunmanman.yaml

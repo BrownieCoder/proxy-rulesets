@@ -642,5 +642,9 @@
   "LiAuto": {
     "path": "ruleset/LiAuto.yaml",
     "behavior": "classical"
+  },
+  "Yunmanman": {
+    "path": "ruleset/Yunmanman.yaml",
+    "behavior": "classical"
   }
 }

@@ -6633,6 +6633,24 @@ def validate_li_auto(root: Path = ROOT) -> None:
     )
 
 
+def validate_yunmanman(root: Path = ROOT) -> None:
+    from public_app import validate_public_app
+
+    parse_policy_groups(root)
+    validate_public_app(
+        root, provider="Yunmanman", target="🚚 运满满货主",
+        host="www.ymm56.com",
+        controls=(
+            "ymm56.com", "beian.miit.gov.cn", "imagecdn.ymm56.com", "jobs.fulltruckalliance.com",
+            "m.ymm56.com", "qiye.ymm56.com", "static.ymm56.com", "www.12377.cn",
+            "www.beian.gov.cn", "www.fulltruckalliance.com", "www.ymm-ccl.com", "static.56qq.com",
+            "apps.apple.com",
+            "mbd.baidu.com", "haokan.baidu.com", "v.qq.com", "image.ymm56.com",
+            "ymm.oss-cn-hangzhou.aliyuncs.com", "maliang.ymm56.com",
+        ),
+    )
+
+
 def validate_tree(root: Path = ROOT) -> int:
     sources = json.loads((root / "sources.json").read_text(encoding="utf-8"))
     local_sources = json.loads((root / "local-rulesets.json").read_text(encoding="utf-8"))
@@ -6831,6 +6849,7 @@ def validate_tree(root: Path = ROOT) -> int:
     validate_spring_airlines(root)
     validate_xpeng(root)
     validate_li_auto(root)
+    validate_yunmanman(root)
     validate_policy_group_runtime_fields(root)
     from generate_catalog import generate
     generate(root)
