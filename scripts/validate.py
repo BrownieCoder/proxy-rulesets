@@ -6528,6 +6528,96 @@ def validate_gaotu(root: Path = ROOT) -> None:
     )
 
 
+def validate_zto(root: Path = ROOT) -> None:
+    from public_app import validate_public_app
+
+    parse_policy_groups(root)
+    validate_public_app(
+        root, provider="ZTO", target="📦 中通快递",
+        host="www.zto.com",
+        controls=(
+            "zto.com", "api.map.baidu.com", "beian.miit.gov.cn", "cdn.dingxiang-inc.com",
+            "en.zto.com", "fscdn.zto.com", "hm.baidu.com", "res.wx.qq.com", "tuxi.com",
+            "www.zto-airlines.com", "www.zto56.com", "www.ztocc.com", "www.ztocwst.com",
+            "www.ztofinance.com", "www.ztoglobal.com", "www.ztopay.com.cn", "ztozy.com",
+            "yundadan-im-extend.zto.com", "apps.apple.com",
+            "hdgateway.zto.com", "mapi.zto.com", "fs.zto.com", "file-storage.gw.zt-express.com",
+            "my.zto.com", "official-pc-web.ztosys.com", "official-usercenter-web.ztosys.com",
+        ),
+    )
+
+
+def validate_bth_hotels(root: Path = ROOT) -> None:
+    from public_app import validate_public_app
+
+    parse_policy_groups(root)
+    validate_public_app(
+        root, provider="BTHHotels", target="🏨 首旅如家",
+        host="www.bthhotels.com",
+        controls=(
+            "bthhotels.com", "activity.bthhotels.com", "api.map.baidu.com", "beian.miit.gov.cn",
+            "eps.bthhotels.com", "ir.bthhotels.com", "login2.bthhotels.com", "s22.cnzz.com",
+            "sl-xcx-front.homeinns.com", "webapi.amap.com", "webimgs.bthhotels.com",
+            "www.beian.gov.cn", "app.homeinns.com", "apps.apple.com",
+            "www.google-analytics.com", "hm.baidu.com",
+        ),
+    )
+
+
+def validate_hainan_airlines(root: Path = ROOT) -> None:
+    from public_app import validate_public_app
+
+    parse_policy_groups(root)
+    validate_public_app(
+        root, provider="HainanAirlines", target="✈️ 海南航空",
+        host="www.hnair.com",
+        controls=(
+            "hnair.com", "ccgn.hnair.com", "csp.hnair.com", "dkh.hnair.com", "espb2b.hnair.com",
+            "ffp.hnair.com", "gt.hnair.com", "im.hnair.com", "m.hnair.com", "new.hnair.com",
+            "recruitment.hnair.com", "trip.hnair.com", "www.hainanairlines.com",
+            "www.hnacargo.com", "www.hongkongairlines.com", "www.tianjin-air.com", "wza.hnair.com",
+            "zzgq.hnair.com", "apps.apple.com",
+            "search.hnair.com", "www.wepoints.com.cn", "www.jdair.net", "www.luckyair.net",
+            "www.westair.cn", "www.fuzhou-air.cn",
+        ),
+    )
+
+
+def validate_spring_airlines(root: Path = ROOT) -> None:
+    from public_app import validate_public_app
+
+    parse_policy_groups(root)
+    validate_public_app(
+        root, provider="SpringAirlines", target="✈️ 春秋航空",
+        host="www.ch.com",
+        controls=(
+            "ch.com", "account.ch.com", "ajax.springairlines.com", "appmedia.springairlines.com",
+            "ask.ch.com", "b2b.ch.com", "castatic.fengkongcloud.cn", "en.ch.com", "flights.ch.com",
+            "gds-openapi.springairlines.com", "help.ch.com", "hk.ch.com", "job.ch.com",
+            "jp.ch.com", "kr.ch.com", "media.springairlines.com", "money.ch.com", "news.ch.com",
+            "pages.ch.com", "static.geetest.com", "th.ch.com", "trip.ch.com", "apps.apple.com",
+            "passport.ch.com", "cms.ch.com", "www.springtour.com",
+        ),
+    )
+
+
+def validate_xpeng(root: Path = ROOT) -> None:
+    from public_app import validate_public_app
+
+    parse_policy_groups(root)
+    validate_public_app(
+        root, provider="XPeng", target="🚗 小鹏汽车",
+        host="www.xiaopeng.com",
+        controls=(
+            "xiaopeng.com", "bbs.xiaopeng.com", "beian.miit.gov.cn", "cn.aridge.com",
+            "events.xiaopeng.com", "ir.xiaopeng.com", "s.xiaopeng.com", "security.xiaopeng.com",
+            "sip.xiaopeng.com", "store.xiaopeng.com", "vd.xiaopeng.com", "weibo.com",
+            "www.beian.gov.cn", "xiaopeng.jobs.feishu.cn", "xps01.xiaopeng.com", "apps.apple.com",
+            "xps11.xiaopeng.com",
+        ),
+    )
+
+
 def validate_li_auto(root: Path = ROOT) -> None:
     from public_app import validate_public_app
 
@@ -6735,6 +6825,11 @@ def validate_tree(root: Path = ROOT) -> int:
     validate_china_southern(root)
     validate_netease_yanxuan(root)
     validate_gaotu(root)
+    validate_zto(root)
+    validate_bth_hotels(root)
+    validate_hainan_airlines(root)
+    validate_spring_airlines(root)
+    validate_xpeng(root)
     validate_li_auto(root)
     validate_policy_group_runtime_fields(root)
     from generate_catalog import generate
