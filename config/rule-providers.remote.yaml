@@ -1080,3 +1080,9 @@ rule-providers:
     url: https://raw.githubusercontent.com/BrownieCoder/proxy-rulesets/main/ruleset/ZTO.yaml
     interval: 86400
     path: ./ruleset-cache/ZTO.yaml
+  BTHHotels:
+    type: http
+    behavior: classical
+    url: https://raw.githubusercontent.com/BrownieCoder/proxy-rulesets/main/ruleset/BTHHotels.yaml
+    interval: 86400
+    path: ./ruleset-cache/BTHHotels.yaml

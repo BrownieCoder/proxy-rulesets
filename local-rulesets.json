@@ -622,5 +622,9 @@
   "ZTO": {
     "path": "ruleset/ZTO.yaml",
     "behavior": "classical"
+  },
+  "BTHHotels": {
+    "path": "ruleset/BTHHotels.yaml",
+    "behavior": "classical"
   }
 }

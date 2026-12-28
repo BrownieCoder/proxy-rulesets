@@ -6547,6 +6547,23 @@ def validate_zto(root: Path = ROOT) -> None:
     )
 
 
+def validate_bth_hotels(root: Path = ROOT) -> None:
+    from public_app import validate_public_app
+
+    parse_policy_groups(root)
+    validate_public_app(
+        root, provider="BTHHotels", target="🏨 首旅如家",
+        host="www.bthhotels.com",
+        controls=(
+            "bthhotels.com", "activity.bthhotels.com", "api.map.baidu.com", "beian.miit.gov.cn",
+            "eps.bthhotels.com", "ir.bthhotels.com", "login2.bthhotels.com", "s22.cnzz.com",
+            "sl-xcx-front.homeinns.com", "webapi.amap.com", "webimgs.bthhotels.com",
+            "www.beian.gov.cn", "app.homeinns.com", "apps.apple.com",
+            "www.google-analytics.com", "hm.baidu.com",
+        ),
+    )
+
+
 def validate_tree(root: Path = ROOT) -> int:
     sources = json.loads((root / "sources.json").read_text(encoding="utf-8"))
     local_sources = json.loads((root / "local-rulesets.json").read_text(encoding="utf-8"))
@@ -6740,6 +6757,7 @@ def validate_tree(root: Path = ROOT) -> int:
     validate_netease_yanxuan(root)
     validate_gaotu(root)
     validate_zto(root)
+    validate_bth_hotels(root)
     validate_policy_group_runtime_fields(root)
     from generate_catalog import generate
     generate(root)
