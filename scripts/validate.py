@@ -6539,6 +6539,7 @@ def validate_xuetangx(root: Path = ROOT) -> None:
             "xuetangx.com", "next.xuetangx.com", "proxt-cdn.xuetangx.com", "qn-c27.xuetangx.com",
             "s.xuetangx.com", "static-cdn.xuetangx.com", "storagecdn.xuetangx.com",
             "fe-static-yuketang.yuketang.cn", "cdn.mathjax.org", "res.wx.qq.com", "apps.apple.com",
+            "qn-next.xuetangx.com", "hzau.yuketang.cn", "sycm.yuketang.cn",
         ),
     )
 

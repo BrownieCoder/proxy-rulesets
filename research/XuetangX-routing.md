@@ -13,9 +13,17 @@
 
 ## 作用与边界
 
-`www.xuetangx.com` 全部路径随组，包括同主机 App 下载介绍及可能存在的账号、课程、考试入口。裸域首跳保留，落地 www 才入组。另域协议、雨课堂、共享资源与微信脚本主机保持原路由，`cdn.mathjax.org` 仍走 Final。仅核对静态框架，未登录、选课、考试、执行脚本、下载或实测原生流量。 规则按主机匹配，不按 URL 路径或进程匹配；跨主机请求独立匹配，可能使用不同出口。
+`www.xuetangx.com` 全部路径随组，包括同主机 App 下载介绍及可能存在的账号、课程、考试入口。裸域首跳保留，落地 www 才入组。另域协议、雨课堂、共享资源与微信脚本主机保持原路由，`cdn.mathjax.org` 仍走 Final。仅核对静态框架，未登录、选课、考试、执行脚本、下载或实测原生流量。 只匹配 www 官网的精确主机。学分课指南与两个学校专属入口分别选路，实际课程入口以所在学校通知为准。 规则按主机匹配，不按 URL 路径或进程匹配；跨主机请求独立匹配，可能使用不同出口。
 
 基线离线首匹配为 `ChinaMax → 🇨🇳 China-Global`。新增规则位于隐私与劫持拦截、游戏和既有 App 之后，SiriAI 及通用规则之前；保留原有游戏回退和末尾 MATCH。只做离线域名首匹配验证，不包含真实 DNS、GeoIP、UDP 或设备端抓包。
+
+### 另域入口与静态证据
+
+2026-12-28 · [学堂云指南一，第 3 页](https://qn-next.xuetangx.com/17114448942104.pdf#page=3)、[学堂云指南二，第 2 页](https://qn-next.xuetangx.com/16883613741834.pdf#page=2)。公开指南由 qn-next.xuetangx.com 托管。第一份第 3 页和第二份第 2 页分别明确 hzau.yuketang.cn、sycm.yuketang.cn 为学校专属学习入口；第二份还区分学校平台与公共官网。仅核对指定页面，不访问校内入口、登录、选课或考试。
+
+新增排除对照（3 项）：下列结果以本 PR 原始提交与共同基线分别核对，两者一致，并非将这些主机加入分流。
+
+- `ChinaMax → 🇨🇳 China-Global`：`qn-next.xuetangx.com`、`hzau.yuketang.cn`、`sycm.yuketang.cn`。
 
 以下为本 PR 单独对比该基线的排除结果；其他独立规则后续可能改变它们的首匹配。本组不接管这些主机。
 
@@ -27,4 +35,4 @@
 
 ## English scope
 
-All paths on `www.xuetangx.com` are covered, including the App download entry and possible account, course and exam pages. The bare host retains its first-hop route before redirecting to www. Separate policy, Rain Classroom, shared resources and WeChat script hosts remain independent; `cdn.mathjax.org` stays on Final. Static shells only; no sign-in, enrollment, exams, scripts, downloads or native traffic tested. Matching is by exact host, not by URL path or process. Cross-host requests are routed independently. The default is DIRECT; neither native App coverage nor service availability is guaranteed.
+All paths on `www.xuetangx.com` are covered, including the App download entry and possible account, course and exam pages. The bare host retains its first-hop route before redirecting to www. Separate policy, Rain Classroom, shared resources and WeChat script hosts remain independent; `cdn.mathjax.org` stays on Final. Static shells only; no sign-in, enrollment, exams, scripts, downloads or native traffic tested. The www site is an exact match only. The guide host and the two documented school-specific platforms keep their separate routes; use the entry specified by the relevant school. Only public guide pages were inspected, not sign-in, classes or exams. Matching is by exact host, not by URL path or process. Cross-host requests are routed independently. The default is DIRECT; neither native App coverage nor service availability is guaranteed.

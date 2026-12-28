@@ -19,7 +19,7 @@ https://raw.githubusercontent.com/BrownieCoder/proxy-rulesets/main/ruleset/Xueta
 
 推荐：**公开入口：默认直连，可选代理**。现有规则目标：`🏫 学堂在线`。共 **1 条**规则。
 
-`www.xuetangx.com` 全部路径随组，包括同主机 App 下载介绍及可能存在的账号、课程、考试入口。裸域首跳保留，落地 www 才入组。另域协议、雨课堂、共享资源与微信脚本主机保持原路由，`cdn.mathjax.org` 仍走 Final。仅核对静态框架，未登录、选课、考试、执行脚本、下载或实测原生流量。 规则按主机匹配，不按 URL 路径或进程匹配；跨主机请求独立匹配，可能使用不同出口。[官方依据与范围](../research/XuetangX-routing.md)。
+`www.xuetangx.com` 全部路径随组，包括同主机 App 下载介绍及可能存在的账号、课程、考试入口。裸域首跳保留，落地 www 才入组。另域协议、雨课堂、共享资源与微信脚本主机保持原路由，`cdn.mathjax.org` 仍走 Final。仅核对静态框架，未登录、选课、考试、执行脚本、下载或实测原生流量。 只匹配 www 官网的精确主机。学分课指南与两个学校专属入口分别选路，实际课程入口以所在学校通知为准。 规则按主机匹配，不按 URL 路径或进程匹配；跨主机请求独立匹配，可能使用不同出口。[官方依据与范围](../research/XuetangX-routing.md)。
 
 单个文件不包含完整分流方案中的前置保护和补充规则；组合使用时参考[有序规则](../config/rules.yaml)与[高级说明](../docs/advanced.md)。
 
