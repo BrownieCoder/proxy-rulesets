@@ -19,7 +19,7 @@ https://raw.githubusercontent.com/BrownieCoder/proxy-rulesets/main/ruleset/Yangc
 
 推荐：**公开入口：默认直连，可选代理**。现有规则目标：`🧅 洋葱学园`。共 **1 条**规则。
 
-仅精确裸域 `yangcongxueyuan.com` 的全部路径随组，包括同主机集团介绍、家长或其他产品页面及可能存在的账号入口；不是通配规则。旧域与 www 首跳仍独立匹配，跳转至本裸域后才入组；另域学校站、隐私链接和资源保留原路由。未登录、访问课程、报名、付款、下载或实测原生流量。 规则按主机匹配，不按 URL 路径或进程匹配；跨主机请求独立匹配，可能使用不同出口。[官方依据与范围](../research/Yangcong-routing.md)。
+仅精确裸域 `yangcongxueyuan.com` 的全部路径随组，包括同主机集团介绍、家长或其他产品页面及可能存在的账号入口；不是通配规则。旧域与 www 首跳仍独立匹配，跳转至本裸域后才入组；另域学校站、隐私链接和资源保留原路由。未登录、访问课程、报名、付款、下载或实测原生流量。 旧域 `yangcong345.com/mobile_user_agreement_4.0.html` 仍按原主机匹配。HTTP 分支 sdk.zhugeio.com 保持 Final，HTTPS 分支 zgsdk.zhugeio.com 仍被 Privacy 拒绝，不能据此认定原生 App 实际加载它们。 规则按主机匹配，不按 URL 路径或进程匹配；跨主机请求独立匹配，可能使用不同出口。[官方依据与范围](../research/Yangcong-routing.md)。
 
 单个文件不包含完整分流方案中的前置保护和补充规则；组合使用时参考[有序规则](../config/rules.yaml)与[高级说明](../docs/advanced.md)。
 

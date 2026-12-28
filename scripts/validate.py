@@ -6539,6 +6539,7 @@ def validate_yangcong(root: Path = ROOT) -> None:
             "www.yangcongxueyuan.com", "www.yangcong345.com", "yangcong345.com",
             "fp.yangcong345.com", "school.yangcongxueyuan.com", "o67yc4vxc.qnssl.com",
             "apps.apple.com",
+            "sdk.zhugeio.com", "zgsdk.zhugeio.com",
         ),
     )
 
