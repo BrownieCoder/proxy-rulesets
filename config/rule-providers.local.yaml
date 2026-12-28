@@ -828,3 +828,7 @@ rule-providers:
     type: file
     behavior: classical
     path: ./ruleset/Yangcong.yaml
+  JiaxiaoYidiantong:
+    type: file
+    behavior: classical
+    path: ./ruleset/JiaxiaoYidiantong.yaml

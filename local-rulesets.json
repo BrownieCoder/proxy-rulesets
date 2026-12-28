@@ -730,5 +730,9 @@
   "Yangcong": {
     "path": "ruleset/Yangcong.yaml",
     "behavior": "classical"
+  },
+  "JiaxiaoYidiantong": {
+    "path": "ruleset/JiaxiaoYidiantong.yaml",
+    "behavior": "classical"
   }
 }
