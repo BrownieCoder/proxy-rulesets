@@ -702,5 +702,9 @@
   "Shanbay": {
     "path": "ruleset/Shanbay.yaml",
     "behavior": "classical"
+  },
+  "MaiMemo": {
+    "path": "ruleset/MaiMemo.yaml",
+    "behavior": "classical"
   }
 }

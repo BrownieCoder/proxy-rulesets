@@ -800,3 +800,7 @@ rule-providers:
     type: file
     behavior: classical
     path: ./ruleset/Shanbay.yaml
+  MaiMemo:
+    type: file
+    behavior: classical
+    path: ./ruleset/MaiMemo.yaml

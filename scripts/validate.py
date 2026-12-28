@@ -6890,6 +6890,22 @@ def validate_shanbay(root: Path = ROOT) -> None:
     )
 
 
+def validate_maimemo(root: Path = ROOT) -> None:
+    from public_app import validate_public_app
+
+    parse_policy_groups(root)
+    validate_public_app(
+        root, provider="MaiMemo", target="🧠 墨墨背单词",
+        host="www.maimemo.com",
+        controls=(
+            "maimemo.com", "app.eduyun.cn", "tc-apis.maimemo.com", "cdn-by.maimemo.com",
+            "itunes.apple.com", "api.maimemo.com", "apps.apple.com",
+            "memodocs.maimemo.com", "open.maimemo.com", "accounts.maimemo.com",
+            "memodocs-files.maimemo.com",
+        ),
+    )
+
+
 def validate_tree(root: Path = ROOT) -> int:
     sources = json.loads((root / "sources.json").read_text(encoding="utf-8"))
     local_sources = json.loads((root / "local-rulesets.json").read_text(encoding="utf-8"))
@@ -7103,6 +7119,7 @@ def validate_tree(root: Path = ROOT) -> int:
     validate_guazi(root)
     validate_jike(root)
     validate_shanbay(root)
+    validate_maimemo(root)
     validate_policy_group_runtime_fields(root)
     from generate_catalog import generate
     generate(root)
