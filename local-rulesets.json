@@ -654,5 +654,9 @@
   "LuckinCoffee": {
     "path": "ruleset/LuckinCoffee.yaml",
     "behavior": "classical"
+  },
+  "SichuanAirlines": {
+    "path": "ruleset/SichuanAirlines.yaml",
+    "behavior": "classical"
   }
 }

@@ -752,3 +752,7 @@ rule-providers:
     type: file
     behavior: classical
     path: ./ruleset/LuckinCoffee.yaml
+  SichuanAirlines:
+    type: file
+    behavior: classical
+    path: ./ruleset/SichuanAirlines.yaml
