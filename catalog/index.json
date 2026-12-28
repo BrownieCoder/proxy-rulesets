@@ -2628,6 +2628,21 @@
       "ruleCount": 1
     },
     {
+      "id": "yangcong",
+      "provider": "Yangcong",
+      "name": "洋葱学园 / Yangcong Academy",
+      "category": "教育",
+      "description": "仅 yangcongxueyuan.com：洋葱学园官网及同主机多产品公开介绍，不代表完整 App 流量。",
+      "policyLabel": "公开入口：默认直连，可选代理",
+      "warning": "仅精确裸域 `yangcongxueyuan.com` 的全部路径随组，包括同主机集团介绍、家长或其他产品页面及可能存在的账号入口；不是通配规则。旧域与 www 首跳仍独立匹配，跳转至本裸域后才入组；另域学校站、隐私链接和资源保留原路由。未登录、访问课程、报名、付款、下载或实测原生流量。 规则按主机匹配，不按 URL 路径或进程匹配；跨主机请求独立匹配，可能使用不同出口。[官方依据与范围](../research/Yangcong-routing.md)。",
+      "path": "ruleset/Yangcong.yaml",
+      "policy": "🧅 洋葱学园",
+      "rawUrl": "https://raw.githubusercontent.com/BrownieCoder/proxy-rulesets/main/ruleset/Yangcong.yaml",
+      "sourceUrl": "https://github.com/BrownieCoder/proxy-rulesets/blob/main/ruleset/Yangcong.yaml",
+      "page": "services/yangcong.md",
+      "ruleCount": 1
+    },
+    {
       "id": "privacy",
       "provider": "Privacy",
       "name": "隐私拦截",

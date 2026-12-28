@@ -716,3 +716,7 @@ rule-providers:
     type: file
     behavior: classical
     path: ./ruleset/Gaotu.yaml
+  Yangcong:
+    type: file
+    behavior: classical
+    path: ./ruleset/Yangcong.yaml
