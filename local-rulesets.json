@@ -630,5 +630,9 @@
   "HainanAirlines": {
     "path": "ruleset/HainanAirlines.yaml",
     "behavior": "classical"
+  },
+  "SpringAirlines": {
+    "path": "ruleset/SpringAirlines.yaml",
+    "behavior": "classical"
   }
 }

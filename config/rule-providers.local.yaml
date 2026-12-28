@@ -728,3 +728,7 @@ rule-providers:
     type: file
     behavior: classical
     path: ./ruleset/HainanAirlines.yaml
+  SpringAirlines:
+    type: file
+    behavior: classical
+    path: ./ruleset/SpringAirlines.yaml

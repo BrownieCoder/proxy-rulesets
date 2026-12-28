@@ -125,6 +125,7 @@
 | [中国南方航空 / China Southern Airlines](services/china-southern.md) | 仅 www.csair.com：中国南方航空官方网页版及同主机公开入口，不代表完整 App 流量。 | [获取地址](services/china-southern.md#规则地址) · [查看规则](ruleset/ChinaSouthern.yaml) |
 | [首旅如家 / BTG Homeinns](services/bth-hotels.md) | 仅 www.bthhotels.com：集团酒店官网及同主机 App 下载介绍和多品牌酒店入口，不代表完整 App 流量。 | [获取地址](services/bth-hotels.md#规则地址) · [查看规则](ruleset/BTHHotels.yaml) |
 | [海南航空 / Hainan Airlines](services/hainan-airlines.md) | 仅 www.hnair.com：海航官网及同主机航班和客户端介绍，不代表完整 App 流量。 | [获取地址](services/hainan-airlines.md#规则地址) · [查看规则](ruleset/HainanAirlines.yaml) |
+| [春秋航空 / Spring Airlines](services/spring-airlines.md) | 仅 www.ch.com：春秋航空官网、同主机机票入口及公开政策，不代表完整 App 流量。 | [获取地址](services/spring-airlines.md#规则地址) · [查看规则](ruleset/SpringAirlines.yaml) |
 
 ### 社交
 

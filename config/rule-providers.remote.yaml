@@ -1092,3 +1092,9 @@ rule-providers:
     url: https://raw.githubusercontent.com/BrownieCoder/proxy-rulesets/main/ruleset/HainanAirlines.yaml
     interval: 86400
     path: ./ruleset-cache/HainanAirlines.yaml
+  SpringAirlines:
+    type: http
+    behavior: classical
+    url: https://raw.githubusercontent.com/BrownieCoder/proxy-rulesets/main/ruleset/SpringAirlines.yaml
+    interval: 86400
+    path: ./ruleset-cache/SpringAirlines.yaml

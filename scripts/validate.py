@@ -6583,6 +6583,24 @@ def validate_hainan_airlines(root: Path = ROOT) -> None:
     )
 
 
+def validate_spring_airlines(root: Path = ROOT) -> None:
+    from public_app import validate_public_app
+
+    parse_policy_groups(root)
+    validate_public_app(
+        root, provider="SpringAirlines", target="✈️ 春秋航空",
+        host="www.ch.com",
+        controls=(
+            "ch.com", "account.ch.com", "ajax.springairlines.com", "appmedia.springairlines.com",
+            "ask.ch.com", "b2b.ch.com", "castatic.fengkongcloud.cn", "en.ch.com", "flights.ch.com",
+            "gds-openapi.springairlines.com", "help.ch.com", "hk.ch.com", "job.ch.com",
+            "jp.ch.com", "kr.ch.com", "media.springairlines.com", "money.ch.com", "news.ch.com",
+            "pages.ch.com", "static.geetest.com", "th.ch.com", "trip.ch.com", "apps.apple.com",
+            "passport.ch.com", "cms.ch.com", "www.springtour.com",
+        ),
+    )
+
+
 def validate_tree(root: Path = ROOT) -> int:
     sources = json.loads((root / "sources.json").read_text(encoding="utf-8"))
     local_sources = json.loads((root / "local-rulesets.json").read_text(encoding="utf-8"))
@@ -6778,6 +6796,7 @@ def validate_tree(root: Path = ROOT) -> int:
     validate_zto(root)
     validate_bth_hotels(root)
     validate_hainan_airlines(root)
+    validate_spring_airlines(root)
     validate_policy_group_runtime_fields(root)
     from generate_catalog import generate
     generate(root)
