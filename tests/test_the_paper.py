@@ -13,5 +13,7 @@ class ThePaperContract(contract.PublicAppContract):
         "thepaper.cn", "m.thepaper.cn", "imgpai.thepaper.cn", "apps.apple.com", "o.alicdn.com",
         "v.yunaq.com", "www.sixthtone.com", "www.pai-tech.net", "www.ipshanghai.cn",
         "www.douyin.com", "weibo.com", "beian.miit.gov.cn",
+        "audios.thepaper.cn", "cloudvideo.thepaper.cn", "app.thepaper.cn", "image.thepaper.cn",
+        "hm.baidu.com",
     )
     gate = staticmethod(validate_the_paper)

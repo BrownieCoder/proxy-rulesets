@@ -19,7 +19,7 @@ https://raw.githubusercontent.com/BrownieCoder/proxy-rulesets/main/ruleset/ThePa
 
 推荐：**公开入口：默认直连，可选代理**。现有规则目标：`📰 澎湃新闻`。共 **1 条**规则。
 
-仅精确主机 `www.thepaper.cn` 的全部路径随组，包括同主机时政与思想栏目、客户端介绍及可能存在的互动、账户和订阅路径，并非原生 App 专属。裸域 `thepaper.cn` 首跳保持原策略，重定向至 www 后才进入本组。另域移动版、图片、应用商店、关联媒体、外部社交、备案及第三方资源入口保持独立匹配。`www.sixthtone.com`、`www.pai-tech.net` 保持 Final，`apps.apple.com` 保持 Apple，`www.douyin.com`、`weibo.com` 仍走抖音、微博。未登录、进入具体业务、订阅、下单、支付、下载或实测原生流量，不保证内容或服务可用。 规则按主机匹配，不按 URL 路径或进程匹配；跨主机请求独立匹配，可能使用不同出口。[官方依据与范围](../research/ThePaper-routing.md)。
+仅精确主机 `www.thepaper.cn` 的全部路径随组，包括同主机时政与思想栏目、客户端介绍及可能存在的互动、账户和订阅路径，并非原生 App 专属。裸域 `thepaper.cn` 首跳保持原策略，重定向至 www 后才进入本组。另域移动版、图片、应用商店、关联媒体、外部社交、备案及第三方资源入口保持独立匹配。`www.sixthtone.com`、`www.pai-tech.net` 保持 Final，`apps.apple.com` 保持 Apple，`www.douyin.com`、`weibo.com` 仍走抖音、微博。未登录、进入具体业务、订阅、下单、支付、下载或实测原生流量，不保证内容或服务可用。 同主机文章页随组，另域音视频、客户端与图片独立匹配；hm.baidu.com 仍由 Privacy 拒绝。 规则按主机匹配，不按 URL 路径或进程匹配；跨主机请求独立匹配，可能使用不同出口。[官方依据与范围](../research/ThePaper-routing.md)。
 
 单个文件不包含完整分流方案中的前置保护和补充规则；组合使用时参考[有序规则](../config/rules.yaml)与[高级说明](../docs/advanced.md)。
 
