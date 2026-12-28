@@ -331,6 +331,8 @@ rules:
   - RULE-SET,SichuanAirlines,✈️ 四川航空
   # 澎湃新闻：只纳入已核实的精确公开主机；安全与游戏优先。
   - RULE-SET,ThePaper,📰 澎湃新闻
+  # 界面新闻：只纳入已核实的精确公开主机；安全与游戏优先。
+  - RULE-SET,Jiemian,🗞️ 界面新闻
   # 精确 Siri/PCC/AI 扩展主机必须先于通用 Apple；复用已有 AI 策略。
   - RULE-SET,SiriAI,🤖 AI 服务
   - RULE-SET,Apple,🍎 Apple

@@ -192,6 +192,7 @@
 | [运满满货主 / Yunmanman Shipper](services/yunmanman.md) | 仅 www.ymm56.com：运满满官网及同主机货主版和司机版介绍，不代表完整 App 流量。 | [获取地址](services/yunmanman.md#规则地址) · [查看规则](ruleset/Yunmanman.yaml) |
 | [瑞幸咖啡 / Luckin Coffee](services/luckin-coffee.md) | 仅 www.lkcoffee.com：瑞幸咖啡中文官网及同主机 App 和合作业务介绍，不代表完整 App 流量。 | [获取地址](services/luckin-coffee.md#规则地址) · [查看规则](ruleset/LuckinCoffee.yaml) |
 | [澎湃新闻 / The Paper](services/the-paper.md) | 仅 www.thepaper.cn：澎湃新闻官网与同主机客户端公开介绍，不代表完整 App 流量。 | [获取地址](services/the-paper.md#规则地址) · [查看规则](ruleset/ThePaper.yaml) |
+| [界面新闻 / Jiemian News](services/jiemian.md) | 仅 www.jiemian.com：界面新闻官网及同主机财经资讯公开入口，不代表完整 App 流量。 | [获取地址](services/jiemian.md#规则地址) · [查看规则](ruleset/Jiemian.yaml) |
 
 ### 支付与其他
 

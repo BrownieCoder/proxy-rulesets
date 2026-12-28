@@ -760,3 +760,7 @@ rule-providers:
     type: file
     behavior: classical
     path: ./ruleset/ThePaper.yaml
+  Jiemian:
+    type: file
+    behavior: classical
+    path: ./ruleset/Jiemian.yaml
