@@ -194,6 +194,7 @@
 | [澎湃新闻 / The Paper](services/the-paper.md) | 仅 www.thepaper.cn：澎湃新闻官网与同主机客户端公开介绍，不代表完整 App 流量。 | [获取地址](services/the-paper.md#规则地址) · [查看规则](ruleset/ThePaper.yaml) |
 | [界面新闻 / Jiemian News](services/jiemian.md) | 仅 www.jiemian.com：界面新闻官网及同主机财经资讯公开入口，不代表完整 App 流量。 | [获取地址](services/jiemian.md#规则地址) · [查看规则](ruleset/Jiemian.yaml) |
 | [南方周末 / Southern Weekly](services/southern-weekly.md) | 仅 www.infzm.com：南方周末官网及同主机公开内容入口，不代表完整 App 流量。 | [获取地址](services/southern-weekly.md#规则地址) · [查看规则](ruleset/SouthernWeekly.yaml) |
+| [财联社 / Cailian Press](services/cailian-press.md) | 仅 www.cls.cn：财联社官网及同主机财经快讯公开入口，不代表完整 App 流量。 | [获取地址](services/cailian-press.md#规则地址) · [查看规则](ruleset/CailianPress.yaml) |
 
 ### 支付与其他
 

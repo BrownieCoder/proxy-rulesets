@@ -768,3 +768,7 @@ rule-providers:
     type: file
     behavior: classical
     path: ./ruleset/SouthernWeekly.yaml
+  CailianPress:
+    type: file
+    behavior: classical
+    path: ./ruleset/CailianPress.yaml

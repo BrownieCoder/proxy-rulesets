@@ -670,5 +670,9 @@
   "SouthernWeekly": {
     "path": "ruleset/SouthernWeekly.yaml",
     "behavior": "classical"
+  },
+  "CailianPress": {
+    "path": "ruleset/CailianPress.yaml",
+    "behavior": "classical"
   }
 }

@@ -6754,6 +6754,23 @@ def validate_southern_weekly(root: Path = ROOT) -> None:
     )
 
 
+def validate_cailian_press(root: Path = ROOT) -> None:
+    from public_app import validate_public_app
+
+    parse_policy_groups(root)
+    validate_public_app(
+        root, provider="CailianPress", target="📈 财联社",
+        host="www.cls.cn",
+        controls=(
+            "cls.cn", "image.cls.cn", "cdnjs.cls.cn", "wwwjs.cls.cn", "fisbaobei.ifcert.cn",
+            "www.zhipin.com", "www.shjbzx.cn", "beian.miit.gov.cn", "www.beian.gov.cn",
+            "open.weixin.qq.com", "m.weibo.cn", "developer.huawei.com",
+            "m.cls.cn", "iav.cailianpress.com", "api3.cls.cn", "img.cls.cn",
+            "image.cailianpress.com",
+        ),
+    )
+
+
 def validate_tree(root: Path = ROOT) -> int:
     sources = json.loads((root / "sources.json").read_text(encoding="utf-8"))
     local_sources = json.loads((root / "local-rulesets.json").read_text(encoding="utf-8"))
@@ -6959,6 +6976,7 @@ def validate_tree(root: Path = ROOT) -> int:
     validate_the_paper(root)
     validate_jiemian(root)
     validate_southern_weekly(root)
+    validate_cailian_press(root)
     validate_policy_group_runtime_fields(root)
     from generate_catalog import generate
     generate(root)
