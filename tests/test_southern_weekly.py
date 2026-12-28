@@ -13,5 +13,7 @@ class SouthernWeeklyContract(contract.PublicAppContract):
         "infzm.com", "csr.infzm.com", "images.infzm.com", "passport.infzm.com", "www.nfpeople.com",
         "www.oeeee.com", "www.southcn.com", "at.alicdn.com", "s96.cnzz.com", "weibo.com",
         "www.21jingji.com", "beian.miit.gov.cn",
+        "static.nfzmy.com", "open.weixin.qq.com", "connect.qq.com", "open.weibo.com",
+        "developer.umeng.com",
     )
     gate = staticmethod(validate_southern_weekly)

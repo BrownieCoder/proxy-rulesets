@@ -2634,7 +2634,7 @@
       "category": "生活服务",
       "description": "仅 www.infzm.com：南方周末官网及同主机公开内容入口，不代表完整 App 流量。",
       "policyLabel": "公开入口：默认直连，可选代理",
-      "warning": "仅精确主机 `www.infzm.com` 的全部路径随组，包括同主机新闻、客户端政策及可能存在的账号、订阅和付费内容路径，并非原生 App 专属。`infzm.com` 裸域为另域品牌入口，初始请求保持原策略；本次未成功取得裸域根页响应，不推断其跳转。另域登录、品牌、善择云平台、图片资源、其他媒体和社交入口保持独立匹配。`weibo.com` 仍走微博，`s96.cnzz.com` 仍走 Final。未登录、进入具体业务、订阅、下单、支付、下载或实测原生流量，不保证内容或服务可用。 规则按主机匹配，不按 URL 路径或进程匹配；跨主机请求独立匹配，可能使用不同出口。[官方依据与范围](../research/SouthernWeekly-routing.md)。",
+      "warning": "仅精确主机 `www.infzm.com` 的全部路径随组，包括同主机新闻、客户端政策及可能存在的账号、订阅和付费内容路径，并非原生 App 专属。`infzm.com` 裸域为另域品牌入口，初始请求保持原策略；本次未成功取得裸域根页响应，不推断其跳转。另域登录、品牌、善择云平台、图片资源、其他媒体和社交入口保持独立匹配。`weibo.com` 仍走微博，`s96.cnzz.com` 仍走 Final。未登录、进入具体业务、订阅、下单、支付、下载或实测原生流量，不保证内容或服务可用。 同主机隐私入口随组；另域稿件传播统计政策与第三方说明链接保持独立匹配，不代表实测 SDK 流量。 规则按主机匹配，不按 URL 路径或进程匹配；跨主机请求独立匹配，可能使用不同出口。[官方依据与范围](../research/SouthernWeekly-routing.md)。",
       "path": "ruleset/SouthernWeekly.yaml",
       "policy": "🗞️ 南方周末",
       "rawUrl": "https://raw.githubusercontent.com/BrownieCoder/proxy-rulesets/main/ruleset/SouthernWeekly.yaml",
