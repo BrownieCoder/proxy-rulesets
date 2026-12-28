@@ -1074,6 +1074,96 @@ rule-providers:
     url: https://raw.githubusercontent.com/BrownieCoder/proxy-rulesets/main/ruleset/Gaotu.yaml
     interval: 86400
     path: ./ruleset-cache/Gaotu.yaml
+  ZTO:
+    type: http
+    behavior: classical
+    url: https://raw.githubusercontent.com/BrownieCoder/proxy-rulesets/main/ruleset/ZTO.yaml
+    interval: 86400
+    path: ./ruleset-cache/ZTO.yaml
+  BTHHotels:
+    type: http
+    behavior: classical
+    url: https://raw.githubusercontent.com/BrownieCoder/proxy-rulesets/main/ruleset/BTHHotels.yaml
+    interval: 86400
+    path: ./ruleset-cache/BTHHotels.yaml
+  HainanAirlines:
+    type: http
+    behavior: classical
+    url: https://raw.githubusercontent.com/BrownieCoder/proxy-rulesets/main/ruleset/HainanAirlines.yaml
+    interval: 86400
+    path: ./ruleset-cache/HainanAirlines.yaml
+  SpringAirlines:
+    type: http
+    behavior: classical
+    url: https://raw.githubusercontent.com/BrownieCoder/proxy-rulesets/main/ruleset/SpringAirlines.yaml
+    interval: 86400
+    path: ./ruleset-cache/SpringAirlines.yaml
+  XPeng:
+    type: http
+    behavior: classical
+    url: https://raw.githubusercontent.com/BrownieCoder/proxy-rulesets/main/ruleset/XPeng.yaml
+    interval: 86400
+    path: ./ruleset-cache/XPeng.yaml
+  LiAuto:
+    type: http
+    behavior: classical
+    url: https://raw.githubusercontent.com/BrownieCoder/proxy-rulesets/main/ruleset/LiAuto.yaml
+    interval: 86400
+    path: ./ruleset-cache/LiAuto.yaml
+  Yunmanman:
+    type: http
+    behavior: classical
+    url: https://raw.githubusercontent.com/BrownieCoder/proxy-rulesets/main/ruleset/Yunmanman.yaml
+    interval: 86400
+    path: ./ruleset-cache/Yunmanman.yaml
+  GeelyAuto:
+    type: http
+    behavior: classical
+    url: https://raw.githubusercontent.com/BrownieCoder/proxy-rulesets/main/ruleset/GeelyAuto.yaml
+    interval: 86400
+    path: ./ruleset-cache/GeelyAuto.yaml
+  LuckinCoffee:
+    type: http
+    behavior: classical
+    url: https://raw.githubusercontent.com/BrownieCoder/proxy-rulesets/main/ruleset/LuckinCoffee.yaml
+    interval: 86400
+    path: ./ruleset-cache/LuckinCoffee.yaml
+  SichuanAirlines:
+    type: http
+    behavior: classical
+    url: https://raw.githubusercontent.com/BrownieCoder/proxy-rulesets/main/ruleset/SichuanAirlines.yaml
+    interval: 86400
+    path: ./ruleset-cache/SichuanAirlines.yaml
+  ThePaper:
+    type: http
+    behavior: classical
+    url: https://raw.githubusercontent.com/BrownieCoder/proxy-rulesets/main/ruleset/ThePaper.yaml
+    interval: 86400
+    path: ./ruleset-cache/ThePaper.yaml
+  Jiemian:
+    type: http
+    behavior: classical
+    url: https://raw.githubusercontent.com/BrownieCoder/proxy-rulesets/main/ruleset/Jiemian.yaml
+    interval: 86400
+    path: ./ruleset-cache/Jiemian.yaml
+  SouthernWeekly:
+    type: http
+    behavior: classical
+    url: https://raw.githubusercontent.com/BrownieCoder/proxy-rulesets/main/ruleset/SouthernWeekly.yaml
+    interval: 86400
+    path: ./ruleset-cache/SouthernWeekly.yaml
+  CailianPress:
+    type: http
+    behavior: classical
+    url: https://raw.githubusercontent.com/BrownieCoder/proxy-rulesets/main/ruleset/CailianPress.yaml
+    interval: 86400
+    path: ./ruleset-cache/CailianPress.yaml
+  Yicai:
+    type: http
+    behavior: classical
+    url: https://raw.githubusercontent.com/BrownieCoder/proxy-rulesets/main/ruleset/Yicai.yaml
+    interval: 86400
+    path: ./ruleset-cache/Yicai.yaml
   Tonghuashun:
     type: http
     behavior: classical
