@@ -6992,6 +6992,22 @@ def validate_xuetangx(root: Path = ROOT) -> None:
     )
 
 
+def validate_yangcong(root: Path = ROOT) -> None:
+    from public_app import validate_public_app
+
+    parse_policy_groups(root)
+    validate_public_app(
+        root, provider="Yangcong", target="🧅 洋葱学园",
+        host="yangcongxueyuan.com",
+        controls=(
+            "www.yangcongxueyuan.com", "www.yangcong345.com", "yangcong345.com",
+            "fp.yangcong345.com", "school.yangcongxueyuan.com", "o67yc4vxc.qnssl.com",
+            "apps.apple.com",
+            "sdk.zhugeio.com", "zgsdk.zhugeio.com",
+        ),
+    )
+
+
 def validate_tree(root: Path = ROOT) -> int:
     sources = json.loads((root / "sources.json").read_text(encoding="utf-8"))
     local_sources = json.loads((root / "local-rulesets.json").read_text(encoding="utf-8"))
@@ -7211,6 +7227,7 @@ def validate_tree(root: Path = ROOT) -> int:
     validate_netease_open_courses(root)
     validate_netease_cloud_classroom(root)
     validate_xuetangx(root)
+    validate_yangcong(root)
     validate_policy_group_runtime_fields(root)
     from generate_catalog import generate
     generate(root)
