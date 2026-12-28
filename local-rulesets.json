@@ -674,5 +674,9 @@
   "CailianPress": {
     "path": "ruleset/CailianPress.yaml",
     "behavior": "classical"
+  },
+  "Yicai": {
+    "path": "ruleset/Yicai.yaml",
+    "behavior": "classical"
   }
 }

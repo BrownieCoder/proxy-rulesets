@@ -1158,3 +1158,9 @@ rule-providers:
     url: https://raw.githubusercontent.com/BrownieCoder/proxy-rulesets/main/ruleset/CailianPress.yaml
     interval: 86400
     path: ./ruleset-cache/CailianPress.yaml
+  Yicai:
+    type: http
+    behavior: classical
+    url: https://raw.githubusercontent.com/BrownieCoder/proxy-rulesets/main/ruleset/Yicai.yaml
+    interval: 86400
+    path: ./ruleset-cache/Yicai.yaml

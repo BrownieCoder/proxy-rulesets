@@ -772,3 +772,7 @@ rule-providers:
     type: file
     behavior: classical
     path: ./ruleset/CailianPress.yaml
+  Yicai:
+    type: file
+    behavior: classical
+    path: ./ruleset/Yicai.yaml

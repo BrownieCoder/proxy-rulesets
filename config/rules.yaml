@@ -337,6 +337,8 @@ rules:
   - RULE-SET,SouthernWeekly,🗞️ 南方周末
   # 财联社：只纳入已核实的精确公开主机；安全与游戏优先。
   - RULE-SET,CailianPress,📈 财联社
+  # 第一财经：只纳入已核实的精确公开主机；安全与游戏优先。
+  - RULE-SET,Yicai,📈 第一财经
   # 精确 Siri/PCC/AI 扩展主机必须先于通用 Apple；复用已有 AI 策略。
   - RULE-SET,SiriAI,🤖 AI 服务
   - RULE-SET,Apple,🍎 Apple

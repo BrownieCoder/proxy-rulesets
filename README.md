@@ -195,6 +195,7 @@
 | [界面新闻 / Jiemian News](services/jiemian.md) | 仅 www.jiemian.com：界面新闻官网及同主机财经资讯公开入口，不代表完整 App 流量。 | [获取地址](services/jiemian.md#规则地址) · [查看规则](ruleset/Jiemian.yaml) |
 | [南方周末 / Southern Weekly](services/southern-weekly.md) | 仅 www.infzm.com：南方周末官网及同主机公开内容入口，不代表完整 App 流量。 | [获取地址](services/southern-weekly.md#规则地址) · [查看规则](ruleset/SouthernWeekly.yaml) |
 | [财联社 / Cailian Press](services/cailian-press.md) | 仅 www.cls.cn：财联社官网及同主机财经快讯公开入口，不代表完整 App 流量。 | [获取地址](services/cailian-press.md#规则地址) · [查看规则](ruleset/CailianPress.yaml) |
+| [第一财经 / Yicai](services/yicai.md) | 仅 www.yicai.com：第一财经官网及同主机新闻与栏目公开入口，不代表完整 App 流量。 | [获取地址](services/yicai.md#规则地址) · [查看规则](ruleset/Yicai.yaml) |
 
 ### 支付与其他
 

@@ -6771,6 +6771,21 @@ def validate_cailian_press(root: Path = ROOT) -> None:
     )
 
 
+def validate_yicai(root: Path = ROOT) -> None:
+    from public_app import validate_public_app
+
+    parse_policy_groups(root)
+    validate_public_app(
+        root, provider="Yicai", target="📈 第一财经",
+        host="www.yicai.com",
+        controls=(
+            "yicai.com", "m.yicai.com", "imgcdn.yicai.com", "liuyan.www.gov.cn", "o.alicdn.com",
+            "www.googletagmanager.com", "developer.umeng.com", "www.zhihu.com", "apps.apple.com",
+            "audiocdn.yicai.com", "vms1.yicai.com", "ycalvod.yicai.com", "wenhai.yicai.com",
+        ),
+    )
+
+
 def validate_tree(root: Path = ROOT) -> int:
     sources = json.loads((root / "sources.json").read_text(encoding="utf-8"))
     local_sources = json.loads((root / "local-rulesets.json").read_text(encoding="utf-8"))
@@ -6977,6 +6992,7 @@ def validate_tree(root: Path = ROOT) -> int:
     validate_jiemian(root)
     validate_southern_weekly(root)
     validate_cailian_press(root)
+    validate_yicai(root)
     validate_policy_group_runtime_fields(root)
     from generate_catalog import generate
     generate(root)
