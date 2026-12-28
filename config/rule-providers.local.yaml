@@ -820,3 +820,7 @@ rule-providers:
     type: file
     behavior: classical
     path: ./ruleset/NetEaseCloudClassroom.yaml
+  XuetangX:
+    type: file
+    behavior: classical
+    path: ./ruleset/XuetangX.yaml

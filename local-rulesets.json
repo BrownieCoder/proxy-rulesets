@@ -722,5 +722,9 @@
   "NetEaseCloudClassroom": {
     "path": "ruleset/NetEaseCloudClassroom.yaml",
     "behavior": "classical"
+  },
+  "XuetangX": {
+    "path": "ruleset/XuetangX.yaml",
+    "behavior": "classical"
   }
 }

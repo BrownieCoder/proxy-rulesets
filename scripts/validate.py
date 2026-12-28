@@ -6976,6 +6976,22 @@ def validate_netease_cloud_classroom(root: Path = ROOT) -> None:
     )
 
 
+def validate_xuetangx(root: Path = ROOT) -> None:
+    from public_app import validate_public_app
+
+    parse_policy_groups(root)
+    validate_public_app(
+        root, provider="XuetangX", target="🏫 学堂在线",
+        host="www.xuetangx.com",
+        controls=(
+            "xuetangx.com", "next.xuetangx.com", "proxt-cdn.xuetangx.com", "qn-c27.xuetangx.com",
+            "s.xuetangx.com", "static-cdn.xuetangx.com", "storagecdn.xuetangx.com",
+            "fe-static-yuketang.yuketang.cn", "cdn.mathjax.org", "res.wx.qq.com", "apps.apple.com",
+            "qn-next.xuetangx.com", "hzau.yuketang.cn", "sycm.yuketang.cn",
+        ),
+    )
+
+
 def validate_tree(root: Path = ROOT) -> int:
     sources = json.loads((root / "sources.json").read_text(encoding="utf-8"))
     local_sources = json.loads((root / "local-rulesets.json").read_text(encoding="utf-8"))
@@ -7194,6 +7210,7 @@ def validate_tree(root: Path = ROOT) -> int:
     validate_huatu_online(root)
     validate_netease_open_courses(root)
     validate_netease_cloud_classroom(root)
+    validate_xuetangx(root)
     validate_policy_group_runtime_fields(root)
     from generate_catalog import generate
     generate(root)

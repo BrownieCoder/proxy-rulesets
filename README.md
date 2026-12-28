@@ -273,6 +273,7 @@
 | [华图在线 / Huatu Online](services/huatu-online.md) | 仅 v.huatu.com：华图在线官网及同主机公开备考入口，不代表完整 App 流量。 | [获取地址](services/huatu-online.md#规则地址) · [查看规则](ruleset/HuatuOnline.yaml) |
 | [网易公开课 / NetEase Open Courses](services/netease-open-courses.md) | 仅 open.163.com：网易公开课官网及同主机课程介绍，不代表完整 App 流量。 | [获取地址](services/netease-open-courses.md#规则地址) · [查看规则](ruleset/NetEaseOpenCourses.yaml) |
 | [网易云课堂 / NetEase Cloud Classroom](services/netease-cloud-classroom.md) | 仅 study.163.com：网易云课堂官网及同主机公开课程与政策入口，不代表完整 App 流量。 | [获取地址](services/netease-cloud-classroom.md#规则地址) · [查看规则](ruleset/NetEaseCloudClassroom.yaml) |
+| [学堂在线 / XuetangX](services/xuetangx.md) | 仅 www.xuetangx.com：学堂在线官网及同主机 App 下载介绍，不代表完整 App 流量。 | [获取地址](services/xuetangx.md#规则地址) · [查看规则](ruleset/XuetangX.yaml) |
 
 ### 安全与基础
 

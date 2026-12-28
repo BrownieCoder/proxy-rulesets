@@ -1809,6 +1809,15 @@
     "warning": "`study.163.com` 的全部路径随组，包括同主机隐私、课程和可能存在的账户、学习、订单入口。另域 MOOC、聊天、资源、有道与网易公开课分别匹配；`www.icourse163.org`、`music.163.com`、`you.163.com`、`itunes.apple.com`、`weibo.com` 仍分别走中国大学 MOOC、网易云音乐、网易严选、Apple 和微博。未登录、选课、播放、支付、下载或实测原生流量。 独立课程、注册和链接推送主机不随组；HTTPS 推送声明 zz.bdstatic.com 仍被 Privacy 拒绝。`open.163.com` 在本 PR 单独验证时走 ChinaMax，若同时启用 #197 则走网易公开课组，不由云课堂接管。 规则按主机匹配，不按 URL 路径或进程匹配；跨主机请求独立匹配，可能使用不同出口。[官方依据与范围](../research/NetEaseCloudClassroom-routing.md)。"
   },
   {
+    "id": "xuetangx",
+    "provider": "XuetangX",
+    "name": "学堂在线 / XuetangX",
+    "category": "教育",
+    "description": "仅 www.xuetangx.com：学堂在线官网及同主机 App 下载介绍，不代表完整 App 流量。",
+    "policyLabel": "公开入口：默认直连，可选代理",
+    "warning": "`www.xuetangx.com` 全部路径随组，包括同主机 App 下载介绍及可能存在的账号、课程、考试入口。裸域首跳保留，落地 www 才入组。另域协议、雨课堂、共享资源与微信脚本主机保持原路由，`cdn.mathjax.org` 仍走 Final。仅核对静态框架，未登录、选课、考试、执行脚本、下载或实测原生流量。 只匹配 www 官网的精确主机。学分课指南与两个学校专属入口分别选路，实际课程入口以所在学校通知为准。 规则按主机匹配，不按 URL 路径或进程匹配；跨主机请求独立匹配，可能使用不同出口。[官方依据与范围](../research/XuetangX-routing.md)。"
+  },
+  {
     "id": "privacy",
     "provider": "Privacy",
     "name": "隐私拦截",
