@@ -271,6 +271,7 @@
 | [墨墨背单词 / MaiMemo](services/maimemo.md) | 仅 www.maimemo.com：墨墨背单词官网及同主机公开政策与产品介绍，不代表完整 App 流量。 | [获取地址](services/maimemo.md#规则地址) · [查看规则](ruleset/MaiMemo.yaml) |
 | [粉笔 / Fenbi](services/fenbi.md) | 仅 www.fenbi.com：粉笔教育官网及同主机多类考试介绍，不代表完整 App 流量。 | [获取地址](services/fenbi.md#规则地址) · [查看规则](ruleset/Fenbi.yaml) |
 | [华图在线 / Huatu Online](services/huatu-online.md) | 仅 v.huatu.com：华图在线官网及同主机公开备考入口，不代表完整 App 流量。 | [获取地址](services/huatu-online.md#规则地址) · [查看规则](ruleset/HuatuOnline.yaml) |
+| [网易公开课 / NetEase Open Courses](services/netease-open-courses.md) | 仅 open.163.com：网易公开课官网及同主机课程介绍，不代表完整 App 流量。 | [获取地址](services/netease-open-courses.md#规则地址) · [查看规则](ruleset/NetEaseOpenCourses.yaml) |
 
 ### 安全与基础
 

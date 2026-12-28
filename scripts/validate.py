@@ -6941,6 +6941,24 @@ def validate_huatu_online(root: Path = ROOT) -> None:
     )
 
 
+def validate_netease_open_courses(root: Path = ROOT) -> None:
+    from public_app import validate_public_app
+
+    parse_policy_groups(root)
+    validate_public_app(
+        root, provider="NetEaseOpenCourses", target="🎥 网易公开课",
+        host="open.163.com",
+        controls=(
+            "163.com", "www.163.com", "gb.corp.163.com", "c.open.163.com", "s2.open.163.com",
+            "vip.open.163.com", "ugc.open.163.com", "open-image.ws.126.net", "static.ws.126.net",
+            "m.open.163.com", "so.open.163.com", "v.163.com", "yuedu.163.com", "cidian.youdao.com",
+            "fanyi.youdao.com", "www.xuetangx.com", "www.zhihu.com", "study.163.com",
+            "music.163.com", "you.163.com", "apps.apple.com",
+            "zc.reg.163.com", "urswebzj.nosdn.127.net", "cms-bucket.ws.126.net",
+        ),
+    )
+
+
 def validate_tree(root: Path = ROOT) -> int:
     sources = json.loads((root / "sources.json").read_text(encoding="utf-8"))
     local_sources = json.loads((root / "local-rulesets.json").read_text(encoding="utf-8"))
@@ -7157,6 +7175,7 @@ def validate_tree(root: Path = ROOT) -> int:
     validate_maimemo(root)
     validate_fenbi(root)
     validate_huatu_online(root)
+    validate_netease_open_courses(root)
     validate_policy_group_runtime_fields(root)
     from generate_catalog import generate
     generate(root)

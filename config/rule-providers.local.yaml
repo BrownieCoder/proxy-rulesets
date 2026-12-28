@@ -812,3 +812,7 @@ rule-providers:
     type: file
     behavior: classical
     path: ./ruleset/HuatuOnline.yaml
+  NetEaseOpenCourses:
+    type: file
+    behavior: classical
+    path: ./ruleset/NetEaseOpenCourses.yaml

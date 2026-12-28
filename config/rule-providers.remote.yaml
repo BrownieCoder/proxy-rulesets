@@ -1218,3 +1218,9 @@ rule-providers:
     url: https://raw.githubusercontent.com/BrownieCoder/proxy-rulesets/main/ruleset/HuatuOnline.yaml
     interval: 86400
     path: ./ruleset-cache/HuatuOnline.yaml
+  NetEaseOpenCourses:
+    type: http
+    behavior: classical
+    url: https://raw.githubusercontent.com/BrownieCoder/proxy-rulesets/main/ruleset/NetEaseOpenCourses.yaml
+    interval: 86400
+    path: ./ruleset-cache/NetEaseOpenCourses.yaml

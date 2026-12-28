@@ -714,5 +714,9 @@
   "HuatuOnline": {
     "path": "ruleset/HuatuOnline.yaml",
     "behavior": "classical"
+  },
+  "NetEaseOpenCourses": {
+    "path": "ruleset/NetEaseOpenCourses.yaml",
+    "behavior": "classical"
   }
 }
