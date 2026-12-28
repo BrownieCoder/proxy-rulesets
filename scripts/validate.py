@@ -6541,6 +6541,8 @@ def validate_zto(root: Path = ROOT) -> None:
             "www.zto-airlines.com", "www.zto56.com", "www.ztocc.com", "www.ztocwst.com",
             "www.ztofinance.com", "www.ztoglobal.com", "www.ztopay.com.cn", "ztozy.com",
             "yundadan-im-extend.zto.com", "apps.apple.com",
+            "hdgateway.zto.com", "mapi.zto.com", "fs.zto.com", "file-storage.gw.zt-express.com",
+            "my.zto.com", "official-pc-web.ztosys.com", "official-usercenter-web.ztosys.com",
         ),
     )
 
