@@ -19,7 +19,7 @@ https://raw.githubusercontent.com/BrownieCoder/proxy-rulesets/main/ruleset/Huatu
 
 推荐：**公开入口：默认直连，可选代理**。现有规则目标：`📝 华图在线`。共 **1 条**规则。
 
-`v.huatu.com` 全部路径随组，包括同主机备考、听课软件介绍及可能存在的登录、选课入口。裸域及其 www 落地、另域移动版、隐私、地区站、外部教育站和共享资源分别匹配，未扩大至整个华图集团。未登录、报名、做题、上课、支付、下载或实测原生流量。 规则按主机匹配，不按 URL 路径或进程匹配；跨主机请求独立匹配，可能使用不同出口。[官方依据与范围](../research/HuatuOnline-routing.md)。
+`v.huatu.com` 全部路径随组，包括同主机备考、听课软件介绍及可能存在的登录、选课入口。裸域及其 www 落地、另域移动版、隐私、地区站、外部教育站和共享资源分别匹配，未扩大至整个华图集团。未登录、报名、做题、上课、支付、下载或实测原生流量。 另域地区教育站仍走 ChinaMax；公开政策所列的运营商主机 wap.cmpassport.com 仍先被 Privacy 拒绝。 规则按主机匹配，不按 URL 路径或进程匹配；跨主机请求独立匹配，可能使用不同出口。[官方依据与范围](../research/HuatuOnline-routing.md)。
 
 单个文件不包含完整分流方案中的前置保护和补充规则；组合使用时参考[有序规则](../config/rules.yaml)与[高级说明](../docs/advanced.md)。
 
