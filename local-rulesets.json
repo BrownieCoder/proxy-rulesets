@@ -619,6 +619,14 @@
     "path": "ruleset/Gaotu.yaml",
     "behavior": "classical"
   },
+  "ZTO": {
+    "path": "ruleset/ZTO.yaml",
+    "behavior": "classical"
+  },
+  "BTHHotels": {
+    "path": "ruleset/BTHHotels.yaml",
+    "behavior": "classical"
+  },
   "HainanAirlines": {
     "path": "ruleset/HainanAirlines.yaml",
     "behavior": "classical"
