@@ -646,5 +646,9 @@
   "Yunmanman": {
     "path": "ruleset/Yunmanman.yaml",
     "behavior": "classical"
+  },
+  "GeelyAuto": {
+    "path": "ruleset/GeelyAuto.yaml",
+    "behavior": "classical"
   }
 }

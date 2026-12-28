@@ -1116,3 +1116,9 @@ rule-providers:
     url: https://raw.githubusercontent.com/BrownieCoder/proxy-rulesets/main/ruleset/Yunmanman.yaml
     interval: 86400
     path: ./ruleset-cache/Yunmanman.yaml
+  GeelyAuto:
+    type: http
+    behavior: classical
+    url: https://raw.githubusercontent.com/BrownieCoder/proxy-rulesets/main/ruleset/GeelyAuto.yaml
+    interval: 86400
+    path: ./ruleset-cache/GeelyAuto.yaml

@@ -744,3 +744,7 @@ rule-providers:
     type: file
     behavior: classical
     path: ./ruleset/Yunmanman.yaml
+  GeelyAuto:
+    type: file
+    behavior: classical
+    path: ./ruleset/GeelyAuto.yaml
