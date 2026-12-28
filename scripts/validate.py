@@ -6528,6 +6528,25 @@ def validate_gaotu(root: Path = ROOT) -> None:
     )
 
 
+def validate_zto(root: Path = ROOT) -> None:
+    from public_app import validate_public_app
+
+    parse_policy_groups(root)
+    validate_public_app(
+        root, provider="ZTO", target="📦 中通快递",
+        host="www.zto.com",
+        controls=(
+            "zto.com", "api.map.baidu.com", "beian.miit.gov.cn", "cdn.dingxiang-inc.com",
+            "en.zto.com", "fscdn.zto.com", "hm.baidu.com", "res.wx.qq.com", "tuxi.com",
+            "www.zto-airlines.com", "www.zto56.com", "www.ztocc.com", "www.ztocwst.com",
+            "www.ztofinance.com", "www.ztoglobal.com", "www.ztopay.com.cn", "ztozy.com",
+            "yundadan-im-extend.zto.com", "apps.apple.com",
+            "hdgateway.zto.com", "mapi.zto.com", "fs.zto.com", "file-storage.gw.zt-express.com",
+            "my.zto.com", "official-pc-web.ztosys.com", "official-usercenter-web.ztosys.com",
+        ),
+    )
+
+
 def validate_bth_hotels(root: Path = ROOT) -> None:
     from public_app import validate_public_app
 
@@ -6737,6 +6756,7 @@ def validate_tree(root: Path = ROOT) -> int:
     validate_china_southern(root)
     validate_netease_yanxuan(root)
     validate_gaotu(root)
+    validate_zto(root)
     validate_bth_hotels(root)
     validate_policy_group_runtime_fields(root)
     from generate_catalog import generate
