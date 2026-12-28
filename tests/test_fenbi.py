@@ -14,5 +14,7 @@ class FenbiContract(contract.PublicAppContract):
         "shanghai.fenbi.com", "guangdong.fenbi.com", "jiangsu.fenbi.com", "zhejiang.fenbi.com",
         "sichuan.fenbi.com", "fb.fbstatic.cn", "nodestatic.fbstatic.cn", "webapi.fenbi.com",
         "keapi.fenbi.com", "weibo.com", "apps.apple.com",
+        "hm.baidu.com", "fenbi-app-log.cn-beijing.log.aliyuncs.com", "hera-webapp.fenbi.com",
+        "hera-webapp.fbstatic.cn",
     )
     gate = staticmethod(validate_fenbi)
