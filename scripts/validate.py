@@ -6824,6 +6824,22 @@ def validate_caixin(root: Path = ROOT) -> None:
     )
 
 
+def validate_douguo(root: Path = ROOT) -> None:
+    from public_app import validate_public_app
+
+    parse_policy_groups(root)
+    validate_public_app(
+        root, provider="Douguo", target="🥗 豆果美食",
+        host="www.douguo.com",
+        controls=(
+            "douguo.com", "m.douguo.com", "passport.douguo.com", "cp1.douguo.com", "i1.douguo.com",
+            "tx1.douguo.com", "web198.daix.cn", "www.360kuai.com", "credit.szfw.org",
+            "beian.miit.gov.cn", "www.beian.gov.cn", "apps.apple.com",
+            "hm.baidu.com", "zz.bdstatic.com", "push.zhanzhang.baidu.com",
+        ),
+    )
+
+
 def validate_tree(root: Path = ROOT) -> int:
     sources = json.loads((root / "sources.json").read_text(encoding="utf-8"))
     local_sources = json.loads((root / "local-rulesets.json").read_text(encoding="utf-8"))
@@ -7033,6 +7049,7 @@ def validate_tree(root: Path = ROOT) -> int:
     validate_yicai(root)
     validate_tonghuashun(root)
     validate_caixin(root)
+    validate_douguo(root)
     validate_policy_group_runtime_fields(root)
     from generate_catalog import generate
     generate(root)

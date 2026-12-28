@@ -1728,6 +1728,15 @@
     "warning": "仅精确主机 `www.caixin.com` 的全部路径随组，包括同主机资讯导航以及可能存在的订阅、会员和付费文章路径，并非原生 App 专属。裸域 `caixin.com` 首跳保持原策略，重定向至 www 后才进入本组。另域移动版、机构和政策、应用下载、专业频道、博客、英文站、订阅、账号、商城、图片、文件及数据服务入口保持独立匹配。`www.caixinglobal.com`、`caixindata.com` 仍走 Final。未登录、进入具体业务、订阅、下单、支付、下载或实测原生流量，不保证内容或服务可用。 仅同主机内容随组；另域网关和社交脚本独立匹配，广告主机 dup.baidustatic.com 仍由 Privacy 拒绝。 规则按主机匹配，不按 URL 路径或进程匹配；跨主机请求独立匹配，可能使用不同出口。[官方依据与范围](../research/Caixin-routing.md)。"
   },
   {
+    "id": "douguo",
+    "provider": "Douguo",
+    "name": "豆果美食 / Douguo",
+    "category": "生活服务",
+    "description": "仅 www.douguo.com：豆果美食官网和同主机的菜谱、美食社区公开页面，不代表完整 App 流量。",
+    "policyLabel": "公开入口：默认直连，可选代理",
+    "warning": "官网同主机全部路径随组，包括菜谱、社区以及可能存在的用户、会员和订单路径。裸域 `douguo.com` 首跳沿用原策略，落地 www 后才进入新组；移动站、另域账号入口、静态资源和第三方链接各自选路。未登录、投稿、购买、下载或实测原生 App。 统计域 hm.baidu.com 和 HTTPS 推送域 zz.bdstatic.com 保持 Privacy 拒绝，HTTP 推送域 push.zhanzhang.baidu.com 保留 ChinaMax。协议影响脚本选择的主机，不是本规则的匹配条件。 规则按主机匹配，不按 URL 路径或进程匹配；跨主机请求独立匹配，可能使用不同出口。[官方依据与范围](../research/Douguo-routing.md)。"
+  },
+  {
     "id": "privacy",
     "provider": "Privacy",
     "name": "隐私拦截",

@@ -686,5 +686,9 @@
   "Caixin": {
     "path": "ruleset/Caixin.yaml",
     "behavior": "classical"
+  },
+  "Douguo": {
+    "path": "ruleset/Douguo.yaml",
+    "behavior": "classical"
   }
 }

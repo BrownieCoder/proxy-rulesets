@@ -197,6 +197,7 @@
 | [财联社 / Cailian Press](services/cailian-press.md) | 仅 www.cls.cn：财联社官网及同主机财经快讯公开入口，不代表完整 App 流量。 | [获取地址](services/cailian-press.md#规则地址) · [查看规则](ruleset/CailianPress.yaml) |
 | [第一财经 / Yicai](services/yicai.md) | 仅 www.yicai.com：第一财经官网及同主机新闻与栏目公开入口，不代表完整 App 流量。 | [获取地址](services/yicai.md#规则地址) · [查看规则](ruleset/Yicai.yaml) |
 | [财新 / Caixin](services/caixin.md) | 仅 www.caixin.com：财新网主页与同主机公共入口，不代表完整 App 流量。 | [获取地址](services/caixin.md#规则地址) · [查看规则](ruleset/Caixin.yaml) |
+| [豆果美食 / Douguo](services/douguo.md) | 仅 www.douguo.com：豆果美食官网和同主机的菜谱、美食社区公开页面，不代表完整 App 流量。 | [获取地址](services/douguo.md#规则地址) · [查看规则](ruleset/Douguo.yaml) |
 
 ### 支付与其他
 
