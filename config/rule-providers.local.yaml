@@ -764,3 +764,7 @@ rule-providers:
     type: file
     behavior: classical
     path: ./ruleset/Jiemian.yaml
+  SouthernWeekly:
+    type: file
+    behavior: classical
+    path: ./ruleset/SouthernWeekly.yaml

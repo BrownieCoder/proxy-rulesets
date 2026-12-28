@@ -666,5 +666,9 @@
   "Jiemian": {
     "path": "ruleset/Jiemian.yaml",
     "behavior": "classical"
+  },
+  "SouthernWeekly": {
+    "path": "ruleset/SouthernWeekly.yaml",
+    "behavior": "classical"
   }
 }
