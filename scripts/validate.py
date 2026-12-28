@@ -6540,6 +6540,8 @@ def validate_yunmanman(root: Path = ROOT) -> None:
             "m.ymm56.com", "qiye.ymm56.com", "static.ymm56.com", "www.12377.cn",
             "www.beian.gov.cn", "www.fulltruckalliance.com", "www.ymm-ccl.com", "static.56qq.com",
             "apps.apple.com",
+            "mbd.baidu.com", "haokan.baidu.com", "v.qq.com", "image.ymm56.com",
+            "ymm.oss-cn-hangzhou.aliyuncs.com", "maliang.ymm56.com",
         ),
     )
 
