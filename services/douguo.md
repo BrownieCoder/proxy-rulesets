@@ -19,7 +19,7 @@ https://raw.githubusercontent.com/BrownieCoder/proxy-rulesets/main/ruleset/Dougu
 
 推荐：**公开入口：默认直连，可选代理**。现有规则目标：`🥗 豆果美食`。共 **1 条**规则。
 
-官网同主机全部路径随组，包括菜谱、社区以及可能存在的用户、会员和订单路径。裸域 `douguo.com` 首跳沿用原策略，落地 www 后才进入新组；移动站、另域账号入口、静态资源和第三方链接各自选路。未登录、投稿、购买、下载或实测原生 App。 规则按主机匹配，不按 URL 路径或进程匹配；跨主机请求独立匹配，可能使用不同出口。[官方依据与范围](../research/Douguo-routing.md)。
+官网同主机全部路径随组，包括菜谱、社区以及可能存在的用户、会员和订单路径。裸域 `douguo.com` 首跳沿用原策略，落地 www 后才进入新组；移动站、另域账号入口、静态资源和第三方链接各自选路。未登录、投稿、购买、下载或实测原生 App。 统计域 hm.baidu.com 和 HTTPS 推送域 zz.bdstatic.com 保持 Privacy 拒绝，HTTP 推送域 push.zhanzhang.baidu.com 保留 ChinaMax。协议影响脚本选择的主机，不是本规则的匹配条件。 规则按主机匹配，不按 URL 路径或进程匹配；跨主机请求独立匹配，可能使用不同出口。[官方依据与范围](../research/Douguo-routing.md)。
 
 单个文件不包含完整分流方案中的前置保护和补充规则；组合使用时参考[有序规则](../config/rules.yaml)与[高级说明](../docs/advanced.md)。
 
