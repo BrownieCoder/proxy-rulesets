@@ -618,5 +618,9 @@
   "Gaotu": {
     "path": "ruleset/Gaotu.yaml",
     "behavior": "classical"
+  },
+  "XuetangX": {
+    "path": "ruleset/XuetangX.yaml",
+    "behavior": "classical"
   }
 }
