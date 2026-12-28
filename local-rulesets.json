@@ -650,5 +650,9 @@
   "GeelyAuto": {
     "path": "ruleset/GeelyAuto.yaml",
     "behavior": "classical"
+  },
+  "LuckinCoffee": {
+    "path": "ruleset/LuckinCoffee.yaml",
+    "behavior": "classical"
   }
 }

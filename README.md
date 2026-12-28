@@ -189,6 +189,7 @@
 | [易车 / Yiche](services/yiche.md) | 仅 www.yiche.com：易车官网及同主机汽车资讯和产品入口，不代表完整 App 流量。 | [获取地址](services/yiche.md#规则地址) · [查看规则](ruleset/Yiche.yaml) |
 | [中通快递 / ZTO Express](services/zto.md) | 仅 www.zto.com：官网与同主机物流服务和 App 介绍，不代表完整 App 流量。 | [获取地址](services/zto.md#规则地址) · [查看规则](ruleset/ZTO.yaml) |
 | [运满满货主 / Yunmanman Shipper](services/yunmanman.md) | 仅 www.ymm56.com：运满满官网及同主机货主版和司机版介绍，不代表完整 App 流量。 | [获取地址](services/yunmanman.md#规则地址) · [查看规则](ruleset/Yunmanman.yaml) |
+| [瑞幸咖啡 / Luckin Coffee](services/luckin-coffee.md) | 仅 www.lkcoffee.com：瑞幸咖啡中文官网及同主机 App 和合作业务介绍，不代表完整 App 流量。 | [获取地址](services/luckin-coffee.md#规则地址) · [查看规则](ruleset/LuckinCoffee.yaml) |
 
 ### 支付与其他
 

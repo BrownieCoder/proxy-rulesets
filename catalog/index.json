@@ -2748,6 +2748,21 @@
       "ruleCount": 1
     },
     {
+      "id": "luckin-coffee",
+      "provider": "LuckinCoffee",
+      "name": "瑞幸咖啡 / Luckin Coffee",
+      "category": "生活服务",
+      "description": "仅 www.lkcoffee.com：瑞幸咖啡中文官网及同主机 App 和合作业务介绍，不代表完整 App 流量。",
+      "policyLabel": "公开入口：默认直连，可选代理",
+      "warning": "官网精确主机全部路径随组，非原生 App 专属。`lkcoffee.com` HTTPS 根页独立返回 200、无跳转，保持原路由。同主机加盟、合作伙伴及不同语言介绍随组；另域移动隐私、企业、投资者与 CDN 保持独立匹配。未登录、浏览门店、下单、支付或提交加盟资料。未下载客户端或实测原生流量，不保证业务可用。 `m.lkcoffee.com/` 首跳走 ChinaMax，302 落地 `www.lkcoffee.com/` 才进入瑞幸组；同一移动主机的 `/appClient/helpCenter/privacyAgreement` 直接返回 200，仍走 ChinaMax。另域脚本独立选路，hm.baidu.com 仍被 Privacy 拒绝。 规则按主机匹配，不按 URL 路径或进程匹配；跨主机请求独立匹配，可能使用不同出口。[官方依据与范围](../research/LuckinCoffee-routing.md)。",
+      "path": "ruleset/LuckinCoffee.yaml",
+      "policy": "☕ 瑞幸咖啡",
+      "rawUrl": "https://raw.githubusercontent.com/BrownieCoder/proxy-rulesets/main/ruleset/LuckinCoffee.yaml",
+      "sourceUrl": "https://github.com/BrownieCoder/proxy-rulesets/blob/main/ruleset/LuckinCoffee.yaml",
+      "page": "services/luckin-coffee.md",
+      "ruleCount": 1
+    },
+    {
       "id": "privacy",
       "provider": "Privacy",
       "name": "隐私拦截",
