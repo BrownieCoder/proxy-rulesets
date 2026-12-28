@@ -736,3 +736,7 @@ rule-providers:
     type: file
     behavior: classical
     path: ./ruleset/XPeng.yaml
+  LiAuto:
+    type: file
+    behavior: classical
+    path: ./ruleset/LiAuto.yaml

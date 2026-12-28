@@ -127,6 +127,7 @@
 | [海南航空 / Hainan Airlines](services/hainan-airlines.md) | 仅 www.hnair.com：海航官网及同主机航班和客户端介绍，不代表完整 App 流量。 | [获取地址](services/hainan-airlines.md#规则地址) · [查看规则](ruleset/HainanAirlines.yaml) |
 | [春秋航空 / Spring Airlines](services/spring-airlines.md) | 仅 www.ch.com：春秋航空官网、同主机机票入口及公开政策，不代表完整 App 流量。 | [获取地址](services/spring-airlines.md#规则地址) · [查看规则](ruleset/SpringAirlines.yaml) |
 | [小鹏汽车 / XPENG](services/xpeng.md) | 仅 www.xiaopeng.com：小鹏官网、同主机车型与 App 介绍，不代表完整 App 流量。 | [获取地址](services/xpeng.md#规则地址) · [查看规则](ruleset/XPeng.yaml) |
+| [理想汽车 / Li Auto](services/li-auto.md) | 仅 www.lixiang.com：理想汽车官网、同主机车型与 App 介绍，不代表完整 App 流量。 | [获取地址](services/li-auto.md#规则地址) · [查看规则](ruleset/LiAuto.yaml) |
 
 ### 社交
 

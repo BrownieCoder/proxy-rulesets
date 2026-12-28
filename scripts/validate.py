@@ -6618,6 +6618,21 @@ def validate_xpeng(root: Path = ROOT) -> None:
     )
 
 
+def validate_li_auto(root: Path = ROOT) -> None:
+    from public_app import validate_public_app
+
+    parse_policy_groups(root)
+    validate_public_app(
+        root, provider="LiAuto", target="🚙 理想汽车",
+        host="www.lixiang.com",
+        controls=(
+            "lixiang.com", "beian.miit.gov.cn", "ir.lixiang.com", "p.ampmake.com", "s.ampmake.com",
+            "weibo.com", "www.beian.gov.cn", "apps.apple.com",
+            "api-web.lixiang.com", "live-status.ampmake.com",
+        ),
+    )
+
+
 def validate_tree(root: Path = ROOT) -> int:
     sources = json.loads((root / "sources.json").read_text(encoding="utf-8"))
     local_sources = json.loads((root / "local-rulesets.json").read_text(encoding="utf-8"))
@@ -6815,6 +6830,7 @@ def validate_tree(root: Path = ROOT) -> int:
     validate_hainan_airlines(root)
     validate_spring_airlines(root)
     validate_xpeng(root)
+    validate_li_auto(root)
     validate_policy_group_runtime_fields(root)
     from generate_catalog import generate
     generate(root)

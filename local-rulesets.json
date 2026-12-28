@@ -638,5 +638,9 @@
   "XPeng": {
     "path": "ruleset/XPeng.yaml",
     "behavior": "classical"
+  },
+  "LiAuto": {
+    "path": "ruleset/LiAuto.yaml",
+    "behavior": "classical"
   }
 }
