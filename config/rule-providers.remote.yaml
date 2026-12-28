@@ -1194,3 +1194,9 @@ rule-providers:
     url: https://raw.githubusercontent.com/BrownieCoder/proxy-rulesets/main/ruleset/Jike.yaml
     interval: 86400
     path: ./ruleset-cache/Jike.yaml
+  Shanbay:
+    type: http
+    behavior: classical
+    url: https://raw.githubusercontent.com/BrownieCoder/proxy-rulesets/main/ruleset/Shanbay.yaml
+    interval: 86400
+    path: ./ruleset-cache/Shanbay.yaml

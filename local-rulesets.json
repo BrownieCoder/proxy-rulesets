@@ -698,5 +698,9 @@
   "Jike": {
     "path": "ruleset/Jike.yaml",
     "behavior": "classical"
+  },
+  "Shanbay": {
+    "path": "ruleset/Shanbay.yaml",
+    "behavior": "classical"
   }
 }
