@@ -19,7 +19,7 @@ https://raw.githubusercontent.com/BrownieCoder/proxy-rulesets/main/ruleset/Jiaxi
 
 推荐：**公开入口：默认直连，可选代理**。现有规则目标：`🚘 驾校一点通`。共 **1 条**规则。
 
-`www.jxedt.com` 全部路径随组，包括同主机驾考、驾校和产品介绍及可能存在的登录、考试、报名入口。裸域首跳不变，落地 www 后进入新组。另域移动站、隐私、驾校、用户、考试、共享 58 资源独立匹配，`tracklog.58.com` 仍由 Privacy 拒绝，`www.dongchedi.com` 保持懂车帝。未登录、答题、提交报名、支付、下载或实测原生流量。 规则按主机匹配，不按 URL 路径或进程匹配；跨主机请求独立匹配，可能使用不同出口。[官方依据与范围](../research/JiaxiaoYidiantong-routing.md)。
+`www.jxedt.com` 全部路径随组，包括同主机驾考、驾校和产品介绍及可能存在的登录、考试、报名入口。裸域首跳不变，落地 www 后进入新组。另域移动站、隐私、驾校、用户、考试、共享 58 资源独立匹配，`tracklog.58.com` 仍由 Privacy 拒绝，`www.dongchedi.com` 保持懂车帝。未登录、答题、提交报名、支付、下载或实测原生流量。 官网同主机入口随组；社区配置域仍走 ChinaMax，hm.baidu.com 仍由 Privacy 拒绝。 规则按主机匹配，不按 URL 路径或进程匹配；跨主机请求独立匹配，可能使用不同出口。[官方依据与范围](../research/JiaxiaoYidiantong-routing.md)。
 
 单个文件不包含完整分流方案中的前置保护和补充规则；组合使用时参考[有序规则](../config/rules.yaml)与[高级说明](../docs/advanced.md)。
 

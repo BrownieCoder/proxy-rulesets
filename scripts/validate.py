@@ -6541,6 +6541,7 @@ def validate_jiaxiao_yidiantong(root: Path = ROOT) -> None:
             "zgzks.jxedt.com", "img.58cdn.com.cn", "j1.58cdn.com.cn", "j2.58cdn.com.cn",
             "jxedt.oss-cn-beijing.aliyuncs.com", "tracklog.58.com", "www.dongchedi.com",
             "apps.apple.com",
+            "kaoshiapi.jxedt.com", "hm.baidu.com",
         ),
     )
 
