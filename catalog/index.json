@@ -2913,6 +2913,21 @@
       "ruleCount": 1
     },
     {
+      "id": "jike",
+      "provider": "Jike",
+      "name": "即刻 / Jike",
+      "category": "社交",
+      "description": "仅 www.okjike.com：即刻官方 App 介绍及同主机公开入口，不代表完整 App 流量。",
+      "policyLabel": "公开入口：默认直连，可选代理",
+      "warning": "仅 www 官网全部路径随组，包括同主机的产品介绍和可能存在的下载、账号及内容入口。裸域 `okjike.com` 单独返回首页，保持原路由；另域网页版、移动端、协议、资源、第三方社交及表单主机独立匹配。未登录、查看用户动态、发帖、下载或实测原生 App。 招聘入口与第三方举报链接不随官网组，跨主机后独立匹配。 规则按主机匹配，不按 URL 路径或进程匹配；跨主机请求独立匹配，可能使用不同出口。[官方依据与范围](../research/Jike-routing.md)。",
+      "path": "ruleset/Jike.yaml",
+      "policy": "💡 即刻",
+      "rawUrl": "https://raw.githubusercontent.com/BrownieCoder/proxy-rulesets/main/ruleset/Jike.yaml",
+      "sourceUrl": "https://github.com/BrownieCoder/proxy-rulesets/blob/main/ruleset/Jike.yaml",
+      "page": "services/jike.md",
+      "ruleCount": 1
+    },
+    {
       "id": "privacy",
       "provider": "Privacy",
       "name": "隐私拦截",

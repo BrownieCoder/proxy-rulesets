@@ -6858,6 +6858,22 @@ def validate_guazi(root: Path = ROOT) -> None:
     )
 
 
+def validate_jike(root: Path = ROOT) -> None:
+    from public_app import validate_public_app
+
+    parse_policy_groups(root)
+    validate_public_app(
+        root, provider="Jike", target="💡 即刻",
+        host="www.okjike.com",
+        controls=(
+            "okjike.com", "m.okjike.com", "post.okjike.com", "web.okjike.com", "post.jellow.club",
+            "cdn.jellow.site", "cdnv2.ruguoapp.com", "static.codefuture.top", "mp.weixin.qq.com",
+            "weibo.com", "zhuanlan.zhihu.com", "jinshuju.net", "apps.apple.com",
+            "fcncu101lzhf.jobs.feishu.cn", "www.shjbzx.cn",
+        ),
+    )
+
+
 def validate_tree(root: Path = ROOT) -> int:
     sources = json.loads((root / "sources.json").read_text(encoding="utf-8"))
     local_sources = json.loads((root / "local-rulesets.json").read_text(encoding="utf-8"))
@@ -7069,6 +7085,7 @@ def validate_tree(root: Path = ROOT) -> int:
     validate_caixin(root)
     validate_douguo(root)
     validate_guazi(root)
+    validate_jike(root)
     validate_policy_group_runtime_fields(root)
     from generate_catalog import generate
     generate(root)

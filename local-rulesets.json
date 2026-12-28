@@ -694,5 +694,9 @@
   "Guazi": {
     "path": "ruleset/Guazi.yaml",
     "behavior": "classical"
+  },
+  "Jike": {
+    "path": "ruleset/Jike.yaml",
+    "behavior": "classical"
   }
 }
