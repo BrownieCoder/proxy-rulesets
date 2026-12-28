@@ -6924,6 +6924,23 @@ def validate_fenbi(root: Path = ROOT) -> None:
     )
 
 
+def validate_huatu_online(root: Path = ROOT) -> None:
+    from public_app import validate_public_app
+
+    parse_policy_groups(root)
+    validate_public_app(
+        root, provider="HuatuOnline", target="📝 华图在线",
+        host="v.huatu.com",
+        controls=(
+            "huatu.com", "www.huatu.com", "m.huatu.com", "m.v.huatu.com", "cq.huatu.com",
+            "js.huatu.com", "gd.huatu.com", "ha.huatu.com", "u3.huatu.com", "p.htwx.net",
+            "o.alicdn.com", "edu.163.com", "edu.qq.com", "learning.sohu.com", "apps.apple.com",
+            "he.huatu.com", "sx.huatu.com", "jl.huatu.com", "nmg.huatu.com", "fj.huatu.com",
+            "gs.huatu.com", "wap.cmpassport.com",
+        ),
+    )
+
+
 def validate_tree(root: Path = ROOT) -> int:
     sources = json.loads((root / "sources.json").read_text(encoding="utf-8"))
     local_sources = json.loads((root / "local-rulesets.json").read_text(encoding="utf-8"))
@@ -7139,6 +7156,7 @@ def validate_tree(root: Path = ROOT) -> int:
     validate_shanbay(root)
     validate_maimemo(root)
     validate_fenbi(root)
+    validate_huatu_online(root)
     validate_policy_group_runtime_fields(root)
     from generate_catalog import generate
     generate(root)

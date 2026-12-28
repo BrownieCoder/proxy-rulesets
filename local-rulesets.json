@@ -710,5 +710,9 @@
   "Fenbi": {
     "path": "ruleset/Fenbi.yaml",
     "behavior": "classical"
+  },
+  "HuatuOnline": {
+    "path": "ruleset/HuatuOnline.yaml",
+    "behavior": "classical"
   }
 }
