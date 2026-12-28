@@ -619,6 +619,82 @@
     "path": "ruleset/Gaotu.yaml",
     "behavior": "classical"
   },
+  "ZTO": {
+    "path": "ruleset/ZTO.yaml",
+    "behavior": "classical"
+  },
+  "BTHHotels": {
+    "path": "ruleset/BTHHotels.yaml",
+    "behavior": "classical"
+  },
+  "HainanAirlines": {
+    "path": "ruleset/HainanAirlines.yaml",
+    "behavior": "classical"
+  },
+  "SpringAirlines": {
+    "path": "ruleset/SpringAirlines.yaml",
+    "behavior": "classical"
+  },
+  "XPeng": {
+    "path": "ruleset/XPeng.yaml",
+    "behavior": "classical"
+  },
+  "LiAuto": {
+    "path": "ruleset/LiAuto.yaml",
+    "behavior": "classical"
+  },
+  "Yunmanman": {
+    "path": "ruleset/Yunmanman.yaml",
+    "behavior": "classical"
+  },
+  "GeelyAuto": {
+    "path": "ruleset/GeelyAuto.yaml",
+    "behavior": "classical"
+  },
+  "LuckinCoffee": {
+    "path": "ruleset/LuckinCoffee.yaml",
+    "behavior": "classical"
+  },
+  "SichuanAirlines": {
+    "path": "ruleset/SichuanAirlines.yaml",
+    "behavior": "classical"
+  },
+  "ThePaper": {
+    "path": "ruleset/ThePaper.yaml",
+    "behavior": "classical"
+  },
+  "Jiemian": {
+    "path": "ruleset/Jiemian.yaml",
+    "behavior": "classical"
+  },
+  "SouthernWeekly": {
+    "path": "ruleset/SouthernWeekly.yaml",
+    "behavior": "classical"
+  },
+  "CailianPress": {
+    "path": "ruleset/CailianPress.yaml",
+    "behavior": "classical"
+  },
+  "Yicai": {
+    "path": "ruleset/Yicai.yaml",
+    "behavior": "classical"
+  },
+  "Tonghuashun": {
+    "path": "ruleset/Tonghuashun.yaml",
+    "behavior": "classical"
+  },
+  "Caixin": {
+    "path": "ruleset/Caixin.yaml",
+    "behavior": "classical"
+  },
+  "Douguo": {
+    "path": "ruleset/Douguo.yaml",
+    "behavior": "classical"
+  },
+  "Guazi": {
+    "path": "ruleset/Guazi.yaml",
+    "behavior": "classical"
+  },
   "Jike": {
     "path": "ruleset/Jike.yaml",
     "behavior": "classical"
