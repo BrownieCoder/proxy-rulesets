@@ -19,7 +19,7 @@ https://raw.githubusercontent.com/BrownieCoder/proxy-rulesets/main/ruleset/NetEa
 
 推荐：**公开入口：默认直连，可选代理**。现有规则目标：`🎓 网易云课堂`。共 **1 条**规则。
 
-`study.163.com` 的全部路径随组，包括同主机隐私、课程和可能存在的账户、学习、订单入口。另域 MOOC、聊天、资源、有道与网易公开课分别匹配；`www.icourse163.org`、`music.163.com`、`you.163.com`、`itunes.apple.com`、`weibo.com` 仍分别走中国大学 MOOC、网易云音乐、网易严选、Apple 和微博。未登录、选课、播放、支付、下载或实测原生流量。 规则按主机匹配，不按 URL 路径或进程匹配；跨主机请求独立匹配，可能使用不同出口。[官方依据与范围](../research/NetEaseCloudClassroom-routing.md)。
+`study.163.com` 的全部路径随组，包括同主机隐私、课程和可能存在的账户、学习、订单入口。另域 MOOC、聊天、资源、有道与网易公开课分别匹配；`www.icourse163.org`、`music.163.com`、`you.163.com`、`itunes.apple.com`、`weibo.com` 仍分别走中国大学 MOOC、网易云音乐、网易严选、Apple 和微博。未登录、选课、播放、支付、下载或实测原生流量。 独立课程、注册和链接推送主机不随组；HTTPS 推送声明 zz.bdstatic.com 仍被 Privacy 拒绝。`open.163.com` 在本 PR 单独验证时走 ChinaMax，若同时启用 #197 则走网易公开课组，不由云课堂接管。 规则按主机匹配，不按 URL 路径或进程匹配；跨主机请求独立匹配，可能使用不同出口。[官方依据与范围](../research/NetEaseCloudClassroom-routing.md)。
 
 单个文件不包含完整分流方案中的前置保护和补充规则；组合使用时参考[有序规则](../config/rules.yaml)与[高级说明](../docs/advanced.md)。
 

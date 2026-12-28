@@ -6540,6 +6540,7 @@ def validate_netease_cloud_classroom(root: Path = ROOT) -> None:
             "edu-cms.nosdn.127.net", "edu-image.nosdn.127.net", "icon.nosdn.127.net",
             "s2.stu.126.net", "s.stu.126.net", "mc.stu.126.net", "itunes.apple.com", "weibo.com",
             "www.icourse163.org", "open.163.com", "music.163.com", "you.163.com", "apps.apple.com",
+            "course.study.163.com", "zc.reg.163.com", "zz.bdstatic.com", "push.zhanzhang.baidu.com",
         ),
     )
 
