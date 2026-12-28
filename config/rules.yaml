@@ -309,6 +309,24 @@ rules:
   - RULE-SET,NetEaseYanxuan,🛍️ 网易严选
   # 高途：只纳入已核实的精确公开主机；安全与游戏优先。
   - RULE-SET,Gaotu,📚 高途
+  # 中通快递：只纳入已核实的精确公开主机；安全与游戏优先。
+  - RULE-SET,ZTO,📦 中通快递
+  # 首旅如家：只纳入已核实的精确公开主机；安全与游戏优先。
+  - RULE-SET,BTHHotels,🏨 首旅如家
+  # 海南航空：只纳入已核实的精确公开主机；安全与游戏优先。
+  - RULE-SET,HainanAirlines,✈️ 海南航空
+  # 春秋航空：只纳入已核实的精确公开主机；安全与游戏优先。
+  - RULE-SET,SpringAirlines,✈️ 春秋航空
+  # 小鹏汽车：只纳入已核实的精确公开主机；安全与游戏优先。
+  - RULE-SET,XPeng,🚗 小鹏汽车
+  # 理想汽车：只纳入已核实的精确公开主机；安全与游戏优先。
+  - RULE-SET,LiAuto,🚙 理想汽车
+  # 运满满货主：只纳入已核实的精确公开主机；安全与游戏优先。
+  - RULE-SET,Yunmanman,🚚 运满满货主
+  # 吉利汽车：只纳入已核实的精确公开主机；安全与游戏优先。
+  - RULE-SET,GeelyAuto,🚘 吉利汽车
+  # 瑞幸咖啡：只纳入已核实的精确公开主机；安全与游戏优先。
+  - RULE-SET,LuckinCoffee,☕ 瑞幸咖啡
   # 四川航空：只纳入已核实的精确公开主机；安全与游戏优先。
   - RULE-SET,SichuanAirlines,✈️ 四川航空
   # 精确 Siri/PCC/AI 扩展主机必须先于通用 Apple；复用已有 AI 策略。
