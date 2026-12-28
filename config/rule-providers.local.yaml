@@ -780,3 +780,7 @@ rule-providers:
     type: file
     behavior: classical
     path: ./ruleset/Tonghuashun.yaml
+  Caixin:
+    type: file
+    behavior: classical
+    path: ./ruleset/Caixin.yaml
